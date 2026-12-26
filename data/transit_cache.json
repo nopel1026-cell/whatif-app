@@ -1,0 +1,2402 @@
+{
+  "ABW": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 11,
+      "subway": 0,
+      "tram": 1,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "AFG": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "AGO": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 3,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "informal_only"
+  },
+  "AIA": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "ALA": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 21,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "ALB": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 67,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "AND": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 19,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "ARE": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 75,
+      "subway": 6,
+      "tram": 3,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "ARG": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 4006,
+      "subway": 12,
+      "tram": 6,
+      "trolleybus": 8
+    },
+    "transit_tier": "full_network"
+  },
+  "ARM": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 96,
+      "subway": 4,
+      "tram": 0,
+      "trolleybus": 10
+    },
+    "transit_tier": "full_network"
+  },
+  "ASM": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "ATF": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "ATG": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "AUS": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 5058,
+      "subway": 2,
+      "tram": 104,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "AUT": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 11836,
+      "subway": 16,
+      "tram": 123,
+      "trolleybus": 41
+    },
+    "transit_tier": "full_network"
+  },
+  "AZE": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 434,
+      "subway": 14,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "BDI": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 1,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "BEL": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 6817,
+      "subway": 13,
+      "tram": 121,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "BEN": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "BFA": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 134,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "BGD": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 2,
+      "subway": 3,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "BGR": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 605,
+      "subway": 8,
+      "tram": 34,
+      "trolleybus": 66
+    },
+    "transit_tier": "full_network"
+  },
+  "BHR": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "BHS": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 43,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "BIH": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 158,
+      "subway": 0,
+      "tram": 12,
+      "trolleybus": 12
+    },
+    "transit_tier": "full_network"
+  },
+  "BLM": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "BLR": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 1906,
+      "subway": 6,
+      "tram": 34,
+      "trolleybus": 384
+    },
+    "transit_tier": "full_network"
+  },
+  "BLZ": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 4,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "informal_only"
+  },
+  "BMU": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 48,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "BOL": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 1012,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "BRA": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 8522,
+      "subway": 44,
+      "tram": 14,
+      "trolleybus": 18
+    },
+    "transit_tier": "full_network"
+  },
+  "BRB": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 21,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "BRN": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 48,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "BTN": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "BVT": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "BWA": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "CAF": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "CAN": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 5646,
+      "subway": 24,
+      "tram": 37,
+      "trolleybus": 38
+    },
+    "transit_tier": "full_network"
+  },
+  "CCK": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 2,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "informal_only"
+  },
+  "CHE": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 6353,
+      "subway": 4,
+      "tram": 112,
+      "trolleybus": 126
+    },
+    "transit_tier": "full_network"
+  },
+  "CHL": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 630,
+      "subway": 28,
+      "tram": 1,
+      "trolleybus": 1
+    },
+    "transit_tier": "full_network"
+  },
+  "CHN": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 30284,
+      "subway": 834,
+      "tram": 73,
+      "trolleybus": 157
+    },
+    "transit_tier": "full_network"
+  },
+  "CIV": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 1241,
+      "subway": 1,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "CMR": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 2,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "informal_only"
+  },
+  "COD": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 4,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "informal_only"
+  },
+  "COG": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "COK": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 2,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "informal_only"
+  },
+  "COL": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 1389,
+      "subway": 7,
+      "tram": 2,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "COM": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "CPV": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 261,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "CRI": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 102,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "CUB": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 664,
+      "subway": 0,
+      "tram": 1,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "CUW": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 40,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "CXR": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "CYM": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 1,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "CYP": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 382,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "CZE": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 3592,
+      "subway": 6,
+      "tram": 181,
+      "trolleybus": 277
+    },
+    "transit_tier": "full_network"
+  },
+  "DEU": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 56305,
+      "subway": 131,
+      "tram": 969,
+      "trolleybus": 22
+    },
+    "transit_tier": "full_network"
+  },
+  "DJI": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "DMA": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "DNK": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 720,
+      "subway": 8,
+      "tram": 2,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "DOM": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 14,
+      "subway": 4,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "DZA": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 218,
+      "subway": 4,
+      "tram": 16,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "ECU": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 760,
+      "subway": 2,
+      "tram": 2,
+      "trolleybus": 6
+    },
+    "transit_tier": "full_network"
+  },
+  "EGY": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 6,
+      "subway": 9,
+      "tram": 22,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "ERI": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "ESH": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "ESP": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 9742,
+      "subway": 80,
+      "tram": 66,
+      "trolleybus": 1
+    },
+    "transit_tier": "full_network"
+  },
+  "EST": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 723,
+      "subway": 0,
+      "tram": 14,
+      "trolleybus": 7
+    },
+    "transit_tier": "full_network"
+  },
+  "ETH": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 402,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "FIN": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 2054,
+      "subway": 4,
+      "tram": 34,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "FJI": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 1,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "FLK": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "FRA": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 26075,
+      "subway": 64,
+      "tram": 254,
+      "trolleybus": 32
+    },
+    "transit_tier": "full_network"
+  },
+  "FRO": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 74,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "FSM": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "GAB": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 4,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "informal_only"
+  },
+  "GBR": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 13725,
+      "subway": 99,
+      "tram": 65,
+      "trolleybus": 1
+    },
+    "transit_tier": "full_network"
+  },
+  "GEO": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 653,
+      "subway": 5,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "GGY": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 83,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "GHA": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 567,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "GIB": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 19,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "GIN": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 2,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "informal_only"
+  },
+  "GMB": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 2,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "informal_only"
+  },
+  "GNB": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 1,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "GNQ": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "GRC": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 1158,
+      "subway": 12,
+      "tram": 4,
+      "trolleybus": 32
+    },
+    "transit_tier": "full_network"
+  },
+  "GRD": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 2,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "informal_only"
+  },
+  "GRL": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 7,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "informal_only"
+  },
+  "GTM": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 35,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "GUM": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "GUY": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 8,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "informal_only"
+  },
+  "HKG": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 1856,
+      "subway": 54,
+      "tram": 12,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "HMD": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "HND": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 1,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "HRV": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 1000,
+      "subway": 0,
+      "tram": 44,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "HTI": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 81,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "HUN": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 6233,
+      "subway": 9,
+      "tram": 128,
+      "trolleybus": 56
+    },
+    "transit_tier": "full_network"
+  },
+  "IDN": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 1100,
+      "subway": 4,
+      "tram": 1,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "IMN": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 69,
+      "subway": 0,
+      "tram": 3,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "IND": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 4658,
+      "subway": 125,
+      "tram": 25,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "IOT": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "IRL": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 832,
+      "subway": 0,
+      "tram": 6,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "IRN": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 892,
+      "subway": 31,
+      "tram": 0,
+      "trolleybus": 1
+    },
+    "transit_tier": "full_network"
+  },
+  "IRQ": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 25,
+      "subway": 7,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "ISL": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 164,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "ISR": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 1186,
+      "subway": 0,
+      "tram": 1,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "ITA": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 9864,
+      "subway": 50,
+      "tram": 111,
+      "trolleybus": 70
+    },
+    "transit_tier": "full_network"
+  },
+  "JAM": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 1,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "JEY": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 33,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "JOR": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 19,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "JPN": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 15714,
+      "subway": 139,
+      "tram": 83,
+      "trolleybus": 3
+    },
+    "transit_tier": "full_network"
+  },
+  "KAZ": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 264,
+      "subway": 3,
+      "tram": 26,
+      "trolleybus": 13
+    },
+    "transit_tier": "full_network"
+  },
+  "KEN": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 278,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "KGZ": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 40,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 3
+    },
+    "transit_tier": "local_network"
+  },
+  "KHM": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 36,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "KIR": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "KNA": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "KOR": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 3037,
+      "subway": 176,
+      "tram": 1,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "KWT": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 5,
+      "subway": 1,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "LAO": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 4,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "informal_only"
+  },
+  "LBN": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 36,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "LBR": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "LBY": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "LCA": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 5,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "informal_only"
+  },
+  "LIE": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 87,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "LKA": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 86,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "LSO": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "LTU": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 719,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 66
+    },
+    "transit_tier": "local_network"
+  },
+  "LUX": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 589,
+      "subway": 0,
+      "tram": 2,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "LVA": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 1238,
+      "subway": 0,
+      "tram": 33,
+      "trolleybus": 44
+    },
+    "transit_tier": "full_network"
+  },
+  "MAC": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 96,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "MAF": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "MAR": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 764,
+      "subway": 0,
+      "tram": 12,
+      "trolleybus": 2
+    },
+    "transit_tier": "full_network"
+  },
+  "MCO": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 56,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "MDA": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 279,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 94
+    },
+    "transit_tier": "local_network"
+  },
+  "MDG": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 220,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "MDV": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 6,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "informal_only"
+  },
+  "MEX": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 2442,
+      "subway": 32,
+      "tram": 0,
+      "trolleybus": 29
+    },
+    "transit_tier": "full_network"
+  },
+  "MHL": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 1,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "MKD": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 59,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "MLI": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 206,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "MLT": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 318,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "MMR": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 235,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "MNE": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 27,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "MNG": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 32,
+      "subway": 0,
+      "tram": 1,
+      "trolleybus": 4
+    },
+    "transit_tier": "local_network"
+  },
+  "MNP": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "MOZ": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 333,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "MRT": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 40,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "MSR": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "MUS": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 6,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "informal_only"
+  },
+  "MWI": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "MYS": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 482,
+      "subway": 4,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "NAM": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 15,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "NCL": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 40,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "NER": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "NFK": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "NGA": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 2,
+      "subway": 2,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "NIC": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 194,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "NIU": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "NLD": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 3995,
+      "subway": 24,
+      "tram": 95,
+      "trolleybus": 10
+    },
+    "transit_tier": "full_network"
+  },
+  "NOR": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 1296,
+      "subway": 20,
+      "tram": 16,
+      "trolleybus": 1
+    },
+    "transit_tier": "full_network"
+  },
+  "NPL": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 55,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "NRU": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 1,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "NZL": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 954,
+      "subway": 0,
+      "tram": 5,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "OMN": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 2,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "informal_only"
+  },
+  "PAK": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 17,
+      "subway": 2,
+      "tram": 0,
+      "trolleybus": 1
+    },
+    "transit_tier": "local_network"
+  },
+  "PAN": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 85,
+      "subway": 6,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "PCN": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "PER": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 1518,
+      "subway": 4,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "PHL": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 1412,
+      "subway": 2,
+      "tram": 1,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "PLW": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "PNG": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 1,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "POL": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 12713,
+      "subway": 4,
+      "tram": 532,
+      "trolleybus": 118
+    },
+    "transit_tier": "full_network"
+  },
+  "PRI": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 60,
+      "subway": 2,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "PRK": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 21,
+      "subway": 4,
+      "tram": 12,
+      "trolleybus": 61
+    },
+    "transit_tier": "local_network"
+  },
+  "PRT": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 4690,
+      "subway": 8,
+      "tram": 18,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "PRY": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 139,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "PYF": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 9,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "informal_only"
+  },
+  "QAT": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 7,
+      "subway": 8,
+      "tram": 4,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "ROU": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 1227,
+      "subway": 12,
+      "tram": 152,
+      "trolleybus": 98
+    },
+    "transit_tier": "full_network"
+  },
+  "RUS": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 21123,
+      "subway": 60,
+      "tram": 914,
+      "trolleybus": 1061
+    },
+    "transit_tier": "full_network"
+  },
+  "RWA": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 83,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "SAU": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 50,
+      "subway": 14,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "SDN": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 9,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "informal_only"
+  },
+  "SEN": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 25,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "SGP": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 872,
+      "subway": 21,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "SGS": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "SHN": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "SLB": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "SLE": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "SLV": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 11,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "SMR": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 21,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "SOM": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "SPM": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "SRB": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 661,
+      "subway": 0,
+      "tram": 24,
+      "trolleybus": 12
+    },
+    "transit_tier": "full_network"
+  },
+  "SSD": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "STP": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "SUR": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "SVK": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 2129,
+      "subway": 0,
+      "tram": 26,
+      "trolleybus": 77
+    },
+    "transit_tier": "full_network"
+  },
+  "SVN": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 527,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "SWE": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 4359,
+      "subway": 15,
+      "tram": 39,
+      "trolleybus": 2
+    },
+    "transit_tier": "full_network"
+  },
+  "SWZ": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 1,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "SXM": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "SYC": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 128,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "SYR": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 43,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "TCA": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 6,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "informal_only"
+  },
+  "TCD": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 1,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "TGO": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 38,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "THA": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 680,
+      "subway": 10,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "TJK": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 30,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 12
+    },
+    "transit_tier": "local_network"
+  },
+  "TKL": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "TKM": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 96,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "TLS": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 3,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "informal_only"
+  },
+  "TON": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "TTO": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 3,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "informal_only"
+  },
+  "TUN": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 22,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "TUR": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 2748,
+      "subway": 45,
+      "tram": 81,
+      "trolleybus": 3
+    },
+    "transit_tier": "full_network"
+  },
+  "TUV": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "TWN": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 4168,
+      "subway": 37,
+      "tram": 2,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "TZA": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 406,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "UGA": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 10,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "UKR": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 2089,
+      "subway": 14,
+      "tram": 255,
+      "trolleybus": 686
+    },
+    "transit_tier": "full_network"
+  },
+  "UNK": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 36,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "URY": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 45,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "USA": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 20905,
+      "subway": 230,
+      "tram": 154,
+      "trolleybus": 111
+    },
+    "transit_tier": "full_network"
+  },
+  "UZB": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 132,
+      "subway": 8,
+      "tram": 6,
+      "trolleybus": 2
+    },
+    "transit_tier": "full_network"
+  },
+  "VAT": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "VCT": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "VEN": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 89,
+      "subway": 16,
+      "tram": 0,
+      "trolleybus": 1
+    },
+    "transit_tier": "full_network"
+  },
+  "VGB": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "VIR": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "VNM": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 930,
+      "subway": 14,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "VUT": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "WLF": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "WSM": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  },
+  "YEM": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 200,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "ZAF": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 229,
+      "subway": 0,
+      "tram": 1,
+      "trolleybus": 0
+    },
+    "transit_tier": "full_network"
+  },
+  "ZMB": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 118,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "local_network"
+  },
+  "ZWE": {
+    "transit_checked": "2026-12-27",
+    "transit_counts": {
+      "bus": 0,
+      "subway": 0,
+      "tram": 0,
+      "trolleybus": 0
+    },
+    "transit_tier": "no_public_transit"
+  }
+}

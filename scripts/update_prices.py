@@ -1,4 +1,4 @@
-"""Build a deterministic v1 snapshot from national pump prices, in local currency."""
+"""Update v1 national fuel and food indices, urban prices and OSM route summaries."""
 import csv
 import io
 import json
@@ -71,30 +71,64 @@ def save(path, content):
     os.replace(tmp.name, path)
 
 
+def attempt(label, callback, fallback):
+    try:
+        return callback()
+    except Exception as exc:
+        print(f"{label} unavailable: {exc}. Retaining previous data.")
+        return fallback
+
+
 def main():
+    import argparse
+    import price_sources as sources
+    cli=argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--cached-routes",action="store_true",help="Use OSM cache without sending route queries")
+    options=cli.parse_args()
     catalog = json.loads((ROOT / "assets/countries.json").read_text(encoding="utf-8-sig"))
     currencies = {c["iso3"]: c["currency"] for c in catalog}
-    for attempt in range(3):
-        try:
-            with urlopen(URL, timeout=60) as response:
-                payload = response.read()
-            rows = collect(io.StringIO(payload.decode("utf-8-sig")), currencies, date.today())
-            break
-        except (OSError, HTTPException):
-            if attempt == 2:
-                raise
-            time.sleep(2 ** attempt)
-    old = json.loads(PATHS[0].read_text(encoding="utf-8"))["countries"] if PATHS[0].exists() else {}
-    if len(rows) < max(10, len(old) * 0.75):
-        raise RuntimeError("Insufficient recent observations. Keeping the last snapshot.")
-    for code, row in old.items():
-        if code in rows and row["currency"] == currencies.get(code) and row["date"] > rows[code]["date"]:
-            rows[code] = row
+    today = date.today()
+    old = {}
+    for path in reversed(PATHS):
+        if path.exists():
+            try:
+                previous=json.loads(path.read_text(encoding="utf-8-sig"))
+                if previous.get("version")!=1 or not isinstance(previous.get("countries"),dict):
+                    raise ValueError("Invalid saved price book")
+                old.update(previous["countries"])
+            except (ValueError,AttributeError,OSError) as exc:
+                print("Failed to read",path,exc)
+    if not old and any(path.exists() for path in PATHS):
+        raise RuntimeError("No valid backup. Check previous snapshots before writing.")
+    fuel = attempt("PetrolCast", lambda: collect(io.StringIO(sources.download(URL, 90)), currencies, today), {})
+    food = attempt("ICP", lambda: sources.food_index(sources.download(sources.ICP)), {})
+    codes = json.loads((ROOT / "scripts/iso_codes.json").read_text())
+    world = attempt("World Bank", lambda: sources.mappings(json.loads(sources.download(sources.WB))), {})
+    codes.update({k:v for k,v in world.items() if k in currencies and v.isalpha() and k not in codes})
+    codes={k:v for k,v in codes.items() if k in currencies and len(v)==2 and v.isalpha()}
+    tickets = attempt("CostCompass", lambda: sources.fares(io.StringIO(sources.download(sources.CC)),
+                      {v:k for k,v in codes.items()},currencies,json.loads(sources.download(sources.FX)),today,old), {})
+    cache = ROOT / "data/transit_cache.json"
+    if options.cached_routes:
+        transit=json.loads(cache.read_text()) if cache.exists() else {}
+    else:
+        transit = attempt("Overpass", lambda: sources.routes(codes, cache, today), {})
+    rows = sources.merge(old,currencies,fuel,food,transit,tickets)
+    for code,estimate in sources.regional_food(rows,catalog).items():
+        if code in rows and rows[code].get("food_year",0)>estimate["food_year"]:
+            continue
+        if currencies[code]:
+            rows.setdefault(code,{"currency":currencies[code]}).update(estimate)
+    if not cache.exists():
+        save(cache,b"{}"+bytes([10]))
+    if not rows:
+        raise RuntimeError("No usable records")
     content = (json.dumps({"version": 1, "countries": rows}, ensure_ascii=False,
                           sort_keys=True, indent=2, allow_nan=False) + chr(10)).encode()
     for path in PATHS:
         save(path, content)
-    print(len(rows), "countries covered, latest observation", max(r["date"] for r in rows.values()))
+    for key in ("petrol_l","food_pli","casual_meal","transit_tier","transit_single_ticket","transit_pass_month"):
+        print(key,sum(key in row for row in rows.values()))
 
 
 if __name__ == "__main__":

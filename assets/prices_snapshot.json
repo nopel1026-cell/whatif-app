@@ -1,220 +1,4309 @@
 {
   "countries": {
+    "ABW": {
+      "casual_meal": 29.535,
+      "currency": "AWG",
+      "fare_city": "Aruba",
+      "fare_currency": "AWG",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.488701,
+      "food_year": 2021,
+      "meal_city": "Aruba",
+      "meal_currency": "AWG",
+      "meal_date": "2026-12-21",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 11,
+        "subway": 0,
+        "tram": 1,
+        "trolleybus": 0
+      },
+      "transit_single_ticket": 4.475,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "local_network"
+    },
+    "AFG": {
+      "currency": "AFN",
+      "food_pli": 0.9851035,
+      "food_region": "MEA",
+      "food_sample": 19,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "AGO": {
+      "currency": "AOA",
+      "food_pli": 0.7361505,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 3,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "informal_only"
+    },
+    "AIA": {
+      "currency": "XCD",
+      "food_pli": 1.4698632,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "ALA": {
+      "currency": "EUR",
+      "food_pli": 0.9537457,
+      "food_region": "ECS",
+      "food_sample": 46,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 21,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "ALB": {
+      "currency": "ALL",
+      "food_pli": 0.8356616,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 67,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "AND": {
+      "currency": "EUR",
+      "food_pli": 0.9537457,
+      "food_region": "ECS",
+      "food_sample": 46,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 19,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "ARE": {
+      "casual_meal": 26.51545,
+      "currency": "AED",
+      "fare_city": "Dubai",
+      "fare_currency": "AED",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.1816017,
+      "food_year": 2021,
+      "meal_city": "Dubai",
+      "meal_currency": "AED",
+      "meal_date": "2026-12-23",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 75,
+        "subway": 6,
+        "tram": 3,
+        "trolleybus": 0
+      },
+      "transit_pass_month": 349.98925,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 3.01145,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "ARG": {
+      "casual_meal": 13642.494849,
+      "currency": "ARS",
+      "fare_city": "Buenos Aires",
+      "fare_currency": "ARS",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.7013639,
+      "food_year": 2021,
+      "meal_city": "Buenos Aires",
+      "meal_currency": "ARS",
+      "meal_date": "2026-12-21",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 4006,
+        "subway": 12,
+        "tram": 6,
+        "trolleybus": 8
+      },
+      "transit_single_ticket": 994.255897,
+      "transit_single_ticket_date": "2026-12-23",
+      "transit_tier": "full_network"
+    },
+    "ARM": {
+      "currency": "AMD",
+      "fare_city": "Yerevan",
+      "fare_currency": "AMD",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.6361715,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 96,
+        "subway": 4,
+        "tram": 0,
+        "trolleybus": 10
+      },
+      "transit_pass_month": 8953.796152,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 150.243483,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "ASM": {
+      "currency": "USD",
+      "food_pli": 0.8420414,
+      "food_region": "EAS",
+      "food_sample": 18,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "ATF": {
+      "currency": "EUR",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "ATG": {
+      "currency": "XCD",
+      "food_pli": 1.3679555,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "AUS": {
+      "casual_meal": 20.396867,
+      "currency": "AUD",
+      "fare_city": "Melbourne",
+      "fare_currency": "AUD",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.272379,
+      "food_year": 2021,
+      "meal_city": "Perth",
+      "meal_currency": "AUD",
+      "meal_date": "2026-12-23",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 5058,
+        "subway": 2,
+        "tram": 104,
+        "trolleybus": 0
+      },
+      "transit_pass_month": 101.907654,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 2.837158,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
     "AUT": {
+      "casual_meal": 14.878768,
       "currency": "EUR",
       "date": "2026-11-09",
+      "fare_city": "Salzburg",
+      "fare_currency": "EUR",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.0780514,
+      "food_year": 2021,
+      "meal_city": "Vienna",
+      "meal_currency": "EUR",
+      "meal_date": "2026-12-21",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
       "petrol_l": 1.67,
-      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 11836,
+        "subway": 16,
+        "tram": 123,
+        "trolleybus": 41
+      },
+      "transit_pass_month": 70.889107,
+      "transit_pass_month_date": "2026-12-23",
+      "transit_single_ticket": 2.598177,
+      "transit_single_ticket_date": "2026-12-23",
+      "transit_tier": "full_network"
+    },
+    "AZE": {
+      "currency": "AZN",
+      "fare_city": "Baku",
+      "fare_currency": "AZN",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.5224048,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 434,
+        "subway": 14,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_single_ticket": 0.594807,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "BDI": {
+      "currency": "BIF",
+      "food_pli": 0.7208121,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 1,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
     },
     "BEL": {
+      "casual_meal": 13.981556,
       "currency": "EUR",
       "date": "2026-11-09",
+      "fare_city": "Brussels",
+      "fare_currency": "EUR",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.0609054,
+      "food_year": 2021,
+      "meal_city": "Brussels",
+      "meal_currency": "EUR",
+      "meal_date": "2026-12-23",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
       "petrol_l": 1.8435,
-      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 6817,
+        "subway": 13,
+        "tram": 121,
+        "trolleybus": 0
+      },
+      "transit_pass_month": 55.907533,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 2.691636,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "BEN": {
+      "currency": "XOF",
+      "food_pli": 0.8455807,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "BES": {
+      "currency": "USD",
+      "food_pli": 1.0608894,
+      "food_region": "LCN",
+      "food_sample": 34,
+      "food_year": 2021
+    },
+    "BFA": {
+      "currency": "XOF",
+      "food_pli": 0.6504716,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 134,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "BGD": {
+      "currency": "BDT",
+      "food_pli": 0.7337225,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 2,
+        "subway": 3,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
     },
     "BGR": {
       "currency": "EUR",
       "date": "2026-11-09",
+      "fare_city": "Sofia",
+      "fare_currency": "EUR",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.8015642,
+      "food_year": 2021,
       "petrol_l": 1.5821,
-      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 605,
+        "subway": 8,
+        "tram": 34,
+        "trolleybus": 66
+      },
+      "transit_pass_month": 25.458395,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 0.794407,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "BHR": {
+      "currency": "BHD",
+      "food_pli": 1.0269986,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "BHS": {
+      "casual_meal": 12.47,
+      "currency": "BSD",
+      "food_pli": 1.2500172,
+      "food_year": 2017,
+      "meal_city": "Nassau",
+      "meal_currency": "BSD",
+      "meal_date": "2026-12-21",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 43,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "BIH": {
+      "currency": "BAM",
+      "food_pli": 0.7903361,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 158,
+        "subway": 0,
+        "tram": 12,
+        "trolleybus": 12
+      },
+      "transit_tier": "full_network"
+    },
+    "BLM": {
+      "currency": "EUR",
+      "food_pli": 1.0608894,
+      "food_region": "LCN",
+      "food_sample": 34,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "BLR": {
+      "currency": "BYN",
+      "food_pli": 0.5151853,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 1906,
+        "subway": 6,
+        "tram": 34,
+        "trolleybus": 384
+      },
+      "transit_tier": "full_network"
+    },
+    "BLZ": {
+      "currency": "BZD",
+      "food_pli": 0.9460283,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 4,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "informal_only"
+    },
+    "BMU": {
+      "currency": "BMD",
+      "food_pli": 1.7847246,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 48,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "BOL": {
+      "casual_meal": 43.561077,
+      "currency": "BOB",
+      "food_pli": 0.5917083,
+      "food_year": 2021,
+      "meal_city": "La Paz",
+      "meal_currency": "BOB",
+      "meal_date": "2026-12-21",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 1012,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "BRA": {
+      "casual_meal": 35.809474,
+      "currency": "BRL",
+      "fare_city": "Sao Paulo",
+      "fare_currency": "BRL",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.6928746,
+      "food_year": 2021,
+      "meal_city": "Florianopolis",
+      "meal_currency": "BRL",
+      "meal_date": "2026-12-23",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 8522,
+        "subway": 44,
+        "tram": 14,
+        "trolleybus": 18
+      },
+      "transit_pass_month": 408.928377,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 5.252809,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "BRB": {
+      "currency": "BBD",
+      "fare_city": "Bridgetown",
+      "fare_currency": "BBD",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.5358706,
+      "food_year": 2017,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 21,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_single_ticket": 3.48,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "local_network"
+    },
+    "BRN": {
+      "currency": "BND",
+      "food_pli": 0.873374,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 48,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "BTN": {
+      "currency": "BTN",
+      "food_pli": 0.658542,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "BVT": {
+      "currency": "",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "BWA": {
+      "currency": "BWP",
+      "food_pli": 0.7788675,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "CAF": {
+      "currency": "XAF",
+      "food_pli": 1.031499,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
     },
     "CAN": {
+      "casual_meal": 21.565976,
       "currency": "CAD",
       "date": "2026-09-30",
+      "fare_city": "Vancouver",
+      "fare_currency": "CAD",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.2512196,
+      "food_year": 2021,
+      "meal_city": "Niagara Falls",
+      "meal_currency": "CAD",
+      "meal_date": "2026-12-23",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
       "petrol_l": 1.843,
-      "source": "Statistics Canada, table 18-10-0001-01, Statistics Canada Open Licence. No endorsement by Statistics Canada · PetrolCast https://petrolcast.com"
+      "source": "Statistics Canada, table 18-10-0001-01, Statistics Canada Open Licence. No endorsement by Statistics Canada · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 5646,
+        "subway": 24,
+        "tram": 37,
+        "trolleybus": 38
+      },
+      "transit_pass_month": 117.084739,
+      "transit_pass_month_date": "2026-12-23",
+      "transit_single_ticket": 3.501063,
+      "transit_single_ticket_date": "2026-12-23",
+      "transit_tier": "full_network"
+    },
+    "CCK": {
+      "currency": "AUD",
+      "food_pli": 0.8420414,
+      "food_region": "EAS",
+      "food_sample": 18,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 2,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "informal_only"
+    },
+    "CHE": {
+      "casual_meal": 19.449398,
+      "currency": "CHF",
+      "fare_city": "Zurich",
+      "fare_currency": "CHF",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.6604548,
+      "food_year": 2021,
+      "meal_city": "Zurich",
+      "meal_currency": "CHF",
+      "meal_date": "2026-12-23",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 6353,
+        "subway": 4,
+        "tram": 112,
+        "trolleybus": 126
+      },
+      "transit_pass_month": 90.588249,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 4.775985,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "CHL": {
+      "casual_meal": 10819.654881,
+      "currency": "CLP",
+      "fare_city": "Santiago",
+      "fare_currency": "CLP",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.0718739,
+      "food_year": 2021,
+      "meal_city": "Santiago",
+      "meal_currency": "CLP",
+      "meal_date": "2026-12-21",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 630,
+        "subway": 28,
+        "tram": 1,
+        "trolleybus": 1
+      },
+      "transit_single_ticket": 801.080352,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "CHN": {
+      "casual_meal": 38.392512,
+      "currency": "CNY",
+      "fare_city": "Shanghai",
+      "fare_currency": "CNY",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.1161945,
+      "food_year": 2021,
+      "meal_city": "Shenzhen",
+      "meal_currency": "CNY",
+      "meal_date": "2026-12-21",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 30284,
+        "subway": 834,
+        "tram": 73,
+        "trolleybus": 157
+      },
+      "transit_pass_month": 269.282674,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 3.009866,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "CIV": {
+      "currency": "XOF",
+      "food_pli": 0.7814453,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 1241,
+        "subway": 1,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "full_network"
+    },
+    "CMR": {
+      "currency": "XAF",
+      "food_pli": 0.7574809,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 2,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "informal_only"
+    },
+    "COD": {
+      "currency": "CDF",
+      "food_pli": 0.9012622,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 4,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "informal_only"
+    },
+    "COG": {
+      "currency": "XAF",
+      "food_pli": 0.9565295,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "COK": {
+      "currency": "NZD",
+      "food_pli": 0.8420414,
+      "food_region": "EAS",
+      "food_sample": 18,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 2,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "informal_only"
+    },
+    "COL": {
+      "casual_meal": 37363.210641,
+      "currency": "COP",
+      "fare_city": "Medellin",
+      "fare_currency": "COP",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.6737593,
+      "food_year": 2021,
+      "meal_city": "Cali",
+      "meal_currency": "COP",
+      "meal_date": "2026-12-23",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 1389,
+        "subway": 7,
+        "tram": 2,
+        "trolleybus": 0
+      },
+      "transit_single_ticket": 4387.606387,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "COM": {
+      "currency": "KMF",
+      "food_pli": 1.4139002,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "CPV": {
+      "currency": "CVE",
+      "food_pli": 0.8527796,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 261,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "CRI": {
+      "currency": "CRC",
+      "fare_city": "San Jose",
+      "fare_currency": "CRC",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.0683707,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 102,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_single_ticket": 332.1959,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "local_network"
+    },
+    "CUB": {
+      "casual_meal": 118.56,
+      "currency": "CUP",
+      "food_pli": 1.0608894,
+      "food_region": "LCN",
+      "food_sample": 34,
+      "food_year": 2021,
+      "meal_city": "Havana",
+      "meal_currency": "CUP",
+      "meal_date": "2026-12-20",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 664,
+        "subway": 0,
+        "tram": 1,
+        "trolleybus": 0
+      },
+      "transit_tier": "full_network"
+    },
+    "CUW": {
+      "currency": "XCG",
+      "food_pli": 1.2525916,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 40,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "CXR": {
+      "currency": "AUD",
+      "food_pli": 0.8420414,
+      "food_region": "EAS",
+      "food_sample": 18,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "CYM": {
+      "currency": "KYD",
+      "food_pli": 1.8498574,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 1,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
     },
     "CYP": {
       "currency": "EUR",
       "date": "2026-11-09",
+      "food_pli": 1.0985665,
+      "food_year": 2021,
       "petrol_l": 1.6993,
-      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 382,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
     },
     "CZE": {
+      "casual_meal": 209.476715,
       "currency": "CZK",
       "date": "2026-11-09",
+      "fare_city": "Prague",
+      "fare_currency": "CZK",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.8993272,
+      "food_year": 2021,
+      "meal_city": "Prague",
+      "meal_currency": "CZK",
+      "meal_date": "2026-12-21",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
       "petrol_l": 40.278,
-      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 3592,
+        "subway": 6,
+        "tram": 181,
+        "trolleybus": 277
+      },
+      "transit_pass_month": 548.847288,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 38.876683,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
     },
     "DEU": {
+      "casual_meal": 16.906842,
       "currency": "EUR",
       "date": "2026-11-09",
+      "fare_city": "Munich",
+      "fare_currency": "EUR",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.0470551,
+      "food_year": 2021,
+      "meal_city": "Hamburg",
+      "meal_currency": "EUR",
+      "meal_date": "2026-12-23",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
       "petrol_l": 2.067,
-      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 56305,
+        "subway": 131,
+        "tram": 969,
+        "trolleybus": 22
+      },
+      "transit_pass_month": 71.290983,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 4.196336,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "DJI": {
+      "currency": "DJF",
+      "food_pli": 1.0963366,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "DMA": {
+      "currency": "XCD",
+      "food_pli": 1.3752331,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
     },
     "DNK": {
       "currency": "DKK",
       "date": "2026-11-09",
+      "fare_city": "Copenhagen",
+      "fare_currency": "DKK",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.205355,
+      "food_year": 2021,
       "petrol_l": 17.87,
-      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 720,
+        "subway": 8,
+        "tram": 2,
+        "trolleybus": 0
+      },
+      "transit_pass_month": 528.983232,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 23.955803,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "DOM": {
+      "currency": "DOP",
+      "fare_city": "Santo Domingo",
+      "fare_currency": "DOP",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.7858057,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 14,
+        "subway": 4,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_single_ticket": 19.438861,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "local_network"
+    },
+    "DZA": {
+      "currency": "DZD",
+      "fare_city": "Algiers",
+      "fare_currency": "DZD",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.6140044,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 218,
+        "subway": 4,
+        "tram": 16,
+        "trolleybus": 0
+      },
+      "transit_pass_month": 1836.002116,
+      "transit_pass_month_date": "2026-12-14",
+      "transit_single_ticket": 50.416534,
+      "transit_single_ticket_date": "2026-12-14",
+      "transit_tier": "full_network"
+    },
+    "ECU": {
+      "casual_meal": 7.74,
+      "currency": "USD",
+      "fare_city": "Quito",
+      "fare_currency": "USD",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.8535355,
+      "food_year": 2021,
+      "meal_city": "Quito",
+      "meal_currency": "USD",
+      "meal_date": "2026-12-23",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 760,
+        "subway": 2,
+        "tram": 2,
+        "trolleybus": 6
+      },
+      "transit_single_ticket": 0.35,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "EGY": {
+      "casual_meal": 266.69316,
+      "currency": "EGP",
+      "fare_city": "Cairo",
+      "fare_currency": "EGP",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.5478546,
+      "food_year": 2021,
+      "meal_city": "Cairo",
+      "meal_currency": "EGP",
+      "meal_date": "2026-12-21",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 6,
+        "subway": 9,
+        "tram": 22,
+        "trolleybus": 0
+      },
+      "transit_pass_month": 387.378549,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 9.697933,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "local_network"
+    },
+    "ERI": {
+      "currency": "ERN",
+      "food_pli": 0.7814453,
+      "food_region": "SSF",
+      "food_sample": 47,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "ESH": {
+      "currency": "MAD",
+      "food_pli": 0.7814453,
+      "food_region": "SSF",
+      "food_sample": 47,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
     },
     "ESP": {
+      "casual_meal": 10.785238,
       "currency": "EUR",
       "date": "2026-11-09",
+      "fare_city": "Valencia",
+      "fare_currency": "EUR",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.982689,
+      "food_year": 2021,
+      "meal_city": "Valencia",
+      "meal_currency": "EUR",
+      "meal_date": "2026-12-23",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
       "petrol_l": 1.7299,
-      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 9742,
+        "subway": 80,
+        "tram": 66,
+        "trolleybus": 1
+      },
+      "transit_pass_month": 20.962988,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 1.495354,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
     },
     "EST": {
       "currency": "EUR",
       "date": "2026-11-09",
+      "food_pli": 0.9824337,
+      "food_year": 2021,
       "petrol_l": 1.805,
-      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 723,
+        "subway": 0,
+        "tram": 14,
+        "trolleybus": 7
+      },
+      "transit_tier": "full_network"
+    },
+    "ETH": {
+      "casual_meal": 845.562614,
+      "currency": "ETB",
+      "food_pli": 0.6364625,
+      "food_year": 2021,
+      "meal_city": "Addis Ababa",
+      "meal_currency": "ETB",
+      "meal_date": "2026-12-21",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 402,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
     },
     "FIN": {
+      "casual_meal": 16.121781,
       "currency": "EUR",
       "date": "2026-11-09",
+      "fare_city": "Helsinki",
+      "fare_currency": "EUR",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.1413987,
+      "food_year": 2021,
+      "meal_city": "Helsinki",
+      "meal_currency": "EUR",
+      "meal_date": "2026-12-21",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
       "petrol_l": 2.1436,
-      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 2054,
+        "subway": 4,
+        "tram": 34,
+        "trolleybus": 0
+      },
+      "transit_pass_month": 73.786354,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 3.299124,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "FJI": {
+      "currency": "FJD",
+      "fare_city": "Fiji",
+      "fare_currency": "FJD",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.8107089,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 1,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_single_ticket": 1.02099,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "no_public_transit"
+    },
+    "FLK": {
+      "currency": "FKP",
+      "food_pli": 1.0608894,
+      "food_region": "LCN",
+      "food_sample": 34,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
     },
     "FRA": {
+      "casual_meal": 15.570369,
       "currency": "EUR",
       "date": "2026-11-09",
+      "fare_city": "Saint-Tropez",
+      "fare_currency": "EUR",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.1052809,
+      "food_year": 2021,
+      "meal_city": "Paris",
+      "meal_currency": "EUR",
+      "meal_date": "2026-12-23",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
       "petrol_l": 2.0881,
-      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 26075,
+        "subway": 64,
+        "tram": 254,
+        "trolleybus": 32
+      },
+      "transit_pass_month": 32.944509,
+      "transit_pass_month_date": "2026-12-23",
+      "transit_single_ticket": 2.196301,
+      "transit_single_ticket_date": "2026-12-23",
+      "transit_tier": "full_network"
+    },
+    "FRO": {
+      "currency": "DKK",
+      "food_pli": 0.9537457,
+      "food_region": "ECS",
+      "food_sample": 46,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 74,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "FSM": {
+      "currency": "USD",
+      "food_pli": 0.8420414,
+      "food_region": "EAS",
+      "food_sample": 18,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "GAB": {
+      "currency": "XAF",
+      "food_pli": 1.0586029,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 4,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "informal_only"
     },
     "GBR": {
+      "casual_meal": 8.687253,
       "currency": "GBP",
       "date": "2026-11-09",
+      "fare_city": "Manchester",
+      "fare_currency": "GBP",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.9498324,
+      "food_year": 2021,
+      "meal_city": "Manchester",
+      "meal_currency": "GBP",
+      "meal_date": "2026-12-23",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
       "petrol_l": 1.7071,
-      "source": "DESNZ, weekly road fuel prices. Contains public sector information licensed under the Open Government Licence v3.0 · PetrolCast https://petrolcast.com"
+      "source": "DESNZ, weekly road fuel prices. Contains public sector information licensed under the Open Government Licence v3.0 · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 13725,
+        "subway": 99,
+        "tram": 65,
+        "trolleybus": 1
+      },
+      "transit_pass_month": 79.921168,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 2.001743,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "GEO": {
+      "currency": "GEL",
+      "fare_city": "Tbilisi",
+      "fare_currency": "GEL",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.6953409,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 653,
+        "subway": 5,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_pass_month": 40.004646,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 1.00852,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "GGY": {
+      "currency": "GBP",
+      "food_pli": 0.9537457,
+      "food_region": "ECS",
+      "food_sample": 46,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 83,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "GHA": {
+      "currency": "GHS",
+      "food_pli": 0.9568547,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 567,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "GIB": {
+      "currency": "GIP",
+      "food_pli": 0.9537457,
+      "food_region": "ECS",
+      "food_sample": 46,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 19,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "GIN": {
+      "currency": "GNF",
+      "food_pli": 0.8149759,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 2,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "informal_only"
+    },
+    "GLP": {
+      "currency": "EUR",
+      "food_pli": 1.0608894,
+      "food_region": "LCN",
+      "food_sample": 34,
+      "food_year": 2021
+    },
+    "GMB": {
+      "currency": "GMD",
+      "food_pli": 0.6955084,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 2,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "informal_only"
+    },
+    "GNB": {
+      "currency": "XOF",
+      "food_pli": 0.8673012,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 1,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "GNQ": {
+      "currency": "XAF",
+      "food_pli": 1.1489571,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
     },
     "GRC": {
+      "casual_meal": 9.78522,
       "currency": "EUR",
       "date": "2026-11-09",
+      "fare_city": "Crete",
+      "fare_currency": "EUR",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.0694013,
+      "food_year": 2021,
+      "meal_city": "Thessaloniki",
+      "meal_currency": "EUR",
+      "meal_date": "2026-12-23",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
       "petrol_l": 2.042,
-      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 1158,
+        "subway": 12,
+        "tram": 4,
+        "trolleybus": 32
+      },
+      "transit_pass_month": 69.889089,
+      "transit_pass_month_date": "2026-12-23",
+      "transit_single_ticket": 1.299088,
+      "transit_single_ticket_date": "2026-12-23",
+      "transit_tier": "full_network"
+    },
+    "GRD": {
+      "currency": "XCD",
+      "food_pli": 1.4278772,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 2,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "informal_only"
+    },
+    "GRL": {
+      "currency": "DKK",
+      "food_pli": 0.9537457,
+      "food_region": "ECS",
+      "food_sample": 46,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 7,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "informal_only"
+    },
+    "GTM": {
+      "currency": "GTQ",
+      "food_pli": 0.7888967,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 35,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "GUF": {
+      "currency": "EUR",
+      "food_pli": 1.0608894,
+      "food_region": "LCN",
+      "food_sample": 34,
+      "food_year": 2021
+    },
+    "GUM": {
+      "currency": "USD",
+      "food_pli": 0.8420414,
+      "food_region": "EAS",
+      "food_sample": 18,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "GUY": {
+      "currency": "GYD",
+      "food_pli": 1.094156,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 8,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "informal_only"
     },
     "HKG": {
+      "casual_meal": 79.557943,
       "currency": "HKD",
       "date": "2026-11-18",
+      "fare_city": "Hong Kong",
+      "fare_currency": "HKD",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.446077,
+      "food_year": 2021,
+      "meal_city": "Hong Kong",
+      "meal_currency": "HKD",
+      "meal_date": "2026-12-21",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
       "petrol_l": 34.72,
-      "source": "Consumer Council, DATA.GOV.HK. Owned by Hong Kong SAR Government and Consumer Council · PetrolCast https://petrolcast.com"
+      "source": "Consumer Council, DATA.GOV.HK. Owned by Hong Kong SAR Government and Consumer Council · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 1856,
+        "subway": 54,
+        "tram": 12,
+        "trolleybus": 0
+      },
+      "transit_single_ticket": 10.581598,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "HMD": {
+      "currency": "",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "HND": {
+      "currency": "HNL",
+      "food_pli": 0.8070657,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 1,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
     },
     "HRV": {
+      "casual_meal": 13.476874,
       "currency": "EUR",
       "date": "2026-11-09",
+      "fare_city": "Zagreb",
+      "fare_currency": "EUR",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.9786314,
+      "food_year": 2021,
+      "meal_city": "Zagreb",
+      "meal_currency": "EUR",
+      "meal_date": "2026-12-21",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
       "petrol_l": 1.7488,
-      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 1000,
+        "subway": 0,
+        "tram": 44,
+        "trolleybus": 0
+      },
+      "transit_pass_month": 47.70178,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 1.327126,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "HTI": {
+      "currency": "HTG",
+      "food_pli": 0.7810209,
+      "food_year": 2017,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 81,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
     },
     "HUN": {
       "currency": "HUF",
       "date": "2026-11-09",
+      "fare_city": "Budapest",
+      "fare_currency": "HUF",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.8576403,
+      "food_year": 2021,
       "petrol_l": 635.2347,
-      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 6233,
+        "subway": 9,
+        "tram": 128,
+        "trolleybus": 56
+      },
+      "transit_pass_month": 8936.090992,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 499.299382,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "IDN": {
+      "casual_meal": 65060.994991,
+      "currency": "IDR",
+      "fare_city": "Jakarta",
+      "fare_currency": "IDR",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.7642181,
+      "food_year": 2021,
+      "meal_city": "Lombok",
+      "meal_currency": "IDR",
+      "meal_date": "2026-12-23",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 1100,
+        "subway": 4,
+        "tram": 1,
+        "trolleybus": 0
+      },
+      "transit_single_ticket": 3501.866586,
+      "transit_single_ticket_date": "2026-12-22",
+      "transit_tier": "full_network"
+    },
+    "IMN": {
+      "currency": "GBP",
+      "food_pli": 0.9537457,
+      "food_region": "ECS",
+      "food_sample": 46,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 69,
+        "subway": 0,
+        "tram": 3,
+        "trolleybus": 0
+      },
+      "transit_tier": "full_network"
+    },
+    "IND": {
+      "casual_meal": 302.076044,
+      "currency": "INR",
+      "fare_city": "Delhi",
+      "fare_currency": "INR",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.5007735,
+      "food_year": 2021,
+      "meal_city": "Goa",
+      "meal_currency": "INR",
+      "meal_date": "2026-12-21",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 4658,
+        "subway": 125,
+        "tram": 25,
+        "trolleybus": 0
+      },
+      "transit_pass_month": 1006.610324,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 11.153577,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "IOT": {
+      "currency": "USD",
+      "food_pli": 0.7814453,
+      "food_region": "SSF",
+      "food_sample": 47,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
     },
     "IRL": {
+      "casual_meal": 14.280627,
       "currency": "EUR",
       "date": "2026-11-09",
+      "fare_city": "Dublin",
+      "fare_currency": "EUR",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.2002848,
+      "food_year": 2021,
+      "meal_city": "Dublin",
+      "meal_currency": "EUR",
+      "meal_date": "2026-12-21",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
       "petrol_l": 1.9584,
-      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 832,
+        "subway": 0,
+        "tram": 6,
+        "trolleybus": 0
+      },
+      "transit_pass_month": 95.852166,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 2.000035,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "IRN": {
+      "currency": "IRR",
+      "food_pli": 0.7719059,
+      "food_year": 2017,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 892,
+        "subway": 31,
+        "tram": 0,
+        "trolleybus": 1
+      },
+      "transit_tier": "full_network"
+    },
+    "IRQ": {
+      "currency": "IQD",
+      "food_pli": 0.8049089,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 25,
+        "subway": 7,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "ISL": {
+      "casual_meal": 4095.994829,
+      "currency": "ISK",
+      "fare_city": "Reykjavik",
+      "fare_currency": "ISK",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.3982107,
+      "food_year": 2021,
+      "meal_city": "Reykjavik",
+      "meal_currency": "ISK",
+      "meal_date": "2026-12-21",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 164,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_pass_month": 11930.045055,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 685.41593,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "local_network"
+    },
+    "ISR": {
+      "currency": "ILS",
+      "fare_city": "Tel Aviv",
+      "fare_currency": "ILS",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.6276617,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 1186,
+        "subway": 0,
+        "tram": 1,
+        "trolleybus": 0
+      },
+      "transit_pass_month": 137.96309,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 7.946727,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
     },
     "ITA": {
+      "casual_meal": 13.729215,
       "currency": "EUR",
       "date": "2026-11-09",
+      "fare_city": "Florence",
+      "fare_currency": "EUR",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.0618363,
+      "food_year": 2021,
+      "meal_city": "Venice",
+      "meal_currency": "EUR",
+      "meal_date": "2026-12-23",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
       "petrol_l": 1.9954,
-      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 9864,
+        "subway": 50,
+        "tram": 111,
+        "trolleybus": 70
+      },
+      "transit_pass_month": 42.131588,
+      "transit_pass_month_date": "2026-12-23",
+      "transit_single_ticket": 2.000035,
+      "transit_single_ticket_date": "2026-12-23",
+      "transit_tier": "full_network"
+    },
+    "JAM": {
+      "casual_meal": 2097.61912,
+      "currency": "JMD",
+      "fare_city": "Kingston",
+      "fare_currency": "JMD",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.053408,
+      "food_year": 2021,
+      "meal_city": "Kingston",
+      "meal_currency": "JMD",
+      "meal_date": "2026-12-21",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 1,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_single_ticket": 99.735853,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "no_public_transit"
+    },
+    "JEY": {
+      "currency": "GBP",
+      "food_pli": 0.9537457,
+      "food_region": "ECS",
+      "food_sample": 46,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 33,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "JOR": {
+      "currency": "JOD",
+      "food_pli": 0.8544274,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 19,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "JPN": {
+      "casual_meal": 901.750065,
+      "currency": "JPY",
+      "fare_city": "Tokyo",
+      "fare_currency": "JPY",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.6405434,
+      "food_year": 2021,
+      "meal_city": "Tokyo",
+      "meal_currency": "JPY",
+      "meal_date": "2026-12-21",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 15714,
+        "subway": 139,
+        "tram": 83,
+        "trolleybus": 3
+      },
+      "transit_pass_month": 17686.929005,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 179.702437,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "KAZ": {
+      "currency": "KZT",
+      "fare_city": "Almaty",
+      "fare_currency": "KZT",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.5512671,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 264,
+        "subway": 3,
+        "tram": 26,
+        "trolleybus": 13
+      },
+      "transit_pass_month": 9770.051815,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 119.48323,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "KEN": {
+      "currency": "KES",
+      "food_pli": 0.796618,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 278,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "KGZ": {
+      "currency": "KGS",
+      "fare_city": "Bishkek",
+      "fare_currency": "KGS",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.5785126,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 40,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 3
+      },
+      "transit_pass_month": 1019.703601,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 16.616096,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "local_network"
+    },
+    "KHM": {
+      "casual_meal": 19166.395494,
+      "currency": "KHR",
+      "food_pli": 0.7676462,
+      "food_year": 2021,
+      "meal_city": "Siem Reap",
+      "meal_currency": "KHR",
+      "meal_date": "2026-12-21",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 36,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "KIR": {
+      "currency": "AUD",
+      "food_pli": 0.8420414,
+      "food_region": "EAS",
+      "food_sample": 18,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "KNA": {
+      "currency": "XCD",
+      "food_pli": 1.313177,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "KOR": {
+      "casual_meal": 8840.29974,
+      "currency": "KRW",
+      "fare_city": "Seoul",
+      "fare_currency": "KRW",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.7520137,
+      "food_year": 2021,
+      "meal_city": "Seoul",
+      "meal_currency": "KRW",
+      "meal_date": "2026-12-21",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 3037,
+        "subway": 176,
+        "tram": 1,
+        "trolleybus": 0
+      },
+      "transit_pass_month": 68185.151773,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 1549.055544,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "KWT": {
+      "currency": "KWD",
+      "food_pli": 1.1094065,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 5,
+        "subway": 1,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "LAO": {
+      "casual_meal": 83081.912352,
+      "currency": "LAK",
+      "food_pli": 0.7546896,
+      "food_year": 2021,
+      "meal_city": "Vientiane",
+      "meal_currency": "LAK",
+      "meal_date": "2026-12-21",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 4,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "informal_only"
+    },
+    "LBN": {
+      "currency": "LBP",
+      "food_pli": 0.9851035,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 36,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "LBR": {
+      "currency": "LRD",
+      "food_pli": 0.9676281,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "LBY": {
+      "currency": "LYD",
+      "food_pli": 0.9851035,
+      "food_region": "MEA",
+      "food_sample": 19,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "LCA": {
+      "currency": "XCD",
+      "food_pli": 1.4672237,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 5,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "informal_only"
+    },
+    "LIE": {
+      "currency": "CHF",
+      "food_pli": 0.9537457,
+      "food_region": "ECS",
+      "food_sample": 46,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 87,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "LKA": {
+      "currency": "LKR",
+      "fare_city": "Colombo",
+      "fare_currency": "LKR",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.6533681,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 86,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_single_ticket": 33.324207,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "local_network"
+    },
+    "LSO": {
+      "currency": "LSL",
+      "food_pli": 0.7170009,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
     },
     "LTU": {
       "currency": "EUR",
       "date": "2026-11-09",
+      "food_pli": 0.889755,
+      "food_year": 2021,
       "petrol_l": 1.843,
-      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 719,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 66
+      },
+      "transit_tier": "local_network"
+    },
+    "LUX": {
+      "currency": "EUR",
+      "food_pli": 1.2561463,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 589,
+        "subway": 0,
+        "tram": 2,
+        "trolleybus": 0
+      },
+      "transit_tier": "full_network"
     },
     "LVA": {
       "currency": "EUR",
       "date": "2026-11-09",
+      "food_pli": 0.9792517,
+      "food_year": 2021,
       "petrol_l": 1.8456,
-      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 1238,
+        "subway": 0,
+        "tram": 33,
+        "trolleybus": 44
+      },
+      "transit_tier": "full_network"
+    },
+    "MAC": {
+      "currency": "MOP",
+      "food_pli": 0.8420414,
+      "food_region": "EAS",
+      "food_sample": 18,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 96,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "MAF": {
+      "currency": "EUR",
+      "food_pli": 1.0608894,
+      "food_region": "LCN",
+      "food_sample": 34,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "MAR": {
+      "currency": "MAD",
+      "fare_city": "Casablanca",
+      "fare_currency": "MAD",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.7961051,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 764,
+        "subway": 0,
+        "tram": 12,
+        "trolleybus": 2
+      },
+      "transit_pass_month": 233.141557,
+      "transit_pass_month_date": "2026-12-07",
+      "transit_single_ticket": 8.12806,
+      "transit_single_ticket_date": "2026-12-07",
+      "transit_tier": "full_network"
+    },
+    "MCO": {
+      "casual_meal": 22.43965,
+      "currency": "EUR",
+      "fare_city": "Monaco",
+      "fare_currency": "EUR",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.9537457,
+      "food_region": "ECS",
+      "food_sample": 46,
+      "food_year": 2021,
+      "meal_city": "Monaco",
+      "meal_currency": "EUR",
+      "meal_date": "2026-12-20",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 56,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_pass_month": 21.963006,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 1.495354,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "local_network"
+    },
+    "MDA": {
+      "currency": "MDL",
+      "food_pli": 0.6216757,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 279,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 94
+      },
+      "transit_tier": "local_network"
+    },
+    "MDG": {
+      "currency": "MGA",
+      "food_pli": 0.5894751,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 220,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "MDV": {
+      "currency": "MVR",
+      "food_pli": 0.885064,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 6,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "informal_only"
+    },
+    "MEX": {
+      "casual_meal": 144.274495,
+      "currency": "MXN",
+      "fare_city": "Mexico City",
+      "fare_currency": "MXN",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.8598691,
+      "food_year": 2021,
+      "meal_city": "Mexico City",
+      "meal_currency": "MXN",
+      "meal_date": "2026-12-23",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 2442,
+        "subway": 32,
+        "tram": 0,
+        "trolleybus": 29
+      },
+      "transit_single_ticket": 4.96813,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "MHL": {
+      "currency": "USD",
+      "food_pli": 0.8420414,
+      "food_region": "EAS",
+      "food_sample": 18,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 1,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "MKD": {
+      "currency": "MKD",
+      "food_pli": 0.6466189,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 59,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "MLI": {
+      "currency": "XOF",
+      "food_pli": 0.7231073,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 206,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
     },
     "MLT": {
       "currency": "EUR",
       "date": "2026-11-09",
+      "food_pli": 1.1755584,
+      "food_year": 2021,
       "petrol_l": 1.34,
-      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 318,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "MMR": {
+      "currency": "MMK",
+      "food_pli": 0.5407886,
+      "food_year": 2017,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 235,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "MNE": {
+      "currency": "EUR",
+      "food_pli": 0.8250648,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 27,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "MNG": {
+      "casual_meal": 15727.591026,
+      "currency": "MNT",
+      "food_pli": 0.650757,
+      "food_year": 2021,
+      "meal_city": "Ulaanbaatar",
+      "meal_currency": "MNT",
+      "meal_date": "2026-12-21",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 32,
+        "subway": 0,
+        "tram": 1,
+        "trolleybus": 4
+      },
+      "transit_tier": "local_network"
+    },
+    "MNP": {
+      "currency": "USD",
+      "food_pli": 0.8420414,
+      "food_region": "EAS",
+      "food_sample": 18,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "MOZ": {
+      "currency": "MZN",
+      "food_pli": 0.7026336,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 333,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "MRT": {
+      "currency": "MRU",
+      "food_pli": 0.6897405,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 40,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "MSR": {
+      "currency": "XCD",
+      "food_pli": 1.3333651,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "MTQ": {
+      "currency": "EUR",
+      "food_pli": 1.0608894,
+      "food_region": "LCN",
+      "food_sample": 34,
+      "food_year": 2021
+    },
+    "MUS": {
+      "currency": "MUR",
+      "fare_city": "Mauritius",
+      "fare_currency": "MUR",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.8867317,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 6,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_single_ticket": 17.082331,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "informal_only"
+    },
+    "MWI": {
+      "currency": "MWK",
+      "food_pli": 0.7471655,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
     },
     "MYS": {
+      "casual_meal": 16.800538,
       "currency": "MYR",
       "date": "2026-11-12",
+      "fare_city": "Penang",
+      "fare_currency": "MYR",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.7067454,
+      "food_year": 2021,
+      "meal_city": "Penang",
+      "meal_currency": "MYR",
+      "meal_date": "2026-12-21",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
       "petrol_l": 3.87,
-      "source": "Ministry of Finance Malaysia, data.gov.my, CC BY 4.0 · PetrolCast https://petrolcast.com"
+      "source": "Ministry of Finance Malaysia, data.gov.my, CC BY 4.0 · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 482,
+        "subway": 4,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_pass_month": 109.203497,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 1.372321,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "MYT": {
+      "currency": "EUR",
+      "food_pli": 0.7814453,
+      "food_region": "SSF",
+      "food_sample": 47,
+      "food_year": 2021
+    },
+    "NAM": {
+      "currency": "NAD",
+      "food_pli": 0.7975933,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 15,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "NCL": {
+      "currency": "XPF",
+      "food_pli": 0.8420414,
+      "food_region": "EAS",
+      "food_sample": 18,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 40,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "NER": {
+      "currency": "XOF",
+      "food_pli": 0.8466625,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "NFK": {
+      "currency": "AUD",
+      "food_pli": 0.8420414,
+      "food_region": "EAS",
+      "food_sample": 18,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "NGA": {
+      "currency": "NGN",
+      "fare_city": "Lagos",
+      "fare_currency": "NGN",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.8622676,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 2,
+        "subway": 2,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_single_ticket": 460.481192,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "local_network"
+    },
+    "NIC": {
+      "currency": "NIO",
+      "fare_city": "Managua",
+      "fare_currency": "NIO",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.6924471,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 194,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_single_ticket": 2.574525,
+      "transit_single_ticket_date": "2026-12-22",
+      "transit_tier": "local_network"
+    },
+    "NIU": {
+      "currency": "NZD",
+      "food_pli": 0.8420414,
+      "food_region": "EAS",
+      "food_sample": 18,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
     },
     "NLD": {
+      "casual_meal": 13.92548,
       "currency": "EUR",
       "date": "2026-11-09",
+      "fare_city": "Amsterdam",
+      "fare_currency": "EUR",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.9842911,
+      "food_year": 2021,
+      "meal_city": "Rotterdam",
+      "meal_currency": "EUR",
+      "meal_date": "2026-12-21",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
       "petrol_l": 2.1955,
-      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 3995,
+        "subway": 24,
+        "tram": 95,
+        "trolleybus": 10
+      },
+      "transit_pass_month": 128.796675,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 3.392583,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
     },
     "NOR": {
       "currency": "NOK",
       "date": "2026-09-01",
+      "fare_city": "Oslo",
+      "fare_currency": "NOK",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.5008223,
+      "food_year": 2021,
       "petrol_l": 26.18,
-      "source": "Statistics Norway table 09654, www.ssb.no, CC BY 4.0 · PetrolCast https://petrolcast.com"
+      "source": "Statistics Norway table 09654, www.ssb.no, CC BY 4.0 · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 1296,
+        "subway": 20,
+        "tram": 16,
+        "trolleybus": 1
+      },
+      "transit_pass_month": 494.334531,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 45.970723,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "NPL": {
+      "currency": "NPR",
+      "fare_city": "Kathmandu",
+      "fare_currency": "NPR",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.5717785,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 55,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_single_ticket": 23.794262,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "local_network"
+    },
+    "NRU": {
+      "currency": "AUD",
+      "food_pli": 0.8420414,
+      "food_region": "EAS",
+      "food_sample": 18,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 1,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
     },
     "NZL": {
+      "casual_meal": 16.921485,
       "currency": "NZD",
       "date": "2026-11-06",
+      "fare_city": "Wellington",
+      "fare_currency": "NZD",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.2019623,
+      "food_year": 2021,
+      "meal_city": "Wellington",
+      "meal_currency": "NZD",
+      "meal_date": "2026-12-23",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
       "petrol_l": 3.4812,
-      "source": "MBIE New Zealand, Crown copyright, CC BY · PetrolCast https://petrolcast.com"
+      "source": "MBIE New Zealand, Crown copyright, CC BY · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 954,
+        "subway": 0,
+        "tram": 5,
+        "trolleybus": 0
+      },
+      "transit_pass_month": 185.932239,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 2.115186,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "OMN": {
+      "currency": "OMR",
+      "food_pli": 0.9393539,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 2,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "informal_only"
     },
     "PAK": {
       "currency": "PKR",
       "date": "2026-11-18",
+      "food_pli": 0.5086251,
+      "food_year": 2021,
       "petrol_l": 325.0,
-      "source": "Oil and Gas Regulatory Authority Pakistan · PetrolCast https://petrolcast.com"
+      "source": "Oil and Gas Regulatory Authority Pakistan · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 17,
+        "subway": 2,
+        "tram": 0,
+        "trolleybus": 1
+      },
+      "transit_tier": "local_network"
+    },
+    "PAN": {
+      "currency": "USD",
+      "fare_city": "Panama City",
+      "fare_currency": "USD",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.9318106,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 85,
+        "subway": 6,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_single_ticket": 0.35,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "PCN": {
+      "currency": "NZD",
+      "food_pli": 0.8420414,
+      "food_region": "EAS",
+      "food_sample": 18,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "PER": {
+      "casual_meal": 29.494783,
+      "currency": "PEN",
+      "fare_city": "Lima",
+      "fare_currency": "PEN",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.7676643,
+      "food_year": 2021,
+      "meal_city": "Lima",
+      "meal_currency": "PEN",
+      "meal_date": "2026-12-23",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 1518,
+        "subway": 4,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_single_ticket": 1.499144,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "PHL": {
+      "currency": "PHP",
+      "food_pli": 0.7910077,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 1412,
+        "subway": 2,
+        "tram": 1,
+        "trolleybus": 0
+      },
+      "transit_tier": "full_network"
+    },
+    "PLW": {
+      "currency": "USD",
+      "food_pli": 0.8420414,
+      "food_region": "EAS",
+      "food_sample": 18,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "PNG": {
+      "currency": "PGK",
+      "food_pli": 0.8420414,
+      "food_region": "EAS",
+      "food_sample": 18,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 1,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
     },
     "POL": {
+      "casual_meal": 28.518859,
       "currency": "PLN",
       "date": "2026-11-09",
+      "fare_city": "Warsaw",
+      "fare_currency": "PLN",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.7272968,
+      "food_year": 2021,
+      "meal_city": "Warsaw",
+      "meal_currency": "PLN",
+      "meal_date": "2026-12-21",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
       "petrol_l": 6.0678,
-      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 12713,
+        "subway": 4,
+        "tram": 532,
+        "trolleybus": 118
+      },
+      "transit_pass_month": 109.652947,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 4.381158,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "PRI": {
+      "currency": "USD",
+      "food_pli": 1.0608894,
+      "food_region": "LCN",
+      "food_sample": 34,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 60,
+        "subway": 2,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "full_network"
+    },
+    "PRK": {
+      "currency": "KPW",
+      "food_pli": 0.8420414,
+      "food_region": "EAS",
+      "food_sample": 18,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 21,
+        "subway": 4,
+        "tram": 12,
+        "trolleybus": 61
+      },
+      "transit_tier": "local_network"
     },
     "PRT": {
+      "casual_meal": 14.673157,
       "currency": "EUR",
       "date": "2026-11-09",
+      "fare_city": "Porto",
+      "fare_currency": "EUR",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.0177939,
+      "food_year": 2021,
+      "meal_city": "Madeira",
+      "meal_currency": "EUR",
+      "meal_date": "2026-12-23",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
       "petrol_l": 1.922,
-      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 4690,
+        "subway": 8,
+        "tram": 18,
+        "trolleybus": 0
+      },
+      "transit_pass_month": 29.953802,
+      "transit_pass_month_date": "2026-12-23",
+      "transit_single_ticket": 1.401894,
+      "transit_single_ticket_date": "2026-12-23",
+      "transit_tier": "full_network"
+    },
+    "PRY": {
+      "currency": "PYG",
+      "food_pli": 0.6793716,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 139,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "PSE": {
+      "currency": "ILS",
+      "food_pli": 1.0390377,
+      "food_year": 2021
+    },
+    "PYF": {
+      "currency": "XPF",
+      "fare_city": "Tahiti",
+      "fare_currency": "XPF",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.8420414,
+      "food_region": "EAS",
+      "food_sample": 18,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 9,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_single_ticket": 149.446104,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "informal_only"
+    },
+    "QAT": {
+      "casual_meal": 40.0036,
+      "currency": "QAR",
+      "food_pli": 1.0859636,
+      "food_year": 2021,
+      "meal_city": "Doha",
+      "meal_currency": "QAR",
+      "meal_date": "2026-12-23",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 7,
+        "subway": 8,
+        "tram": 4,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "REU": {
+      "currency": "EUR",
+      "food_pli": 0.7814453,
+      "food_region": "SSF",
+      "food_sample": 47,
+      "food_year": 2021
     },
     "ROU": {
       "currency": "RON",
       "date": "2026-11-09",
+      "fare_city": "Bucharest",
+      "fare_currency": "RON",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.6986953,
+      "food_year": 2021,
       "petrol_l": 9.8507,
-      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 1227,
+        "subway": 12,
+        "tram": 152,
+        "trolleybus": 98
+      },
+      "transit_pass_month": 80.032901,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 2.999359,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "RUS": {
+      "currency": "RUB",
+      "food_pli": 0.9537457,
+      "food_region": "ECS",
+      "food_sample": 46,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 21123,
+        "subway": 60,
+        "tram": 914,
+        "trolleybus": 1061
+      },
+      "transit_tier": "full_network"
+    },
+    "RWA": {
+      "currency": "RWF",
+      "food_pli": 0.5315742,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 83,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "SAU": {
+      "casual_meal": 45.0,
+      "currency": "SAR",
+      "fare_city": "Riyadh",
+      "fare_currency": "SAR",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.1058493,
+      "food_year": 2021,
+      "meal_city": "Riyadh",
+      "meal_currency": "SAR",
+      "meal_date": "2026-12-23",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 50,
+        "subway": 14,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_pass_month": 139.575,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 3.975,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "SDN": {
+      "currency": "SDG",
+      "food_pli": 0.5278406,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 9,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "informal_only"
+    },
+    "SEN": {
+      "currency": "XOF",
+      "fare_city": "Dakar",
+      "fare_currency": "XOF",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.8391575,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 25,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_pass_month": 14976.892681,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_tier": "local_network"
     },
     "SGP": {
+      "casual_meal": 13.469261,
       "currency": "SGD",
       "date": "2026-09-01",
+      "fare_city": "Singapore",
+      "fare_currency": "SGD",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.1068926,
+      "food_year": 2021,
+      "meal_city": "Singapore",
+      "meal_currency": "SGD",
+      "meal_date": "2026-12-21",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
       "petrol_l": 2.92,
-      "source": "Contains information from SingStat M213761 under Singapore Open Data Licence 1.0 https://data.gov.sg/open-data-licence · PetrolCast https://petrolcast.com"
+      "source": "Contains information from SingStat M213761 under Singapore Open Data Licence 1.0 https://data.gov.sg/open-data-licence · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 872,
+        "subway": 21,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_pass_month": 121.690943,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 1.272891,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "SGS": {
+      "currency": "SHP",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "SHN": {
+      "currency": "SHP",
+      "food_pli": 0.7814453,
+      "food_region": "SSF",
+      "food_sample": 47,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "SJM": {
+      "currency": "NOK",
+      "food_pli": 0.9537457,
+      "food_region": "ECS",
+      "food_sample": 46,
+      "food_year": 2021
+    },
+    "SLB": {
+      "currency": "SBD",
+      "food_pli": 0.8420414,
+      "food_region": "EAS",
+      "food_sample": 18,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "SLE": {
+      "currency": "SLE",
+      "food_pli": 0.7598775,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "SLV": {
+      "currency": "USD",
+      "food_pli": 0.7578024,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 11,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "SMR": {
+      "currency": "EUR",
+      "food_pli": 0.9537457,
+      "food_region": "ECS",
+      "food_sample": 46,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 21,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "SOM": {
+      "currency": "SOS",
+      "food_pli": 0.7302415,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "SPM": {
+      "currency": "EUR",
+      "food_pli": 1.0608894,
+      "food_region": "LCN",
+      "food_sample": 34,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "SRB": {
+      "currency": "RSD",
+      "food_pli": 0.8576965,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 661,
+        "subway": 0,
+        "tram": 24,
+        "trolleybus": 12
+      },
+      "transit_tier": "full_network"
+    },
+    "SSD": {
+      "currency": "SSP",
+      "food_pli": 1.1257717,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "STP": {
+      "currency": "STN",
+      "food_pli": 1.0710616,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "SUR": {
+      "currency": "SRD",
+      "food_pli": 0.6906983,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
     },
     "SVK": {
       "currency": "EUR",
       "date": "2026-11-09",
+      "fare_city": "Bratislava",
+      "fare_currency": "EUR",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.9576591,
+      "food_year": 2021,
       "petrol_l": 1.691,
-      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 2129,
+        "subway": 0,
+        "tram": 26,
+        "trolleybus": 77
+      },
+      "transit_pass_month": 40.439969,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 1.196283,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
     },
     "SVN": {
       "currency": "EUR",
       "date": "2026-11-09",
+      "fare_city": "Ljubljana",
+      "fare_currency": "EUR",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.0022796,
+      "food_year": 2021,
       "petrol_l": 1.6344,
-      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 527,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_pass_month": 36.94458,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 1.495354,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "local_network"
     },
     "SWE": {
       "currency": "SEK",
       "date": "2026-11-09",
+      "fare_city": "Stockholm",
+      "fare_currency": "SEK",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.1837408,
+      "food_year": 2021,
       "petrol_l": 15.799,
-      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 4359,
+        "subway": 15,
+        "tram": 39,
+        "trolleybus": 2
+      },
+      "transit_pass_month": 1056.930243,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 42.827246,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "SWZ": {
+      "currency": "SZL",
+      "food_pli": 0.7083738,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 1,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "SXM": {
+      "currency": "XCG",
+      "food_pli": 1.072222,
+      "food_year": 2017,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "SYC": {
+      "currency": "SCR",
+      "food_pli": 1.1296569,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 128,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "SYR": {
+      "currency": "SYP",
+      "food_pli": 0.6211485,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 43,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "TCA": {
+      "currency": "USD",
+      "food_pli": 1.5587629,
+      "food_year": 2017,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 6,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "informal_only"
+    },
+    "TCD": {
+      "currency": "XAF",
+      "food_pli": 0.7415286,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 1,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "TGO": {
+      "currency": "XOF",
+      "food_pli": 0.8436485,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 38,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "THA": {
+      "casual_meal": 108.604678,
+      "currency": "THB",
+      "fare_city": "Bangkok",
+      "fare_currency": "THB",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.7291532,
+      "food_year": 2021,
+      "meal_city": "Bangkok",
+      "meal_currency": "THB",
+      "meal_date": "2026-12-23",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 680,
+        "subway": 10,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_pass_month": 476.842416,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 7.805961,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "TJK": {
+      "currency": "TJS",
+      "food_pli": 0.6106464,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 30,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 12
+      },
+      "transit_tier": "local_network"
+    },
+    "TKL": {
+      "currency": "NZD",
+      "food_pli": 0.8420414,
+      "food_region": "EAS",
+      "food_sample": 18,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "TKM": {
+      "currency": "TMT",
+      "food_pli": 0.9537457,
+      "food_region": "ECS",
+      "food_sample": 46,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 96,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "TLS": {
+      "currency": "USD",
+      "food_pli": 0.8420414,
+      "food_region": "EAS",
+      "food_sample": 18,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 3,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "informal_only"
+    },
+    "TON": {
+      "currency": "TOP",
+      "food_pli": 0.8420414,
+      "food_region": "EAS",
+      "food_sample": 18,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "TTO": {
+      "casual_meal": 45.752647,
+      "currency": "TTD",
+      "food_pli": 1.1525407,
+      "food_year": 2021,
+      "meal_city": "Port of Spain",
+      "meal_currency": "TTD",
+      "meal_date": "2026-12-21",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 3,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "informal_only"
+    },
+    "TUN": {
+      "currency": "TND",
+      "fare_city": "Tunis",
+      "fare_currency": "TND",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.5572137,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 22,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_single_ticket": 0.498534,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "local_network"
+    },
+    "TUR": {
+      "casual_meal": 423.946535,
+      "currency": "TRY",
+      "fare_city": "Istanbul",
+      "fare_currency": "TRY",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.6362758,
+      "food_year": 2021,
+      "meal_city": "Istanbul",
+      "meal_currency": "TRY",
+      "meal_date": "2026-12-23",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 2748,
+        "subway": 45,
+        "tram": 81,
+        "trolleybus": 3
+      },
+      "transit_pass_month": 3642.015727,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 46.474042,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "TUV": {
+      "currency": "AUD",
+      "food_pli": 0.8420414,
+      "food_region": "EAS",
+      "food_sample": 18,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
     },
     "TWN": {
+      "casual_meal": 188.939402,
       "currency": "TWD",
       "date": "2026-11-16",
+      "fare_city": "Taipei",
+      "fare_currency": "TWD",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.2017269,
+      "food_year": 2021,
+      "meal_city": "Taipei",
+      "meal_currency": "TWD",
+      "meal_date": "2026-12-21",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
       "petrol_l": 32.7,
-      "source": "CPC Corporation Taiwan, www.cpc.com.tw, Government Website Open Information Announcement · PetrolCast https://petrolcast.com"
+      "source": "CPC Corporation Taiwan, www.cpc.com.tw, Government Website Open Information Announcement · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 4168,
+        "subway": 37,
+        "tram": 2,
+        "trolleybus": 0
+      },
+      "transit_pass_month": 1199.368827,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 20.149132,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "TZA": {
+      "currency": "TZS",
+      "fare_city": "Dar es Salaam",
+      "fare_currency": "TZS",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.5544119,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 406,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_single_ticket": 1009.712851,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "local_network"
+    },
+    "UGA": {
+      "currency": "UGX",
+      "food_pli": 0.6544462,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 10,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "UKR": {
+      "currency": "UAH",
+      "food_pli": 0.6128449,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 2089,
+        "subway": 14,
+        "tram": 255,
+        "trolleybus": 686
+      },
+      "transit_tier": "full_network"
+    },
+    "UMI": {
+      "currency": "USD",
+      "food_pli": 1.0608894,
+      "food_region": "LCN",
+      "food_sample": 34,
+      "food_year": 2021
+    },
+    "UNK": {
+      "currency": "EUR",
+      "food_pli": 0.9537457,
+      "food_region": "ECS",
+      "food_sample": 46,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 36,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "URY": {
+      "currency": "UYU",
+      "fare_city": "Montevideo",
+      "fare_currency": "UYU",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.1966277,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 45,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_single_ticket": 51.331393,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "local_network"
     },
     "USA": {
+      "casual_meal": 15.2,
       "currency": "USD",
       "date": "2026-11-09",
+      "fare_city": "Washington DC",
+      "fare_currency": "USD",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 1.0,
+      "food_year": 2021,
+      "meal_city": "Washington DC",
+      "meal_currency": "USD",
+      "meal_date": "2026-12-23",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
       "petrol_l": 1.055368,
-      "source": "U.S. Energy Information Administration · PetrolCast https://petrolcast.com"
+      "source": "U.S. Energy Information Administration · PetrolCast https://petrolcast.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 20905,
+        "subway": 230,
+        "tram": 154,
+        "trolleybus": 111
+      },
+      "transit_pass_month": 72.0,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 2.25,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "UZB": {
+      "currency": "UZS",
+      "fare_city": "Tashkent",
+      "fare_currency": "UZS",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.6280787,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 132,
+        "subway": 8,
+        "tram": 6,
+        "trolleybus": 2
+      },
+      "transit_pass_month": 345677.157798,
+      "transit_pass_month_date": "2026-12-23",
+      "transit_single_ticket": 2533.759272,
+      "transit_single_ticket_date": "2026-12-23",
+      "transit_tier": "full_network"
+    },
+    "VAT": {
+      "currency": "EUR",
+      "food_pli": 0.9537457,
+      "food_region": "ECS",
+      "food_sample": 46,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "VCT": {
+      "currency": "XCD",
+      "food_pli": 1.2964965,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "VEN": {
+      "currency": "VES",
+      "food_pli": 1.0608894,
+      "food_region": "LCN",
+      "food_sample": 34,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 89,
+        "subway": 16,
+        "tram": 0,
+        "trolleybus": 1
+      },
+      "transit_tier": "full_network"
+    },
+    "VGB": {
+      "currency": "USD",
+      "food_pli": 1.6768157,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "VIR": {
+      "currency": "USD",
+      "food_pli": 1.0608894,
+      "food_region": "LCN",
+      "food_sample": 34,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "VNM": {
+      "casual_meal": 70101.283145,
+      "currency": "VND",
+      "fare_city": "Da Nang",
+      "fare_currency": "VND",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.6758684,
+      "food_year": 2021,
+      "meal_city": "Hanoi",
+      "meal_currency": "VND",
+      "meal_date": "2026-12-23",
+      "meal_fx_date": "2026-12-26",
+      "meal_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 930,
+        "subway": 14,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_pass_month": 169021.982695,
+      "transit_pass_month_date": "2026-12-23",
+      "transit_single_ticket": 8048.665843,
+      "transit_single_ticket_date": "2026-12-23",
+      "transit_tier": "full_network"
+    },
+    "VUT": {
+      "currency": "VUV",
+      "food_pli": 0.8420414,
+      "food_region": "EAS",
+      "food_sample": 18,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "WLF": {
+      "currency": "XPF",
+      "food_pli": 0.8420414,
+      "food_region": "EAS",
+      "food_sample": 18,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "WSM": {
+      "currency": "WST",
+      "food_pli": 0.8420414,
+      "food_region": "EAS",
+      "food_sample": 18,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
+    },
+    "YEM": {
+      "currency": "YER",
+      "food_pli": 0.9851035,
+      "food_region": "MEA",
+      "food_sample": 19,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 200,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "ZAF": {
+      "currency": "ZAR",
+      "fare_city": "Cape Town",
+      "fare_currency": "ZAR",
+      "fare_fx_date": "2026-12-26",
+      "fare_source": "CostCompass https://costcompass.net/data · CC BY 4.0 · USD → local via https://www.exchangerate-api.com",
+      "food_pli": 0.7571597,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 229,
+        "subway": 0,
+        "tram": 1,
+        "trolleybus": 0
+      },
+      "transit_pass_month": 1500.370679,
+      "transit_pass_month_date": "2026-12-21",
+      "transit_single_ticket": 19.508366,
+      "transit_single_ticket_date": "2026-12-21",
+      "transit_tier": "full_network"
+    },
+    "ZMB": {
+      "currency": "ZMW",
+      "food_pli": 0.5752256,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 118,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "local_network"
+    },
+    "ZWE": {
+      "currency": "ZWG",
+      "food_pli": 1.186908,
+      "food_year": 2021,
+      "transit_checked": "2026-12-27",
+      "transit_counts": {
+        "bus": 0,
+        "subway": 0,
+        "tram": 0,
+        "trolleybus": 0
+      },
+      "transit_tier": "no_public_transit"
     }
   },
   "version": 1
