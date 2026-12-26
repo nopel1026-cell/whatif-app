@@ -95,7 +95,7 @@ class _HomeState extends State<Home> {
       ? AppData.load()
       : Future.value(widget.initialData!);
   String? currentCountry, destinationCountry;
-  String currency = '', gender = 'notSpecified', housing = 'rent';
+  String currency = '', gender = 'notSpecified';
   bool yearly = false, afterTax = true, assessCurrent = false;
   bool currencyManuallyChosen = false;
   bool householdIncome = false;
@@ -104,8 +104,7 @@ class _HomeState extends State<Home> {
   int page = 0, returnPage = 0, formStep = 0;
   Future<(PriceBook, PriceBook)>? priceRequest;
   Future<(PriceBook, PriceBook)> priceBooks(PriceBook local) async {
-    if (!PriceBook.configured)
-      return (local, local);
+    if (!PriceBook.configured) return (local, local);
     return (await PriceBook.load(), local);
   }
 
@@ -781,16 +780,6 @@ class _HomeState extends State<Home> {
                 child: Text(t('household'),
                     style: const TextStyle(
                         height: 1.4, color: Color(0xff657f90)))),
-            choiceGroup(
-                t('housing'),
-                ['rent', 'own', 'exclude']
-                    .map((v) => choice(t(v), housing == v, () => housing = v))
-                    .toList()),
-            Padding(
-                padding: const EdgeInsets.only(bottom: 18),
-                child: Text(t('notUsed'),
-                    style: const TextStyle(
-                        height: 1.4, color: Color(0xff657f90)))),
           ],
           FilledButton(
               onPressed: formStep == 2 ? () => showResult(data) : nextStep,
@@ -1013,17 +1002,15 @@ class _HomeState extends State<Home> {
           DestinationExpenses(
               key: ValueKey(target.iso3 +
                   currency +
-                  housing +
                   income.text +
                   yearly.toString() +
                   afterTax.toString()),
+              snapshot: data.prices,
               books: priceRequest ??= priceBooks(data.prices),
               iso: target.iso3,
               code: target.currency,
               name: countryName(target),
               russian: widget.russian,
-              net: afterTax,
-              housing: housing,
               loading: loading,
               db: data.comparisons,
               rates: rates,

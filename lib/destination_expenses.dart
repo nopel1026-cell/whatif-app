@@ -4,64 +4,62 @@ import 'expense_model.dart';
 import 'financial_models.dart';
 import 'comparison_data.dart';
 
-class DestinationExpenses extends StatefulWidget {
+class DestinationExpenses extends StatelessWidget {
   final String iso, code, name;
-  final bool russian, net, loading;
+  final bool russian, loading;
   final double? income;
-  final String housing;
+
   final ComparisonData? db;
   final CurrencyRates? rates;
+  final PriceBook? snapshot;
   final Future<(PriceBook, PriceBook)> books;
   const DestinationExpenses(
       {super.key,
+      this.snapshot,
       required this.iso,
       required this.code,
       required this.name,
       required this.russian,
-      required this.net,
       required this.loading,
       required this.income,
-      required this.housing,
       required this.db,
       required this.rates,
       required this.books});
-  @override
-  State<DestinationExpenses> createState() => _DestinationExpensesState();
-}
-
-class _DestinationExpensesState extends State<DestinationExpenses> {
-  bool central = false;
-  String other = '';
-  String t(String en, String ru) => widget.russian ? ru : en;
+  String t(String en, String ru) => russian ? ru : en;
   String numText(double x, [int precision = 2]) {
     final parts = x.toStringAsFixed(precision).split('.');
-    return parts.first.replaceAllMapped(RegExp(r'\B(?=(\d{3})+(?!\d))'),
-            (_) => widget.russian ? ' ' : ',') +
-        (parts.length == 1 ? '' : (widget.russian ? ',' : '.') + parts.last);
+    return parts.first.replaceAllMapped(
+            RegExp(r'\B(?=(\d{3})+(?!\d))'), (_) => russian ? ' ' : ',') +
+        (parts.length == 1 ? '' : (russian ? ',' : '.') + parts.last);
   }
 
-  String money(double x) => numText(x) + ' ' + widget.code;
+  String money(double x) => numText(x) + ' ' + code;
   @override
   Widget build(BuildContext context) => FutureBuilder<(PriceBook, PriceBook)>(
-      future: widget.books,
+      initialData: snapshot == null ? null : (snapshot!, snapshot!),
+      future: books,
       builder: (_, snap) {
-        if (snap.hasError)
+        if (snap.hasError && snapshot == null)
           return Text(
               t('Price guide unavailable', 'Справочник цен недоступен'));
         if (!snap.hasData) return const LinearProgressIndicator();
-        final books = snap.data!;
-        final q = books.$1
-            .quote(widget.iso, widget.code, widget.db, widget.rates, books.$2);
-        final income = widget.income;
-        final renting = widget.housing == 'rent';
-        final rent = renting ? (central ? q.center : q.outside) : 0.0;
-        final costs = double.tryParse(other.trim().replaceAll(',', '.'));
-        final valid = costs != null && costs.isFinite && costs >= 0;
-        final canSave = widget.net && income != null && rent != null && valid;
-        final months = canSave ? q.months(income, rent, costs) : null;
-        final price = widget.db?.display('PA.NUS.PRVT.PLI', widget.iso);
-        final rate = widget.rates;
-        final usesModel = q.direct.length < 6;
+        final books = snap.data ?? (snapshot!, snapshot!);
+        final q = books.$1.quote(iso, code, db, rates, books.$2);
+
+        final income = this.income;
+        final price = db?.display('PA.NUS.PRVT.PLI', iso);
+        final living = DailyCosts.calculate(
+            books.$1.entries[iso],
+            books.$2.entries[iso],
+            code,
+            code == 'USD' ? 1 : rates?.convert(1, 'USD', code),
+            iso == 'USA'
+                ? 1
+                : price == null || price.value <= 0
+                    ? null
+                    : price.value / 100);
+        final rate = rates;
+        final usesModel = q.direct.length < 5 || q.newCar != null;
         final missing = t('Unavailable', 'Нет данных');
         Widget tile(IconData icon, String title, List<Widget> items) =>
             Container(
@@ -86,6 +84,84 @@ class _DestinationExpensesState extends State<DestinationExpenses> {
                       ]),
                       ...items
                     ]));
+        Widget carTile(bool used, double? amount) {
+          final plan = CarAffordability.calculate(amount, income);
+          final color =
+              used ? const Color(0xff137568) : const Color(0xff10699f);
+          return tile(
+              used
+                  ? Icons.time_to_leave_outlined
+                  : Icons.directions_car_outlined,
+              used
+                  ? t('Used compact car (5-year-old Corolla class)',
+                      'Подержанный компактный автомобиль (класс Corolla, 5 лет)')
+                  : t('New compact car (Toyota Corolla class)',
+                      'Новый компактный автомобиль (класс Toyota Corolla)'),
+              [
+                const SizedBox(height: 14),
+                Wrap(
+                    alignment: WrapAlignment.spaceBetween,
+                    crossAxisAlignment: WrapCrossAlignment.center,
+                    spacing: 6,
+                    runSpacing: 6,
+                    children: [
+                      Text(amount == null ? missing : money(amount),
+                          style: const TextStyle(
+                              fontWeight: FontWeight.w800,
+                              fontSize: 19,
+                              color: Color(0xff123f5a))),
+                      if (plan != null)
+                        Container(
+                            padding: const EdgeInsets.symmetric(
+                                horizontal: 9, vertical: 5),
+                            decoration: BoxDecoration(
+                                color: used
+                                    ? const Color(0xffe2f6f0)
+                                    : const Color(0xffe1f3ff),
+                                borderRadius: BorderRadius.circular(18)),
+                            child: Text(
+                                numText(plan.incomeMonths, 1) +
+                                    t(' mo. income', ' мес. дохода'),
+                                style: TextStyle(
+                                    fontWeight: FontWeight.bold,
+                                    fontSize: 12,
+                                    color: color)))
+                    ]),
+                if (amount != null)
+                  Text(
+                      used
+                          ? t('Model estimate · ~5 years old',
+                              'Модельная оценка · около 5 лет')
+                          : t('Model estimate · New vehicle',
+                              'Модельная оценка · новый автомобиль'),
+                      style: const TextStyle(
+                          fontSize: 12, color: Color(0xff526e80))),
+                if (plan != null) ...[
+                  const SizedBox(height: 10),
+                  LinearProgressIndicator(
+                      value: plan.coveredByOneMonth,
+                      minHeight: 6,
+                      borderRadius: BorderRadius.circular(8),
+                      color: color,
+                      backgroundColor: const Color(0xffe7eff5),
+                      semanticsLabel: t('Price covered by one month of income',
+                          'Доля цены, которую покрывает месячный доход')),
+                  const SizedBox(height: 8),
+                  Text(
+                      plan.incomeMonths <= 1
+                          ? t('Affordable within 1 month of income',
+                              'Цена в пределах одного месячного дохода')
+                          : '~' +
+                              plan.monthsToBuy.toString() +
+                              t(' months to buy (saving 25% of income)',
+                                  ' мес. до покупки (откладывая 25% дохода)'),
+                      style: const TextStyle(
+                          color: Color(0xff244d65),
+                          fontWeight: FontWeight.w600))
+                ]
+              ]);
+        }
+
         Widget line(String id, String label, double? value) {
           final share = income == null || income <= 0 || value == null
               ? null
@@ -129,9 +205,16 @@ class _DestinationExpensesState extends State<DestinationExpenses> {
                     ],
                     if (value != null)
                       Text(
-                          q.direct.contains(id)
-                              ? q.source
-                              : t('Model estimate', 'Модельная оценка'),
+                          living.observed.contains(id)
+                              ? (id.startsWith('transit_')
+                                  ? (living.row[id + '_date'] ?? '—').toString()
+                                  : (living.row['source'] ??
+                                          t('Direct price',
+                                              'Цена из справочника'))
+                                      .toString())
+                              : q.direct.contains(id)
+                                  ? q.source
+                                  : t('Model estimate', 'Модельная оценка'),
                           style: const TextStyle(
                               fontSize: 12, color: Color(0xff526e80)))
                   ]));
@@ -140,35 +223,34 @@ class _DestinationExpensesState extends State<DestinationExpenses> {
         return Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Text(t('Monthly costs in ', 'Расходы за месяц · ') + widget.name,
+              Text(t('Living costs in ', 'Стоимость жизни · ') + name,
                   style: const TextStyle(
                       fontSize: 21,
                       fontFamily: 'Fredoka',
                       fontWeight: FontWeight.bold,
                       color: Color(0xff145479))),
               Text(
-                  t('Each bar shows the share of one month’s income. Options are priced separately.',
-                      'Полосы показывают долю месячного дохода. Варианты рассчитаны отдельно.'),
+                  t('Bars show the share of income spent. For car purchases, they show how much of the price one month of income covers.',
+                      'Полосы показывают долю расходов в доходе. При покупке авто — долю цены, которую покрывает месячный доход.'),
                   style: const TextStyle(color: Color(0xff45637a))),
               if (usesModel)
                 Text(
-                    t('US baseline × consumer price index / 100 × exchange rate. Local offers can differ.',
-                            'База США × индекс потребительских цен / 100 × курс. Местные предложения могут отличаться.') +
+                    t('US benchmarks adjusted for local prices and exchange rates. Car prices use a smaller adjustment.',
+                            'Оценки учитывают местные цены и курс. Для покупки авто влияние индекса цен снижено.') +
                         ' World Bank · PA.NUS.PRVT.PLI · ' +
                         (price?.year.toString() ?? '—') +
-                        (widget.db?.estimate('PA.NUS.PRVT.PLI', widget.iso) ==
-                                null
+                        (db?.estimate('PA.NUS.PRVT.PLI', iso) == null
                             ? ''
                             : t(' · regional median', ' · медиана региона')),
                     style: const TextStyle(
                         fontSize: 12, color: Color(0xff45637a))),
-              if (widget.code != 'USD' && usesModel)
+              if (code != 'USD' && usesModel)
                 Text(rate == null
-                    ? (widget.loading
+                    ? (loading
                         ? t('Loading rates…', 'Загрузка курса…')
                         : t('USD conversion unavailable', 'Нет курса к USD'))
                     : 'USD → ' +
-                        widget.code +
+                        code +
                         ' · ' +
                         rate.updatedAt.toUtc().toString().split(' ').first +
                         ' UTC · ExchangeRate-API' +
@@ -185,6 +267,192 @@ class _DestinationExpensesState extends State<DestinationExpenses> {
                     'rent_outside',
                     t('Outside the centre · month', 'Вне центра · месяц'),
                     q.outside)
+              ]),
+              tile(Icons.restaurant_outlined, t('Food & Dining', 'Питание'), [
+                line(
+                    'monthly_groceries',
+                    t('Monthly groceries · one person',
+                        'Продукты дома · на человека в месяц'),
+                    living.groceries),
+                const Divider(height: 20),
+                Text(t('Casual meal · one person',
+                    'Обед в недорогом кафе · на человека')),
+                Text(living.meal == null ? missing : money(living.meal!),
+                    style: const TextStyle(
+                        fontSize: 18,
+                        fontWeight: FontWeight.bold,
+                        color: Color(0xff123f5a))),
+                if (living.meals(income) != null)
+                  Text('≈ ' +
+                      living.meals(income).toString() +
+                      t(' meals out on 10% of income',
+                          ' обедов в месяц на 10% дохода')),
+                if (living.observed.contains('casual_meal') &&
+                    living.row['meal_fx_date'] != null)
+                  Text(
+                      t('USD conversion · ', 'Пересчёт из USD · ') +
+                          living.row['meal_fx_date'].toString(),
+                      style: const TextStyle(fontSize: 12)),
+                if (living.observed.contains('casual_meal'))
+                  Text(
+                      [
+                        living.row['meal_city'],
+                        living.row['meal_date'],
+                        living.row['meal_source'] ??
+                            living.row['source'] ??
+                            t('Direct price', 'Цена из справочника')
+                      ].whereType<String>().join(' · '),
+                      style: const TextStyle(
+                          fontSize: 12, color: Color(0xff526e80)))
+                else if (living.meal != null)
+                  Text(t('Model estimate', 'Модельная оценка'),
+                      style: const TextStyle(
+                          fontSize: 12, color: Color(0xff526e80))),
+                if (living.row['food_pli'] is num &&
+                    living.row['food_year'] != null &&
+                    !living.observed
+                        .containsAll(['monthly_groceries', 'casual_meal']))
+                  Text(
+                      t('Food price benchmark · US = 1 · ',
+                              'Индекс цен на питание · США = 1 · ') +
+                          numText(living.row['food_pli'].toDouble(), 2) +
+                          ' · World Bank ICP ' +
+                          living.row['food_year'].toString() +
+                          (living.row['food_region'] == null
+                              ? ''
+                              : t(' · regional median ',
+                                      ' · медиана региона ') +
+                                  living.row['food_region'].toString()),
+                      style: const TextStyle(
+                          fontSize: 12, color: Color(0xff526e80)))
+              ]),
+              tile(Icons.directions_transit_rounded,
+                  t('Public transport', 'Общественный транспорт'), [
+                const SizedBox(height: 8),
+                Align(
+                    alignment: Alignment.centerLeft,
+                    child: Container(
+                        padding: const EdgeInsets.symmetric(
+                            horizontal: 10, vertical: 6),
+                        decoration: BoxDecoration(
+                            color: switch (living.network) {
+                              'full_network' => const Color(0xffdcf5ed),
+                              'informal_only' => const Color(0xffffefce),
+                              'no_public_transit' => const Color(0xffffe9df),
+                              _ => const Color(0xffeaf4fc)
+                            },
+                            borderRadius: BorderRadius.circular(12)),
+                        child: Text(
+                            switch (living.network) {
+                              'full_network' => t('Bus and urban rail network',
+                                  'Автобусы и городской рельсовый транспорт'),
+                              'informal_only' => t(
+                                  'Informal / local transit only · estimate',
+                                  'Маршрутки или местные автобусы · оценка'),
+                              'no_public_transit' => t(
+                                  'No regular public transit confirmed in OSM',
+                                  'Регулярная сеть не подтверждена в OSM'),
+                              'local_network' =>
+                                t('Local routes', 'Местные маршруты'),
+                              _ => t('Network data unavailable',
+                                  'Нет данных о маршрутной сети')
+                            },
+                            style: const TextStyle(
+                                color: Color(0xff14638b),
+                                fontWeight: FontWeight.w700)))),
+                if (living.row['transit_counts'] is Map)
+                  Text(
+                      t('Country estimate from mapped routes. Availability varies by town.',
+                          'Оценка по маршрутам на карте страны. Уточняйте наличие рейсов в своём городе.'),
+                      style: const TextStyle(fontSize: 12)),
+                if (living.network == 'local_network' &&
+                    living.ticket == null &&
+                    living.pass == null)
+                  Text(t('Check city fares with the operator.',
+                      'Уточните стоимость поездки у городского перевозчика.')),
+                if (living.network == 'no_public_transit' &&
+                    living.ticket == null &&
+                    living.pass == null)
+                  Text(t(
+                      'Check local services, taxis, boats or car hire before travelling.',
+                      'Уточните местные рейсы, доступность такси, лодок и проката авто.')),
+                if (living.network == 'informal_only' && living.pass == null)
+                  Text(t(
+                      'No unified pass verified. Check fares with the operator.',
+                      'Единый проездной не подтверждён. Уточните цену у перевозчика.')),
+                if (living.row['transit_counts'] is Map)
+                  Text(
+                      t('OSM route records · ', 'Записи OSM · ') +
+                          [
+                            for (final mode in [
+                              'bus',
+                              'tram',
+                              'subway',
+                              'trolleybus'
+                            ])
+                              t(
+                                      mode,
+                                      {
+                                        'bus': 'автобус',
+                                        'tram': 'трамвай',
+                                        'subway': 'метро',
+                                        'trolleybus': 'троллейбус'
+                                      }[mode]!) +
+                                  ' ' +
+                                  (living.row['transit_counts'][mode] ?? '—')
+                                      .toString()
+                          ].join(' · '),
+                      style: const TextStyle(fontSize: 12)),
+                if (living.row['transit_checked'] != null)
+                  Text(
+                      '© OpenStreetMap contributors · ODbL · ' +
+                          living.row['transit_checked'].toString() +
+                          ' · openstreetmap.org/copyright',
+                      style: const TextStyle(fontSize: 11)),
+                if (living.row['fare_city'] != null)
+                  Text(
+                      t('City example · local zones and eligibility vary',
+                          'Пример для города · зоны и условия могут различаться'),
+                      style: const TextStyle(fontSize: 12)),
+                if (living.row['fare_city'] != null)
+                  Text(
+                      living.row['fare_city'].toString() +
+                          ' · CostCompass (CC BY 4.0) · https://costcompass.net/data · ' +
+                          t('USD conversion ', 'Перевод USD ') +
+                          (living.row['fare_fx_date'] ?? '—').toString() +
+                          ' · ExchangeRate-API',
+                      style: const TextStyle(fontSize: 12)),
+                if (living.pass != null || living.network == 'full_network')
+                  line('transit_pass_month',
+                      t('Monthly pass', 'Проездной на месяц'), living.pass),
+                if (living.ticket != null ||
+                    living.network == 'full_network' ||
+                    living.network == 'informal_only') ...[
+                  const SizedBox(height: 10),
+                  Text(t('Single ticket', 'Разовая поездка')),
+                  Text(living.ticket == null ? missing : money(living.ticket!),
+                      style: const TextStyle(
+                          fontSize: 17, fontWeight: FontWeight.bold)),
+                  if (living.ticket != null)
+                    Text(
+                        living.observed.contains('transit_single_ticket')
+                            ? (living.row['transit_single_ticket_date'] ?? '—')
+                                .toString()
+                            : t('Model estimate', 'Модельная оценка'),
+                        style: const TextStyle(fontSize: 12))
+                ],
+                if (living.observed.contains('transit_pass_month') !=
+                        living.observed.contains('transit_single_ticket') &&
+                    living.cheaperFrom != null)
+                  Text(t('Approximate comparison with one modelled fare.',
+                      'Ориентировочное сравнение, один тариф рассчитан по модели.')),
+                if (living.cheaperFrom != null)
+                  Text(
+                      t('Monthly pass is cheaper from ',
+                              'Проездной выгоднее от ') +
+                          living.cheaperFrom.toString() +
+                          t(' rides per month', ' поездок в месяц'),
+                      style: const TextStyle(fontWeight: FontWeight.bold)),
               ]),
               tile(Icons.local_gas_station_outlined, t('Petrol', 'Бензин'), [
                 line('petrol_l', t('One litre', 'Один литр'), q.fuel),
@@ -203,64 +471,8 @@ class _DestinationExpensesState extends State<DestinationExpenses> {
                         : t('Monthly rate', 'Тариф за месяц'),
                     q.monthly)
               ]),
-              tile(Icons.directions_car_outlined,
-                  t('New compact car', 'Новый компактный автомобиль'), [
-                line('compact_car_buy',
-                    t('Toyota Corolla class', 'Класс Toyota Corolla'), q.car),
-                if (!widget.net)
-                  Text(t('Select after-tax income to calculate savings.',
-                      'Для расчёта накоплений укажите доход после налогов.'))
-                else if (income != null && q.car != null) ...[
-                  const Divider(height: 24),
-                  if (renting)
-                    Wrap(spacing: 6, children: [
-                      for (final v in [false, true])
-                        ChoiceChip(
-                            label: Text(v
-                                ? t('Centre', 'Центр')
-                                : t('Outside centre', 'Вне центра')),
-                            selected: central,
-                            onSelected: (_) => setState(() => central = v))
-                    ])
-                  else
-                    Text(t('Housing excluded from this calculation.',
-                        'Жильё исключено из расчёта.')),
-                  const SizedBox(height: 10),
-                  TextField(
-                      keyboardType:
-                          const TextInputType.numberWithOptions(decimal: true),
-                      onChanged: (v) => setState(() => other = v),
-                      decoration: InputDecoration(
-                          labelText: t('Other monthly expenses',
-                              'Прочие расходы в месяц'),
-                          suffixText: widget.code,
-                          hintText: '0',
-                          errorText: other.isNotEmpty && !valid
-                              ? t('Enter zero or more', 'Введите число от нуля')
-                              : null)),
-                  const SizedBox(height: 8),
-                  Text(t(
-                      'Include all regular spending except the rent selected above. Enter 0 if none.',
-                      'Учтите все регулярные траты, кроме выбранной выше аренды. Если трат нет, введите 0.')),
-                  if (canSave) ...[
-                    Text(
-                        t('Monthly balance · ', 'Остаток за месяц · ') +
-                            money(income - rent - costs),
-                        style: const TextStyle(fontWeight: FontWeight.bold)),
-                    Text(
-                        months == null
-                            ? t('No money left for savings',
-                                'Нет свободных средств для накоплений')
-                            : months.toString() +
-                                t(' months if you save the entire balance',
-                                    ' мес., если откладывать весь остаток'),
-                        style: const TextStyle(
-                            fontSize: 18,
-                            fontWeight: FontWeight.bold,
-                            color: Color(0xff10628b)))
-                  ]
-                ]
-              ])
+              carTile(false, q.newCar),
+              carTile(true, q.usedCar)
             ]);
       });
 }
