@@ -1,0 +1,49 @@
+name: what_if
+description: Примерная оценка дохода после переезда.
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  http: ^1.2.0
+  shared_preferences: ^2.3.0
+  url_launcher: ^6.3.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/prices_snapshot.json
+    - assets/countries.json
+    - assets/indicators.json
+    - assets/household_benchmarks.json
+    - assets/country_comparisons.json
+    - assets/country_ranks.json
+    - assets/welcome_sky.png
+    - assets/earth_nasa.png
+    - assets/what_if_logo.png
+    - assets/canada_scenario.png
+    - assets/usa_scenario.png
+    - assets/england_scenario.png
+    - assets/russia_scenario.png
+    - assets/uruguay_scenario.png
+    - assets/south_africa_scenario.png
+    - assets/poland_scenario.png
+    - assets/new_zealand_scenario.png
+    - assets/china_scenario.png
+    - assets/mongolia_scenario.png
+    - assets/fonts/Fredoka-OFL.txt
+  fonts:
+    - family: Fredoka
+      fonts:
+        - asset: assets/fonts/Fredoka.ttf
+  shaders:
+    - shaders/earth.frag
+

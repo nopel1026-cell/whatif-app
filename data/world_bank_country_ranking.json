@@ -1,0 +1,3474 @@
+[
+  {
+    "rank": 1,
+    "iso3": "SGP",
+    "name": "Singapore",
+    "region": "East Asia & Pacific",
+    "gdp": 603869516998.738,
+    "gdp_per_capita_ppp": 163353.990260152,
+    "population": 6111175,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 2,
+    "iso3": "LUX",
+    "name": "Luxembourg",
+    "region": "Europe & Central Asia",
+    "gdp": 101157829491.107,
+    "gdp_per_capita_ppp": 156657.008278318,
+    "population": 686466,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 3,
+    "iso3": "IRL",
+    "name": "Ireland",
+    "region": "Europe & Central Asia",
+    "gdp": 680748080792.328,
+    "gdp_per_capita_ppp": 146527.779211543,
+    "population": 5475422,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 4,
+    "iso3": "MAC",
+    "name": "Macao SAR, China",
+    "region": "East Asia & Pacific",
+    "gdp": 51640823381.8733,
+    "gdp_per_capita_ppp": 135847.96973015,
+    "population": 685900,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 5,
+    "iso3": "QAT",
+    "name": "Qatar",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "gdp": 215559590919.661,
+    "gdp_per_capita_ppp": 133382.873063495,
+    "population": 2873401,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 6,
+    "iso3": "BMU",
+    "name": "Bermuda",
+    "region": "North America",
+    "gdp": 9420000000,
+    "gdp_per_capita_ppp": 122932.366236923,
+    "population": 64555,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 7,
+    "iso3": "NOR",
+    "name": "Norway",
+    "region": "Europe & Central Asia",
+    "gdp": 530755719438.879,
+    "gdp_per_capita_ppp": 104043.666429243,
+    "population": 5610870,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 8,
+    "iso3": "CHE",
+    "name": "Switzerland",
+    "region": "Europe & Central Asia",
+    "gdp": 1043529899250.92,
+    "gdp_per_capita_ppp": 102567.234175588,
+    "population": 9087659,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 9,
+    "iso3": "GUY",
+    "name": "Guyana",
+    "region": "Latin America & Caribbean ",
+    "gdp": 26764944844.1247,
+    "gdp_per_capita_ppp": 97877.2979434808,
+    "population": 835986,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 10,
+    "iso3": "CYM",
+    "name": "Cayman Islands",
+    "region": "Latin America & Caribbean ",
+    "gdp": 8116592466.36987,
+    "gdp_per_capita_ppp": 96049.8113585463,
+    "population": 75844,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 11,
+    "iso3": "BRN",
+    "name": "Brunei Darussalam",
+    "region": "East Asia & Pacific",
+    "gdp": 14997074782.3294,
+    "gdp_per_capita_ppp": 92718.621584198,
+    "population": 466330,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 12,
+    "iso3": "USA",
+    "name": "United States",
+    "region": "North America",
+    "gdp": 30769700000000,
+    "gdp_per_capita_ppp": 90026.5163005744,
+    "population": 341784857,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 13,
+    "iso3": "NLD",
+    "name": "Netherlands",
+    "region": "Europe & Central Asia",
+    "gdp": 1322734530824.7,
+    "gdp_per_capita_ppp": 86665.2662550985,
+    "population": 18087118,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 14,
+    "iso3": "FRO",
+    "name": "Faroe Islands",
+    "region": "Europe & Central Asia",
+    "gdp": 4452035447.8026,
+    "gdp_per_capita_ppp": 85738.4729954522,
+    "population": 54862,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 15,
+    "iso3": "DNK",
+    "name": "Denmark",
+    "region": "Europe & Central Asia",
+    "gdp": 470948359667.358,
+    "gdp_per_capita_ppp": 84733.308648608,
+    "population": 6009169,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 16,
+    "iso3": "ARE",
+    "name": "United Arab Emirates",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "gdp": 614398363861.427,
+    "gdp_per_capita_ppp": 84729.8921548128,
+    "population": 11513149,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 17,
+    "iso3": "ISL",
+    "name": "Iceland",
+    "region": "Europe & Central Asia",
+    "gdp": 38470520937.5694,
+    "gdp_per_capita_ppp": 83299.3917696148,
+    "population": 391884,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 18,
+    "iso3": "HKG",
+    "name": "Hong Kong SAR, China",
+    "region": "East Asia & Pacific",
+    "gdp": 427062659202.166,
+    "gdp_per_capita_ppp": 80523.4997051911,
+    "population": 7498900,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 19,
+    "iso3": "AND",
+    "name": "Andorra",
+    "region": "Europe & Central Asia",
+    "gdp": 4571685776.70588,
+    "gdp_per_capita_ppp": 79566.7925868466,
+    "population": 82904,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 20,
+    "iso3": "GRL",
+    "name": "Greenland",
+    "region": "Europe & Central Asia",
+    "gdp": 3326543974.39193,
+    "gdp_per_capita_ppp": 78905.5801137274,
+    "population": 56831,
+    "data_years": {
+      "gdp": 2023,
+      "gdp_per_capita_ppp": 2023,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 21,
+    "iso3": "SMR",
+    "name": "San Marino",
+    "region": "Europe & Central Asia",
+    "gdp": 2027243193.5116,
+    "gdp_per_capita_ppp": 78810.3378046111,
+    "population": 34109,
+    "data_years": {
+      "gdp": 2023,
+      "gdp_per_capita_ppp": 2023,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 22,
+    "iso3": "AUT",
+    "name": "Austria",
+    "region": "Europe & Central Asia",
+    "gdp": 585552838971.49,
+    "gdp_per_capita_ppp": 77596.7897918317,
+    "population": 9206585,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 23,
+    "iso3": "DEU",
+    "name": "Germany",
+    "region": "Europe & Central Asia",
+    "gdp": 5118495916654.89,
+    "gdp_per_capita_ppp": 76387.2530191675,
+    "population": 83522129,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 24,
+    "iso3": "BEL",
+    "name": "Belgium",
+    "region": "Europe & Central Asia",
+    "gdp": 725466462859.646,
+    "gdp_per_capita_ppp": 74815.8131480909,
+    "population": 11919402,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 25,
+    "iso3": "SAU",
+    "name": "Saudi Arabia",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "gdp": 1273554666666.67,
+    "gdp_per_capita_ppp": 73848.6157471889,
+    "population": 36973555,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 26,
+    "iso3": "SWE",
+    "name": "Sweden",
+    "region": "Europe & Central Asia",
+    "gdp": 676540484618.291,
+    "gdp_per_capita_ppp": 73346.5289623872,
+    "population": 10596620,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 27,
+    "iso3": "MLT",
+    "name": "Malta",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "gdp": 27898853474.2431,
+    "gdp_per_capita_ppp": 72347.4472421233,
+    "population": 581252,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 28,
+    "iso3": "AUS",
+    "name": "Australia",
+    "region": "East Asia & Pacific",
+    "gdp": 1804898443663.63,
+    "gdp_per_capita_ppp": 72198.4114019884,
+    "population": 27611026,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 29,
+    "iso3": "BHR",
+    "name": "Bahrain",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "gdp": 48965725531.9149,
+    "gdp_per_capita_ppp": 70868.6278102284,
+    "population": 1603260,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 30,
+    "iso3": "CYP",
+    "name": "Cyprus",
+    "region": "Europe & Central Asia",
+    "gdp": 43294241719.7725,
+    "gdp_per_capita_ppp": 67814.578125,
+    "population": 1370754,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 31,
+    "iso3": "CAN",
+    "name": "Canada",
+    "region": "North America",
+    "gdp": 2321181506741.59,
+    "gdp_per_capita_ppp": 66782.7016278094,
+    "population": 41651653,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 32,
+    "iso3": "FIN",
+    "name": "Finland",
+    "region": "Europe & Central Asia",
+    "gdp": 318410038365.098,
+    "gdp_per_capita_ppp": 66192.8919860947,
+    "population": 5644426,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 33,
+    "iso3": "GBR",
+    "name": "United Kingdom",
+    "region": "Europe & Central Asia",
+    "gdp": 4008819486936.78,
+    "gdp_per_capita_ppp": 64693.1213125728,
+    "population": 69502000,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 34,
+    "iso3": "FRA",
+    "name": "France",
+    "region": "Europe & Central Asia",
+    "gdp": 3379842729586.78,
+    "gdp_per_capita_ppp": 63974.4445461468,
+    "population": 68997455,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 35,
+    "iso3": "KOR",
+    "name": "Korea, Rep.",
+    "region": "East Asia & Pacific",
+    "gdp": 1881747723984.24,
+    "gdp_per_capita_ppp": 63440.9068578435,
+    "population": 51684564,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 36,
+    "iso3": "ITA",
+    "name": "Italy",
+    "region": "Europe & Central Asia",
+    "gdp": 2559414630840.19,
+    "gdp_per_capita_ppp": 62966.5349003183,
+    "population": 58943146,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 37,
+    "iso3": "CZE",
+    "name": "Czechia",
+    "region": "Europe & Central Asia",
+    "gdp": 391026962800.475,
+    "gdp_per_capita_ppp": 60344.3265745347,
+    "population": 10912670,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 38,
+    "iso3": "ISR",
+    "name": "Israel",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "gdp": 616594871568.678,
+    "gdp_per_capita_ppp": 60285.7160900635,
+    "population": 10122800,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 39,
+    "iso3": "ESP",
+    "name": "Spain",
+    "region": "Europe & Central Asia",
+    "gdp": 1909685061758.43,
+    "gdp_per_capita_ppp": 59964.2534152477,
+    "population": 49359198,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 40,
+    "iso3": "SVN",
+    "name": "Slovenia",
+    "region": "Europe & Central Asia",
+    "gdp": 80421666006.9983,
+    "gdp_per_capita_ppp": 59764.1397382697,
+    "population": 2132979,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 41,
+    "iso3": "LTU",
+    "name": "Lithuania",
+    "region": "Europe & Central Asia",
+    "gdp": 96175331564.9532,
+    "gdp_per_capita_ppp": 57406.9578681351,
+    "population": 2889128,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 42,
+    "iso3": "NZL",
+    "name": "New Zealand",
+    "region": "East Asia & Pacific",
+    "gdp": 264057413739.965,
+    "gdp_per_capita_ppp": 57350.3627657523,
+    "population": 5324700,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 43,
+    "iso3": "SXM",
+    "name": "Sint Maarten (Dutch part)",
+    "region": "Latin America & Caribbean ",
+    "gdp": 1894919827.03911,
+    "gdp_per_capita_ppp": 56545.1345007779,
+    "population": 43923,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 44,
+    "iso3": "KWT",
+    "name": "Kuwait",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "gdp": 157209026926.418,
+    "gdp_per_capita_ppp": 56467.7272075433,
+    "population": 4865298,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 45,
+    "iso3": "JPN",
+    "name": "Japan",
+    "region": "East Asia & Pacific",
+    "gdp": 4435162999976.94,
+    "gdp_per_capita_ppp": 55421.8797530313,
+    "population": 123366734,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 46,
+    "iso3": "POL",
+    "name": "Poland",
+    "region": "Europe & Central Asia",
+    "gdp": 1041178199053.41,
+    "gdp_per_capita_ppp": 54591.4476747123,
+    "population": 36415130,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 47,
+    "iso3": "ABW",
+    "name": "Aruba",
+    "region": "Latin America & Caribbean ",
+    "gdp": 4358268324.94338,
+    "gdp_per_capita_ppp": 54296.1297635779,
+    "population": 109545,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 48,
+    "iso3": "EST",
+    "name": "Estonia",
+    "region": "Europe & Central Asia",
+    "gdp": 47317799796.1913,
+    "gdp_per_capita_ppp": 52465.8657905291,
+    "population": 1365370,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 49,
+    "iso3": "PRI",
+    "name": "Puerto Rico (US)",
+    "region": "Latin America & Caribbean ",
+    "gdp": 129368484000,
+    "gdp_per_capita_ppp": 52195.5534213472,
+    "population": 3184835,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 50,
+    "iso3": "HRV",
+    "name": "Croatia",
+    "region": "Europe & Central Asia",
+    "gdp": 106247911303.786,
+    "gdp_per_capita_ppp": 51538.1733931056,
+    "population": 3874993,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 51,
+    "iso3": "ROU",
+    "name": "Romania",
+    "region": "Europe & Central Asia",
+    "gdp": 431700170005.307,
+    "gdp_per_capita_ppp": 51195.151674094,
+    "population": 19042237,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 52,
+    "iso3": "PRT",
+    "name": "Portugal",
+    "region": "Europe & Central Asia",
+    "gdp": 348643001618.407,
+    "gdp_per_capita_ppp": 50637.3893988683,
+    "population": 11405627,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 53,
+    "iso3": "HUN",
+    "name": "Hungary",
+    "region": "Europe & Central Asia",
+    "gdp": 246490213513.054,
+    "gdp_per_capita_ppp": 49839.0990128828,
+    "population": 9513965,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 54,
+    "iso3": "VIR",
+    "name": "Virgin Islands (U.S.)",
+    "region": "Latin America & Caribbean ",
+    "gdp": 4672000000,
+    "gdp_per_capita_ppp": 49785.1412220189,
+    "population": 103792,
+    "data_years": {
+      "gdp": 2022,
+      "gdp_per_capita_ppp": 2022,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 55,
+    "iso3": "RUS",
+    "name": "Russian Federation",
+    "region": "Europe & Central Asia",
+    "gdp": 2561310169359.34,
+    "gdp_per_capita_ppp": 49568.140625,
+    "population": 143513328,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 56,
+    "iso3": "SVK",
+    "name": "Slovak Republic",
+    "region": "Europe & Central Asia",
+    "gdp": 154530066506.895,
+    "gdp_per_capita_ppp": 49303.0949920362,
+    "population": 5414429,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 57,
+    "iso3": "LVA",
+    "name": "Latvia",
+    "region": "Europe & Central Asia",
+    "gdp": 49328176525.3274,
+    "gdp_per_capita_ppp": 46682.3021134505,
+    "population": 1852831,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 58,
+    "iso3": "BHS",
+    "name": "Bahamas, The",
+    "region": "Latin America & Caribbean ",
+    "gdp": 17218700000,
+    "gdp_per_capita_ppp": 46120.285338254,
+    "population": 403033,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 59,
+    "iso3": "GRC",
+    "name": "Greece",
+    "region": "Europe & Central Asia",
+    "gdp": 280635521324.441,
+    "gdp_per_capita_ppp": 45457.9008042242,
+    "population": 10369461,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 60,
+    "iso3": "TUR",
+    "name": "Turkiye",
+    "region": "Europe & Central Asia",
+    "gdp": 1602859554620.12,
+    "gdp_per_capita_ppp": 45446.2984020255,
+    "population": 85878556,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 61,
+    "iso3": "BGR",
+    "name": "Bulgaria",
+    "region": "Europe & Central Asia",
+    "gdp": 131374927524.045,
+    "gdp_per_capita_ppp": 44675.2133920732,
+    "population": 6430284,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 62,
+    "iso3": "KAZ",
+    "name": "Kazakhstan",
+    "region": "Europe & Central Asia",
+    "gdp": 306329810665.31,
+    "gdp_per_capita_ppp": 44293.4839631638,
+    "population": 20843754,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 63,
+    "iso3": "PAN",
+    "name": "Panama",
+    "region": "Latin America & Caribbean ",
+    "gdp": 90698788152.6334,
+    "gdp_per_capita_ppp": 43912.8528496143,
+    "population": 4571189,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 64,
+    "iso3": "OMN",
+    "name": "Oman",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "gdp": 109726984321.35,
+    "gdp_per_capita_ppp": 42248.0953927661,
+    "population": 5494691,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 65,
+    "iso3": "MYS",
+    "name": "Malaysia",
+    "region": "East Asia & Pacific",
+    "gdp": 472730756806.516,
+    "gdp_per_capita_ppp": 41528.9022906693,
+    "population": 35977838,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 66,
+    "iso3": "TCA",
+    "name": "Turks and Caicos Islands",
+    "region": "Latin America & Caribbean ",
+    "gdp": 1839400000,
+    "gdp_per_capita_ppp": 40514.9080588822,
+    "population": 46855,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 67,
+    "iso3": "URY",
+    "name": "Uruguay",
+    "region": "Latin America & Caribbean ",
+    "gdp": 85346772165.8182,
+    "gdp_per_capita_ppp": 38314.8861221656,
+    "population": 3384688,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 68,
+    "iso3": "CHL",
+    "name": "Chile",
+    "region": "Latin America & Caribbean ",
+    "gdp": 357371159574.862,
+    "gdp_per_capita_ppp": 37774.0879069904,
+    "population": 19859921,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 69,
+    "iso3": "TTO",
+    "name": "Trinidad and Tobago",
+    "region": "Latin America & Caribbean ",
+    "gdp": 25925646607.4884,
+    "gdp_per_capita_ppp": 37334.7389167415,
+    "population": 1367764,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 70,
+    "iso3": "KNA",
+    "name": "St. Kitts and Nevis",
+    "region": "Latin America & Caribbean ",
+    "gdp": 1173518518.51852,
+    "gdp_per_capita_ppp": 36574.3427346407,
+    "population": 46922,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 71,
+    "iso3": "MUS",
+    "name": "Mauritius",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 17616574588.4941,
+    "gdp_per_capita_ppp": 36238.8656960697,
+    "population": 1243741,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 72,
+    "iso3": "SYC",
+    "name": "Seychelles",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 2387022853.48583,
+    "gdp_per_capita_ppp": 35854.0281615067,
+    "population": 122730,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 73,
+    "iso3": "MNE",
+    "name": "Montenegro",
+    "region": "Europe & Central Asia",
+    "gdp": 9343898473.94732,
+    "gdp_per_capita_ppp": 35849.686161148,
+    "population": 623115,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 74,
+    "iso3": "CUW",
+    "name": "Curacao",
+    "region": "Latin America & Caribbean ",
+    "gdp": 3820443872.59528,
+    "gdp_per_capita_ppp": 35202.2979718797,
+    "population": 157060,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 75,
+    "iso3": "ATG",
+    "name": "Antigua and Barbuda",
+    "region": "Latin America & Caribbean ",
+    "gdp": 2249425925.92593,
+    "gdp_per_capita_ppp": 34835.1052182032,
+    "population": 94209,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 76,
+    "iso3": "BLR",
+    "name": "Belarus",
+    "region": "Europe & Central Asia",
+    "gdp": 93397215864.198,
+    "gdp_per_capita_ppp": 34728.5949947887,
+    "population": 9082690,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 77,
+    "iso3": "SRB",
+    "name": "Serbia",
+    "region": "Europe & Central Asia",
+    "gdp": 101547466035.235,
+    "gdp_per_capita_ppp": 34446.5957325621,
+    "population": 6549901,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 78,
+    "iso3": "CRI",
+    "name": "Costa Rica",
+    "region": "Latin America & Caribbean ",
+    "gdp": 102904921157.478,
+    "gdp_per_capita_ppp": 33814.7696296148,
+    "population": 5152950,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 79,
+    "iso3": "ARG",
+    "name": "Argentina",
+    "region": "Latin America & Caribbean ",
+    "gdp": 685206867644.208,
+    "gdp_per_capita_ppp": 32616.2596221245,
+    "population": 45851378,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 80,
+    "iso3": "MKD",
+    "name": "North Macedonia",
+    "region": "Europe & Central Asia",
+    "gdp": 20222114609.8816,
+    "gdp_per_capita_ppp": 29682.5825880748,
+    "population": 1820509,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 81,
+    "iso3": "GEO",
+    "name": "Georgia",
+    "region": "Europe & Central Asia",
+    "gdp": 39536648803.585,
+    "gdp_per_capita_ppp": 29682.0108324498,
+    "population": 3935766,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 82,
+    "iso3": "CHN",
+    "name": "China",
+    "region": "East Asia & Pacific",
+    "gdp": 19498039388042.6,
+    "gdp_per_capita_ppp": 29333.3311051253,
+    "population": 1406585000,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 83,
+    "iso3": "DOM",
+    "name": "Dominican Republic",
+    "region": "Latin America & Caribbean ",
+    "gdp": 127407463759.043,
+    "gdp_per_capita_ppp": 28721.0964580218,
+    "population": 11520487,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 84,
+    "iso3": "LCA",
+    "name": "St. Lucia",
+    "region": "Latin America & Caribbean ",
+    "gdp": 2656448148.14815,
+    "gdp_per_capita_ppp": 28673.8517920193,
+    "population": 180149,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 85,
+    "iso3": "MDV",
+    "name": "Maldives",
+    "region": "South Asia",
+    "gdp": 7742275184.53776,
+    "gdp_per_capita_ppp": 28636.928988335,
+    "population": 529676,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 86,
+    "iso3": "ALB",
+    "name": "Albania",
+    "region": "Europe & Central Asia",
+    "gdp": 30511562038.7526,
+    "gdp_per_capita_ppp": 28193.8388858457,
+    "population": 2349622,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 87,
+    "iso3": "BIH",
+    "name": "Bosnia and Herzegovina",
+    "region": "Europe & Central Asia",
+    "gdp": 33509972470.0722,
+    "gdp_per_capita_ppp": 26553.8521645583,
+    "population": 3140095,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 88,
+    "iso3": "THA",
+    "name": "Thailand",
+    "region": "East Asia & Pacific",
+    "gdp": 576949980155.284,
+    "gdp_per_capita_ppp": 26249.767176627,
+    "population": 71619863,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 89,
+    "iso3": "AZE",
+    "name": "Azerbaijan",
+    "region": "Europe & Central Asia",
+    "gdp": 75937647058.8235,
+    "gdp_per_capita_ppp": 26121.1366154482,
+    "population": 10243620,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 90,
+    "iso3": "BRB",
+    "name": "Barbados",
+    "region": "Latin America & Caribbean ",
+    "gdp": 8016550000,
+    "gdp_per_capita_ppp": 25905.5332012695,
+    "population": 282623,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 91,
+    "iso3": "MEX",
+    "name": "Mexico",
+    "region": "Latin America & Caribbean ",
+    "gdp": 1835039399229.88,
+    "gdp_per_capita_ppp": 25902.3279843904,
+    "population": 131946900,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 92,
+    "iso3": "ARM",
+    "name": "Armenia",
+    "region": "Europe & Central Asia",
+    "gdp": 29308526136.2756,
+    "gdp_per_capita_ppp": 24731.9214580329,
+    "population": 3086600,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 93,
+    "iso3": "BRA",
+    "name": "Brazil",
+    "region": "Latin America & Caribbean ",
+    "gdp": 2279920092492.13,
+    "gdp_per_capita_ppp": 23433.2897595431,
+    "population": 212812405,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 94,
+    "iso3": "SUR",
+    "name": "Suriname",
+    "region": "Latin America & Caribbean ",
+    "gdp": 4745177947.21276,
+    "gdp_per_capita_ppp": 22992.1817594631,
+    "population": 639850,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 95,
+    "iso3": "PLW",
+    "name": "Palau",
+    "region": "East Asia & Pacific",
+    "gdp": 351677062.5,
+    "gdp_per_capita_ppp": 22977.9922315186,
+    "population": 17663,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 96,
+    "iso3": "DMA",
+    "name": "Dominica",
+    "region": "Latin America & Caribbean ",
+    "gdp": 738200000,
+    "gdp_per_capita_ppp": 22861.3474949931,
+    "population": 65871,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 97,
+    "iso3": "VCT",
+    "name": "St. Vincent and the Grenadines",
+    "region": "Latin America & Caribbean ",
+    "gdp": 1195514814.81481,
+    "gdp_per_capita_ppp": 22634.3407110611,
+    "population": 99924,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 98,
+    "iso3": "COL",
+    "name": "Colombia",
+    "region": "Latin America & Caribbean ",
+    "gdp": 457095462916.268,
+    "gdp_per_capita_ppp": 22624.8521289331,
+    "population": 53425635,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 99,
+    "iso3": "TKM",
+    "name": "Turkmenistan",
+    "region": "Europe & Central Asia",
+    "gdp": 49828621355.6516,
+    "gdp_per_capita_ppp": 22601.5518373127,
+    "population": 7618847,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 100,
+    "iso3": "GAB",
+    "name": "Gabon",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 23752244220.0247,
+    "gdp_per_capita_ppp": 22383.0092710944,
+    "population": 2593130,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 101,
+    "iso3": "GRD",
+    "name": "Grenada",
+    "region": "Latin America & Caribbean ",
+    "gdp": 1460345625.92593,
+    "gdp_per_capita_ppp": 21791.1615058197,
+    "population": 117303,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 102,
+    "iso3": "MNG",
+    "name": "Mongolia",
+    "region": "East Asia & Pacific",
+    "gdp": 25369107325.4549,
+    "gdp_per_capita_ppp": 20775.3133562074,
+    "population": 3572835,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 103,
+    "iso3": "BWA",
+    "name": "Botswana",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 19926211678.7119,
+    "gdp_per_capita_ppp": 20697.9104683946,
+    "population": 2562122,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 104,
+    "iso3": "EGY",
+    "name": "Egypt, Arab Rep.",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "gdp": 365254631390.544,
+    "gdp_per_capita_ppp": 20204.0130500465,
+    "population": 118365995,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 105,
+    "iso3": "PRY",
+    "name": "Paraguay",
+    "region": "Latin America & Caribbean ",
+    "gdp": 49278227554.3339,
+    "gdp_per_capita_ppp": 20181.4242826807,
+    "population": 7013078,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 106,
+    "iso3": "IRN",
+    "name": "Iran, Islamic Rep.",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "gdp": 443227989277.014,
+    "gdp_per_capita_ppp": 20085.5163926635,
+    "population": 92417681,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 107,
+    "iso3": "MDA",
+    "name": "Moldova",
+    "region": "Europe & Central Asia",
+    "gdp": 20351796275.2943,
+    "gdp_per_capita_ppp": 19856.2830225234,
+    "population": 2377108,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 108,
+    "iso3": "BTN",
+    "name": "Bhutan",
+    "region": "South Asia",
+    "gdp": 3654054510.01147,
+    "gdp_per_capita_ppp": 19750.8730649572,
+    "population": 796682,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 109,
+    "iso3": "XKX",
+    "name": "Kosovo",
+    "region": "Europe & Central Asia",
+    "gdp": 12481308383.7605,
+    "gdp_per_capita_ppp": 19212.0998638982,
+    "population": 1583956,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 110,
+    "iso3": "UKR",
+    "name": "Ukraine",
+    "region": "Europe & Central Asia",
+    "gdp": 214233312784.397,
+    "gdp_per_capita_ppp": 18904.98046875,
+    "population": 38980376,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 111,
+    "iso3": "PER",
+    "name": "Peru",
+    "region": "Latin America & Caribbean ",
+    "gdp": 334854659181.893,
+    "gdp_per_capita_ppp": 18816.1045522938,
+    "population": 34576665,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 112,
+    "iso3": "DZA",
+    "name": "Algeria",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "gdp": 287031225987.736,
+    "gdp_per_capita_ppp": 18586.2607479946,
+    "population": 47435312,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 113,
+    "iso3": "VNM",
+    "name": "Viet Nam",
+    "region": "East Asia & Pacific",
+    "gdp": 514697215171.937,
+    "gdp_per_capita_ppp": 18088.491587163,
+    "population": 101598527,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 114,
+    "iso3": "IDN",
+    "name": "Indonesia",
+    "region": "East Asia & Pacific",
+    "gdp": 1445642584144.51,
+    "gdp_per_capita_ppp": 17659.7921291587,
+    "population": 285721236,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 115,
+    "iso3": "LBY",
+    "name": "Libya",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "gdp": 44553798501.5151,
+    "gdp_per_capita_ppp": 17246.5927602233,
+    "population": 7458555,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 116,
+    "iso3": "LKA",
+    "name": "Sri Lanka",
+    "region": "South Asia",
+    "gdp": 108825231840.617,
+    "gdp_per_capita_ppp": 17065.029863532,
+    "population": 21756000,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 117,
+    "iso3": "ECU",
+    "name": "Ecuador",
+    "region": "Latin America & Caribbean ",
+    "gdp": 130320560400,
+    "gdp_per_capita_ppp": 16756.6539631307,
+    "population": 18289896,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 118,
+    "iso3": "ZAF",
+    "name": "South Africa",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 449658292723.544,
+    "gdp_per_capita_ppp": 16539.5630557608,
+    "population": 64747319,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 119,
+    "iso3": "FJI",
+    "name": "Fiji",
+    "region": "East Asia & Pacific",
+    "gdp": 6175050852.85705,
+    "gdp_per_capita_ppp": 16287.0201368712,
+    "population": 933154,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 120,
+    "iso3": "GNQ",
+    "name": "Equatorial Guinea",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 12823210425.9217,
+    "gdp_per_capita_ppp": 16133.1056143137,
+    "population": 1938431,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 121,
+    "iso3": "UZB",
+    "name": "Uzbekistan",
+    "region": "Europe & Central Asia",
+    "gdp": 169071621507.608,
+    "gdp_per_capita_ppp": 15609.4402643146,
+    "population": 37053428,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 122,
+    "iso3": "TUN",
+    "name": "Tunisia",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "gdp": 57278949476.0729,
+    "gdp_per_capita_ppp": 15233.4885842317,
+    "population": 12348573,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 123,
+    "iso3": "GTM",
+    "name": "Guatemala",
+    "region": "Latin America & Caribbean ",
+    "gdp": 123306008821.471,
+    "gdp_per_capita_ppp": 15197.0831415083,
+    "population": 18687881,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 124,
+    "iso3": "BLZ",
+    "name": "Belize",
+    "region": "Latin America & Caribbean ",
+    "gdp": 3334451637.9765,
+    "gdp_per_capita_ppp": 14849.3611654276,
+    "population": 422924,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 125,
+    "iso3": "NRU",
+    "name": "Naoero",
+    "region": "East Asia & Pacific",
+    "gdp": 176040043.932346,
+    "gdp_per_capita_ppp": 14200.486778198,
+    "population": 12025,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 126,
+    "iso3": "SLV",
+    "name": "El Salvador",
+    "region": "Latin America & Caribbean ",
+    "gdp": 36708110000,
+    "gdp_per_capita_ppp": 14101.177467668,
+    "population": 6365503,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 127,
+    "iso3": "JAM",
+    "name": "Jamaica",
+    "region": "Latin America & Caribbean ",
+    "gdp": 22704903217.5631,
+    "gdp_per_capita_ppp": 13306.9787974116,
+    "population": 2837077,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 128,
+    "iso3": "BOL",
+    "name": "Bolivia",
+    "region": "Latin America & Caribbean ",
+    "gdp": 64768947525.3256,
+    "gdp_per_capita_ppp": 12873.0394876629,
+    "population": 12581843,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 129,
+    "iso3": "IRQ",
+    "name": "Iraq",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "gdp": 229225210891.748,
+    "gdp_per_capita_ppp": 12856.6428441559,
+    "population": 47020774,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 130,
+    "iso3": "JOR",
+    "name": "Jordan",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "gdp": 61610052535.2113,
+    "gdp_per_capita_ppp": 12631.6299394746,
+    "population": 11520684,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 131,
+    "iso3": "SWZ",
+    "name": "Eswatini",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 5400996516.22365,
+    "gdp_per_capita_ppp": 12602.2686024241,
+    "population": 1256174,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 132,
+    "iso3": "PHL",
+    "name": "Philippines",
+    "region": "East Asia & Pacific",
+    "gdp": 487086127339.286,
+    "gdp_per_capita_ppp": 12576.9866831146,
+    "population": 116786962,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 133,
+    "iso3": "CPV",
+    "name": "Cabo Verde",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 3056630435.32463,
+    "gdp_per_capita_ppp": 12165.2989335356,
+    "population": 527326,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 134,
+    "iso3": "NAM",
+    "name": "Namibia",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 15080340653.5276,
+    "gdp_per_capita_ppp": 11985.7200299964,
+    "population": 3092816,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 135,
+    "iso3": "LBN",
+    "name": "Lebanon",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "gdp": 36878382491.6201,
+    "gdp_per_capita_ppp": 11984.7063269112,
+    "population": 5849421,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 136,
+    "iso3": "IND",
+    "name": "India",
+    "region": "South Asia",
+    "gdp": 3908963178796.46,
+    "gdp_per_capita_ppp": 11825.2492582842,
+    "population": 1463865525,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 137,
+    "iso3": "MAR",
+    "name": "Morocco",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "gdp": 183972813706.512,
+    "gdp_per_capita_ppp": 11215.3251953125,
+    "population": 38430770,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 138,
+    "iso3": "LAO",
+    "name": "Lao PDR",
+    "region": "East Asia & Pacific",
+    "gdp": 18302970218.2848,
+    "gdp_per_capita_ppp": 10411.9335712454,
+    "population": 7873046,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 139,
+    "iso3": "AGO",
+    "name": "Angola",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 121273965486.524,
+    "gdp_per_capita_ppp": 10251.345706396,
+    "population": 39040039,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 140,
+    "iso3": "BGD",
+    "name": "Bangladesh",
+    "region": "South Asia",
+    "gdp": 456319229255.578,
+    "gdp_per_capita_ppp": 10153.7083791829,
+    "population": 175686899,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 141,
+    "iso3": "NGA",
+    "name": "Nigeria",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 290794361542.112,
+    "gdp_per_capita_ppp": 9531.61073275047,
+    "population": 237527782,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 142,
+    "iso3": "WSM",
+    "name": "Samoa",
+    "region": "East Asia & Pacific",
+    "gdp": 1287936621.64619,
+    "gdp_per_capita_ppp": 9318.95775945515,
+    "population": 219306,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 143,
+    "iso3": "NIC",
+    "name": "Nicaragua",
+    "region": "Latin America & Caribbean ",
+    "gdp": 22237175864.1121,
+    "gdp_per_capita_ppp": 9283.90653133428,
+    "population": 7007502,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 144,
+    "iso3": "KGZ",
+    "name": "Kyrgyz Republic",
+    "region": "Europe & Central Asia",
+    "gdp": 22623752095.4613,
+    "gdp_per_capita_ppp": 9219.5144364616,
+    "population": 7343064,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 145,
+    "iso3": "MHL",
+    "name": "Marshall Islands",
+    "region": "East Asia & Pacific",
+    "gdp": 303160600,
+    "gdp_per_capita_ppp": 8866.62302329371,
+    "population": 36282,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 146,
+    "iso3": "TON",
+    "name": "Tonga",
+    "region": "East Asia & Pacific",
+    "gdp": 683971011.823578,
+    "gdp_per_capita_ppp": 8831.90285087459,
+    "population": 103742,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 147,
+    "iso3": "GHA",
+    "name": "Ghana",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 114209908310.227,
+    "gdp_per_capita_ppp": 8610.27969128852,
+    "population": 35064272,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 148,
+    "iso3": "KHM",
+    "name": "Cambodia",
+    "region": "East Asia & Pacific",
+    "gdp": 51267065842.9641,
+    "gdp_per_capita_ppp": 8542.69653785943,
+    "population": 17847982,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 149,
+    "iso3": "DJI",
+    "name": "Djibouti",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "gdp": 4489378395.35001,
+    "gdp_per_capita_ppp": 8321.50188702513,
+    "population": 1184076,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 150,
+    "iso3": "CIV",
+    "name": "Cote d'Ivoire",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 99773555666.1988,
+    "gdp_per_capita_ppp": 8208.90898574974,
+    "population": 32711547,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 151,
+    "iso3": "HND",
+    "name": "Honduras",
+    "region": "Latin America & Caribbean ",
+    "gdp": 39601409103.3005,
+    "gdp_per_capita_ppp": 7871.09129065536,
+    "population": 11005850,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 152,
+    "iso3": "GIN",
+    "name": "Guinea",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 42451085899.5138,
+    "gdp_per_capita_ppp": 7786.53795414904,
+    "population": 15099727,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 153,
+    "iso3": "MRT",
+    "name": "Mauritania",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 12358009683.1811,
+    "gdp_per_capita_ppp": 7613.69699055863,
+    "population": 5315065,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 154,
+    "iso3": "TUV",
+    "name": "Tuvalu",
+    "region": "East Asia & Pacific",
+    "gdp": 70232049.2681047,
+    "gdp_per_capita_ppp": 7262.64950196168,
+    "population": 9492,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 155,
+    "iso3": "COG",
+    "name": "Congo, Rep.",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 16306633778.765,
+    "gdp_per_capita_ppp": 7248.44439070757,
+    "population": 6484437,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 156,
+    "iso3": "KEN",
+    "name": "Kenya",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 135941278878.815,
+    "gdp_per_capita_ppp": 7015.93578839722,
+    "population": 57532493,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 157,
+    "iso3": "PAK",
+    "name": "Pakistan",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "gdp": 408629049469.252,
+    "gdp_per_capita_ppp": 6577.42788125692,
+    "population": 255219554,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 158,
+    "iso3": "ZWE",
+    "name": "Zimbabwe",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 48763723498.0328,
+    "gdp_per_capita_ppp": 6485.38813885702,
+    "population": 16950795,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 159,
+    "iso3": "STP",
+    "name": "Sao Tome and Principe",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 971563700.555236,
+    "gdp_per_capita_ppp": 6388.47738664299,
+    "population": 240254,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 160,
+    "iso3": "SEN",
+    "name": "Senegal",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 42486288397.5256,
+    "gdp_per_capita_ppp": 6184.34709319745,
+    "population": 18931966,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 161,
+    "iso3": "NPL",
+    "name": "Nepal",
+    "region": "South Asia",
+    "gdp": 45489810283.1132,
+    "gdp_per_capita_ppp": 6175.15897150243,
+    "population": 29618118,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 162,
+    "iso3": "MMR",
+    "name": "Myanmar",
+    "region": "East Asia & Pacific",
+    "gdp": 84501873571.4286,
+    "gdp_per_capita_ppp": 6011.53492175478,
+    "population": 54850648,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 163,
+    "iso3": "TJK",
+    "name": "Tajikistan",
+    "region": "Europe & Central Asia",
+    "gdp": 17660626562.4832,
+    "gdp_per_capita_ppp": 5923.47183321348,
+    "population": 10786734,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 164,
+    "iso3": "CMR",
+    "name": "Cameroon",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 59240956793.7954,
+    "gdp_per_capita_ppp": 5802.70737777097,
+    "population": 29879337,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 165,
+    "iso3": "BEN",
+    "name": "Benin",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 29088701135.9867,
+    "gdp_per_capita_ppp": 5685.97489419269,
+    "population": 14814460,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 166,
+    "iso3": "PNG",
+    "name": "Papua New Guinea",
+    "region": "East Asia & Pacific",
+    "gdp": 33105616141.1727,
+    "gdp_per_capita_ppp": 5243.23138805905,
+    "population": 10762817,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 167,
+    "iso3": "PSE",
+    "name": "West Bank and Gaza",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "gdp": 17167100000,
+    "gdp_per_capita_ppp": 4999.71301859773,
+    "population": 5413596,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 168,
+    "iso3": "TLS",
+    "name": "Timor-Leste",
+    "region": "East Asia & Pacific",
+    "gdp": 2000599600,
+    "gdp_per_capita_ppp": 4923.31529840894,
+    "population": 1418517,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 169,
+    "iso3": "SYR",
+    "name": "Syrian Arab Republic",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "gdp": 23737634644.3994,
+    "gdp_per_capita_ppp": 4905.15250942316,
+    "population": 25731836,
+    "data_years": {
+      "gdp": 2022,
+      "gdp_per_capita_ppp": 2022,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 170,
+    "iso3": "FSM",
+    "name": "Micronesia, Fed. Sts.",
+    "region": "East Asia & Pacific",
+    "gdp": 514520300,
+    "gdp_per_capita_ppp": 4677.53767648971,
+    "population": 113683,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 171,
+    "iso3": "VUT",
+    "name": "Vanuatu",
+    "region": "East Asia & Pacific",
+    "gdp": 1343602742.5722,
+    "gdp_per_capita_ppp": 4551.92329589393,
+    "population": 335169,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 172,
+    "iso3": "TZA",
+    "name": "Tanzania",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 95897488049.9796,
+    "gdp_per_capita_ppp": 4470.9541015625,
+    "population": 70545865,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 173,
+    "iso3": "ZMB",
+    "name": "Zambia",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 31278084482.3512,
+    "gdp_per_capita_ppp": 4447.99658309567,
+    "population": 21913874,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 174,
+    "iso3": "COM",
+    "name": "Comoros",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 1795766564.23615,
+    "gdp_per_capita_ppp": 4236.54968769503,
+    "population": 882847,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 175,
+    "iso3": "RWA",
+    "name": "Rwanda",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 16372132985.4512,
+    "gdp_per_capita_ppp": 4164.436605809,
+    "population": 14569341,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 176,
+    "iso3": "TGO",
+    "name": "Togo",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 11889949067.4697,
+    "gdp_per_capita_ppp": 4079.36376686718,
+    "population": 8591626,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 177,
+    "iso3": "KIR",
+    "name": "Kiribati",
+    "region": "East Asia & Pacific",
+    "gdp": 382771502.639539,
+    "gdp_per_capita_ppp": 3904.24598117882,
+    "population": 136488,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 178,
+    "iso3": "SLE",
+    "name": "Sierra Leone",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 7464157904.43509,
+    "gdp_per_capita_ppp": 3716.89410482498,
+    "population": 8819794,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 179,
+    "iso3": "GMB",
+    "name": "Gambia, The",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 2801736134.52412,
+    "gdp_per_capita_ppp": 3714.58917974252,
+    "population": 2822093,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 180,
+    "iso3": "ETH",
+    "name": "Ethiopia",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 126358758691.674,
+    "gdp_per_capita_ppp": 3621.67487608257,
+    "population": 135472051,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 181,
+    "iso3": "MLI",
+    "name": "Mali",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 30134169939.2029,
+    "gdp_per_capita_ppp": 3502.70227207391,
+    "population": 25198821,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 182,
+    "iso3": "UGA",
+    "name": "Uganda",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 61985829290.0566,
+    "gdp_per_capita_ppp": 3487.69797525182,
+    "population": 51384894,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 183,
+    "iso3": "GNB",
+    "name": "Guinea-Bissau",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 2525431818.31308,
+    "gdp_per_capita_ppp": 3282.16482013424,
+    "population": 2249515,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 184,
+    "iso3": "LSO",
+    "name": "Lesotho",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 2518975653.19022,
+    "gdp_per_capita_ppp": 3242.96989954573,
+    "population": 2363325,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 185,
+    "iso3": "HTI",
+    "name": "Haiti",
+    "region": "Latin America & Caribbean ",
+    "gdp": 32077278491.0407,
+    "gdp_per_capita_ppp": 3133.72347930529,
+    "population": 11906095,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 186,
+    "iso3": "BFA",
+    "name": "Burkina Faso",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 27627297461.3181,
+    "gdp_per_capita_ppp": 3071.62546744864,
+    "population": 24074580,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 187,
+    "iso3": "TCD",
+    "name": "Chad",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 21465515792.7129,
+    "gdp_per_capita_ppp": 2889.75519352941,
+    "population": 21003705,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 188,
+    "iso3": "SLB",
+    "name": "Solomon Islands",
+    "region": "East Asia & Pacific",
+    "gdp": 1749572442.95016,
+    "gdp_per_capita_ppp": 2787.61656406214,
+    "population": 838645,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 189,
+    "iso3": "AFG",
+    "name": "Afghanistan",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "gdp": 17778508875.7396,
+    "gdp_per_capita_ppp": 2236.19907311431,
+    "population": 43844111,
+    "data_years": {
+      "gdp": 2024,
+      "gdp_per_capita_ppp": 2024,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 190,
+    "iso3": "SDN",
+    "name": "Sudan",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 60162634574.4599,
+    "gdp_per_capita_ppp": 2192.27221679688,
+    "population": 51662147,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 191,
+    "iso3": "NER",
+    "name": "Niger",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 21229612234.7722,
+    "gdp_per_capita_ppp": 2174.90879247807,
+    "population": 27917831,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 192,
+    "iso3": "CAF",
+    "name": "Central African Republic",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 4816325530.55948,
+    "gdp_per_capita_ppp": 2044.28056458082,
+    "population": 5513282,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 193,
+    "iso3": "LBR",
+    "name": "Liberia",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 5216000000,
+    "gdp_per_capita_ppp": 1981.69463262928,
+    "population": 5731206,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 194,
+    "iso3": "MDG",
+    "name": "Madagascar",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 19478810485.9273,
+    "gdp_per_capita_ppp": 1952.4843382245,
+    "population": 32740678,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 195,
+    "iso3": "COD",
+    "name": "Congo, Dem. Rep.",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 92833570213.0598,
+    "gdp_per_capita_ppp": 1918.94162487595,
+    "population": 112832473,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 196,
+    "iso3": "MWI",
+    "name": "Malawi",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 14139877624.6877,
+    "gdp_per_capita_ppp": 1910.00795068409,
+    "population": 22216120,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 197,
+    "iso3": "MOZ",
+    "name": "Mozambique",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 23538139595.9205,
+    "gdp_per_capita_ppp": 1703.90953932911,
+    "population": 35631653,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 198,
+    "iso3": "SOM",
+    "name": "Somalia, Fed. Rep.",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 13234000000,
+    "gdp_per_capita_ppp": 1659.45337483299,
+    "population": 19654739,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 199,
+    "iso3": "BDI",
+    "name": "Burundi",
+    "region": "Sub-Saharan Africa ",
+    "gdp": 3652227649.41631,
+    "gdp_per_capita_ppp": 1248.3048181681,
+    "population": 14390003,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": true
+  },
+  {
+    "rank": 200,
+    "iso3": "ASM",
+    "name": "American Samoa",
+    "region": "East Asia & Pacific",
+    "gdp": 871000000,
+    "gdp_per_capita_ppp": null,
+    "population": 46029,
+    "data_years": {
+      "gdp": 2022,
+      "gdp_per_capita_ppp": null,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": false
+  },
+  {
+    "rank": 201,
+    "iso3": "CHI",
+    "name": "Channel Islands",
+    "region": "Europe & Central Asia",
+    "gdp": 12507320838.3932,
+    "gdp_per_capita_ppp": null,
+    "population": 168466,
+    "data_years": {
+      "gdp": 2023,
+      "gdp_per_capita_ppp": null,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": false
+  },
+  {
+    "rank": 202,
+    "iso3": "CUB",
+    "name": "Cuba",
+    "region": "Latin America & Caribbean ",
+    "gdp": null,
+    "gdp_per_capita_ppp": null,
+    "population": 10937203,
+    "data_years": {
+      "gdp": null,
+      "gdp_per_capita_ppp": null,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": false
+  },
+  {
+    "rank": 203,
+    "iso3": "ERI",
+    "name": "Eritrea",
+    "region": "Sub-Saharan Africa ",
+    "gdp": null,
+    "gdp_per_capita_ppp": null,
+    "population": 3607003,
+    "data_years": {
+      "gdp": null,
+      "gdp_per_capita_ppp": null,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": false
+  },
+  {
+    "rank": 204,
+    "iso3": "GIB",
+    "name": "Gibraltar",
+    "region": "Europe & Central Asia",
+    "gdp": null,
+    "gdp_per_capita_ppp": null,
+    "population": 40126,
+    "data_years": {
+      "gdp": null,
+      "gdp_per_capita_ppp": null,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": false
+  },
+  {
+    "rank": 205,
+    "iso3": "GUM",
+    "name": "Guam",
+    "region": "East Asia & Pacific",
+    "gdp": 6910000000,
+    "gdp_per_capita_ppp": null,
+    "population": 168999,
+    "data_years": {
+      "gdp": 2022,
+      "gdp_per_capita_ppp": null,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": false
+  },
+  {
+    "rank": 206,
+    "iso3": "IMN",
+    "name": "Isle of Man",
+    "region": "Europe & Central Asia",
+    "gdp": 7576129932.79381,
+    "gdp_per_capita_ppp": null,
+    "population": 84118,
+    "data_years": {
+      "gdp": 2023,
+      "gdp_per_capita_ppp": null,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": false
+  },
+  {
+    "rank": 207,
+    "iso3": "LIE",
+    "name": "Liechtenstein",
+    "region": "Europe & Central Asia",
+    "gdp": 8905764270.4054,
+    "gdp_per_capita_ppp": null,
+    "population": 41057,
+    "data_years": {
+      "gdp": 2024,
+      "gdp_per_capita_ppp": null,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": false
+  },
+  {
+    "rank": 208,
+    "iso3": "MAF",
+    "name": "St. Martin (French part)",
+    "region": "Latin America & Caribbean ",
+    "gdp": null,
+    "gdp_per_capita_ppp": null,
+    "population": 24941,
+    "data_years": {
+      "gdp": null,
+      "gdp_per_capita_ppp": null,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": false
+  },
+  {
+    "rank": 209,
+    "iso3": "MCO",
+    "name": "Monaco",
+    "region": "Europe & Central Asia",
+    "gdp": 11974544303.8039,
+    "gdp_per_capita_ppp": null,
+    "population": 38341,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": null,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": false
+  },
+  {
+    "rank": 210,
+    "iso3": "MNP",
+    "name": "Northern Mariana Islands",
+    "region": "East Asia & Pacific",
+    "gdp": 1096000000,
+    "gdp_per_capita_ppp": null,
+    "population": 43541,
+    "data_years": {
+      "gdp": 2022,
+      "gdp_per_capita_ppp": null,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": false
+  },
+  {
+    "rank": 211,
+    "iso3": "NCL",
+    "name": "New Caledonia",
+    "region": "East Asia & Pacific",
+    "gdp": 8643129545.15262,
+    "gdp_per_capita_ppp": null,
+    "population": 295333,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": null,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": false
+  },
+  {
+    "rank": 212,
+    "iso3": "PRK",
+    "name": "Korea, Dem. People's Rep.",
+    "region": "East Asia & Pacific",
+    "gdp": null,
+    "gdp_per_capita_ppp": null,
+    "population": 26571036,
+    "data_years": {
+      "gdp": null,
+      "gdp_per_capita_ppp": null,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": false
+  },
+  {
+    "rank": 213,
+    "iso3": "PYF",
+    "name": "French Polynesia",
+    "region": "East Asia & Pacific",
+    "gdp": 6888999319.43148,
+    "gdp_per_capita_ppp": null,
+    "population": 282465,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": null,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": false
+  },
+  {
+    "rank": 214,
+    "iso3": "SSD",
+    "name": "South Sudan",
+    "region": "Sub-Saharan Africa ",
+    "gdp": null,
+    "gdp_per_capita_ppp": null,
+    "population": 12188788,
+    "data_years": {
+      "gdp": null,
+      "gdp_per_capita_ppp": null,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": false
+  },
+  {
+    "rank": 215,
+    "iso3": "VEN",
+    "name": "Venezuela, RB",
+    "region": "Latin America & Caribbean ",
+    "gdp": 99661244155.6306,
+    "gdp_per_capita_ppp": null,
+    "population": 28516896,
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": null,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": false
+  },
+  {
+    "rank": 216,
+    "iso3": "VGB",
+    "name": "British Virgin Islands",
+    "region": "Latin America & Caribbean ",
+    "gdp": null,
+    "gdp_per_capita_ppp": null,
+    "population": 39732,
+    "data_years": {
+      "gdp": null,
+      "gdp_per_capita_ppp": null,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": false
+  },
+  {
+    "rank": 217,
+    "iso3": "YEM",
+    "name": "Yemen, Rep.",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "gdp": null,
+    "gdp_per_capita_ppp": null,
+    "population": 41773878,
+    "data_years": {
+      "gdp": null,
+      "gdp_per_capita_ppp": null,
+      "population": 2025
+    },
+    "data_year": 2025,
+    "ranked": false
+  }
+]

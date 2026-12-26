@@ -1,0 +1,1045 @@
+{
+  "version": "2025",
+  "sources": {
+    "wdi": {
+      "title": "World Bank WDI PA.NUS.PRVT.PLI",
+      "url": "https://data.worldbank.org/indicator/PA.NUS.PRVT.PLI",
+      "unit": "index, United States=100",
+      "license": "CC BY 4.0; World Bank dataset terms; check third-party rights",
+      "updated": "2026-12-16",
+      "input_file": "API_PA.NUS.PRVT.PLI_DS2_en_csv_v2_14379.zip",
+      "sha256": "11e9fe8f5d1a96cdd6ea4a140d76262b511bf44e58cbb8f641eeb1a644921758",
+      "received_date": "2026-12-25"
+    },
+    "undp": {
+      "title": "UNDP Human Development Report 2026 composite indices",
+      "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+      "license": "CC BY 3.0 IGO; attribution and updates required",
+      "input_file": "HDR26_Composite_indices_complete_time_series.csv",
+      "sha256": "87a62b603feb86467f393eacb87dbc3d5049d3ed676dd0786713a0d48c97ff67",
+      "received_date": "2026-12-25"
+    },
+    "unodc": {
+      "title": "UNODC via World Bank WDI",
+      "url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5",
+      "license": "CC BY 4.0",
+      "received_date": "2026-12-25"
+    },
+    "era5": {
+      "title": "Contains modified Copernicus Climate Change Service information (2026) via Our World in Data",
+      "url": "https://ourworldindata.org/grapher/average-monthly-surface-temperature",
+      "license": "CC BY 4.0",
+      "received_date": "2026-12-25",
+      "period": "1991–2020",
+      "method": "Equal-weight mean of 360 monthly national averages"
+    },
+    "statcan": {
+      "title": "Statistics Canada, The Daily, 10 October 2023, sport participation, age 15+",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/231010/dq231010b-eng.htm",
+      "license": "Statistics Canada Open Licence",
+      "received_date": "2026-12-25"
+    }
+  },
+  "observations": [
+    {
+      "source": "wdi_pli",
+      "indicator": "PA.NUS.PRVT.PLI",
+      "country_iso3": "AUS",
+      "country": "Australia",
+      "year": 2025,
+      "value": 94.7893441408113,
+      "unit": "index, United States=100",
+      "currency": null
+    },
+    {
+      "source": "wdi_pli",
+      "indicator": "PA.NUS.PRVT.PLI",
+      "country_iso3": "CAN",
+      "country": "Canada",
+      "year": 2025,
+      "value": 90.1564908160483,
+      "unit": "index, United States=100",
+      "currency": null
+    },
+    {
+      "source": "wdi_pli",
+      "indicator": "PA.NUS.PRVT.PLI",
+      "country_iso3": "CHN",
+      "country": "China",
+      "year": 2025,
+      "value": 48.117269302491,
+      "unit": "index, United States=100",
+      "currency": null
+    },
+    {
+      "source": "wdi_pli",
+      "indicator": "PA.NUS.PRVT.PLI",
+      "country_iso3": "GBR",
+      "country": "United Kingdom",
+      "year": 2025,
+      "value": 92.3703825814303,
+      "unit": "index, United States=100",
+      "currency": null
+    },
+    {
+      "source": "wdi_pli",
+      "indicator": "PA.NUS.PRVT.PLI",
+      "country_iso3": "MNG",
+      "country": "Mongolia",
+      "year": 2025,
+      "value": 33.3054195999407,
+      "unit": "index, United States=100",
+      "currency": null
+    },
+    {
+      "source": "wdi_pli",
+      "indicator": "PA.NUS.PRVT.PLI",
+      "country_iso3": "NZL",
+      "country": "New Zealand",
+      "year": 2025,
+      "value": 89.7654431512981,
+      "unit": "index, United States=100",
+      "currency": null
+    },
+    {
+      "source": "wdi_pli",
+      "indicator": "PA.NUS.PRVT.PLI",
+      "country_iso3": "POL",
+      "country": "Poland",
+      "year": 2025,
+      "value": 54.8633197783576,
+      "unit": "index, United States=100",
+      "currency": null
+    },
+    {
+      "source": "wdi_pli",
+      "indicator": "PA.NUS.PRVT.PLI",
+      "country_iso3": "RUS",
+      "country": "Russian Federation",
+      "year": 2025,
+      "value": 36.7628232168359,
+      "unit": "index, United States=100",
+      "currency": null
+    },
+    {
+      "source": "wdi_pli",
+      "indicator": "PA.NUS.PRVT.PLI",
+      "country_iso3": "URY",
+      "country": "Uruguay",
+      "year": 2025,
+      "value": 72.479765014353,
+      "unit": "index, United States=100",
+      "currency": null
+    },
+    {
+      "source": "wdi_pli",
+      "indicator": "PA.NUS.PRVT.PLI",
+      "country_iso3": "USA",
+      "country": "United States",
+      "year": 2025,
+      "value": 100,
+      "unit": "index, United States=100",
+      "currency": null
+    },
+    {
+      "source": "wdi_pli",
+      "indicator": "PA.NUS.PRVT.PLI",
+      "country_iso3": "ZAF",
+      "country": "South Africa",
+      "year": 2025,
+      "value": 43.2671911563941,
+      "unit": "index, United States=100",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "human_development_index",
+      "country_iso3": "AUS",
+      "country": "Australia",
+      "year": 2025,
+      "value": 0.961,
+      "unit": "index",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "life_expectancy_at_birth",
+      "country_iso3": "AUS",
+      "country": "Australia",
+      "year": 2025,
+      "value": 84.213,
+      "unit": "years",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "human_development_index",
+      "country_iso3": "CAN",
+      "country": "Canada",
+      "year": 2025,
+      "value": 0.938,
+      "unit": "index",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "life_expectancy_at_birth",
+      "country_iso3": "CAN",
+      "country": "Canada",
+      "year": 2025,
+      "value": 82.883,
+      "unit": "years",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "human_development_index",
+      "country_iso3": "CHN",
+      "country": "China",
+      "year": 2025,
+      "value": 0.813,
+      "unit": "index",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "life_expectancy_at_birth",
+      "country_iso3": "CHN",
+      "country": "China",
+      "year": 2025,
+      "value": 78.372,
+      "unit": "years",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "human_development_index",
+      "country_iso3": "MNG",
+      "country": "Mongolia",
+      "year": 2025,
+      "value": 0.771,
+      "unit": "index",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "life_expectancy_at_birth",
+      "country_iso3": "MNG",
+      "country": "Mongolia",
+      "year": 2025,
+      "value": 72.238,
+      "unit": "years",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "human_development_index",
+      "country_iso3": "NZL",
+      "country": "New Zealand",
+      "year": 2025,
+      "value": 0.941,
+      "unit": "index",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "life_expectancy_at_birth",
+      "country_iso3": "NZL",
+      "country": "New Zealand",
+      "year": 2025,
+      "value": 82.388,
+      "unit": "years",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "human_development_index",
+      "country_iso3": "POL",
+      "country": "Poland",
+      "year": 2025,
+      "value": 0.918,
+      "unit": "index",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "life_expectancy_at_birth",
+      "country_iso3": "POL",
+      "country": "Poland",
+      "year": 2025,
+      "value": 78.981,
+      "unit": "years",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "human_development_index",
+      "country_iso3": "RUS",
+      "country": "Russian Federation",
+      "year": 2025,
+      "value": 0.853,
+      "unit": "index",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "life_expectancy_at_birth",
+      "country_iso3": "RUS",
+      "country": "Russian Federation",
+      "year": 2025,
+      "value": 73.522,
+      "unit": "years",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "human_development_index",
+      "country_iso3": "ZAF",
+      "country": "South Africa",
+      "year": 2025,
+      "value": 0.727,
+      "unit": "index",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "life_expectancy_at_birth",
+      "country_iso3": "ZAF",
+      "country": "South Africa",
+      "year": 2025,
+      "value": 66.487,
+      "unit": "years",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "human_development_index",
+      "country_iso3": "GBR",
+      "country": "United Kingdom",
+      "year": 2025,
+      "value": 0.948,
+      "unit": "index",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "life_expectancy_at_birth",
+      "country_iso3": "GBR",
+      "country": "United Kingdom",
+      "year": 2025,
+      "value": 81.6,
+      "unit": "years",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "human_development_index",
+      "country_iso3": "USA",
+      "country": "United States",
+      "year": 2025,
+      "value": 0.94,
+      "unit": "index",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "life_expectancy_at_birth",
+      "country_iso3": "USA",
+      "country": "United States",
+      "year": 2025,
+      "value": 79.614,
+      "unit": "years",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "human_development_index",
+      "country_iso3": "URY",
+      "country": "Uruguay",
+      "year": 2025,
+      "value": 0.859,
+      "unit": "index",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "life_expectancy_at_birth",
+      "country_iso3": "URY",
+      "country": "Uruguay",
+      "year": 2025,
+      "value": 78.454,
+      "unit": "years",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "hdi_rank",
+      "country_iso3": "AUS",
+      "country": "Australia",
+      "year": 2025,
+      "value": 8,
+      "unit": "rank",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "hdi_count",
+      "country_iso3": "AUS",
+      "country": "Australia",
+      "year": 2025,
+      "value": 193,
+      "unit": "ranked economies",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "gnipc",
+      "country_iso3": "AUS",
+      "country": "Australia",
+      "year": 2025,
+      "value": 59028.0441,
+      "unit": "2021 PPP dollars/person/year",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "ineq_inc",
+      "country_iso3": "AUS",
+      "country": "Australia",
+      "year": 2025,
+      "value": 18.55806351,
+      "unit": "Atkinson %",
+      "currency": null
+    },
+    {
+      "source": "unodc",
+      "indicator": "VC.IHR.PSRC.P5",
+      "country_iso3": "AUS",
+      "country": "Australia",
+      "year": 2023,
+      "value": 0.85,
+      "unit": "per 100000",
+      "currency": null
+    },
+    {
+      "source": "era5",
+      "indicator": "temperature",
+      "country_iso3": "AUS",
+      "country": "Australia",
+      "year": 2020,
+      "value": 22.17,
+      "unit": "°C",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "hdi_rank",
+      "country_iso3": "CAN",
+      "country": "Canada",
+      "year": 2025,
+      "value": 19,
+      "unit": "rank",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "hdi_count",
+      "country_iso3": "CAN",
+      "country": "Canada",
+      "year": 2025,
+      "value": 193,
+      "unit": "ranked economies",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "gnipc",
+      "country_iso3": "CAN",
+      "country": "Canada",
+      "year": 2025,
+      "value": 55703.55491,
+      "unit": "2021 PPP dollars/person/year",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "ineq_inc",
+      "country_iso3": "CAN",
+      "country": "Canada",
+      "year": 2025,
+      "value": 15.72093105,
+      "unit": "Atkinson %",
+      "currency": null
+    },
+    {
+      "source": "unodc",
+      "indicator": "VC.IHR.PSRC.P5",
+      "country_iso3": "CAN",
+      "country": "Canada",
+      "year": 2023,
+      "value": 1.98,
+      "unit": "per 100000",
+      "currency": null
+    },
+    {
+      "source": "era5",
+      "indicator": "temperature",
+      "country_iso3": "CAN",
+      "country": "Canada",
+      "year": 2020,
+      "value": -3.7,
+      "unit": "°C",
+      "currency": null
+    },
+    {
+      "source": "statcan",
+      "indicator": "swimming",
+      "country_iso3": "CAN",
+      "country": "Canada",
+      "year": 2023,
+      "value": 35,
+      "unit": "% of sport participants 15+",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "hdi_rank",
+      "country_iso3": "CHN",
+      "country": "China",
+      "year": 2025,
+      "value": 74,
+      "unit": "rank",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "hdi_count",
+      "country_iso3": "CHN",
+      "country": "China",
+      "year": 2025,
+      "value": 193,
+      "unit": "ranked economies",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "gnipc",
+      "country_iso3": "CHN",
+      "country": "China",
+      "year": 2025,
+      "value": 24977.65532,
+      "unit": "2021 PPP dollars/person/year",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "ineq_inc",
+      "country_iso3": "CHN",
+      "country": "China",
+      "year": 2025,
+      "value": 30.250597,
+      "unit": "Atkinson %",
+      "currency": null
+    },
+    {
+      "source": "unodc",
+      "indicator": "VC.IHR.PSRC.P5",
+      "country_iso3": "CHN",
+      "country": "China",
+      "year": 2020,
+      "value": 0.5,
+      "unit": "per 100000",
+      "currency": null
+    },
+    {
+      "source": "era5",
+      "indicator": "temperature",
+      "country_iso3": "CHN",
+      "country": "China",
+      "year": 2020,
+      "value": 7.19,
+      "unit": "°C",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "hdi_rank",
+      "country_iso3": "MNG",
+      "country": "Mongolia",
+      "year": 2025,
+      "value": 95,
+      "unit": "rank",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "hdi_count",
+      "country_iso3": "MNG",
+      "country": "Mongolia",
+      "year": 2025,
+      "value": 193,
+      "unit": "ranked economies",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "gnipc",
+      "country_iso3": "MNG",
+      "country": "Mongolia",
+      "year": 2025,
+      "value": 17739.08978,
+      "unit": "2021 PPP dollars/person/year",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "ineq_inc",
+      "country_iso3": "MNG",
+      "country": "Mongolia",
+      "year": 2025,
+      "value": 17.85632896,
+      "unit": "Atkinson %",
+      "currency": null
+    },
+    {
+      "source": "unodc",
+      "indicator": "VC.IHR.PSRC.P5",
+      "country_iso3": "MNG",
+      "country": "Mongolia",
+      "year": 2023,
+      "value": 5.92,
+      "unit": "per 100000",
+      "currency": null
+    },
+    {
+      "source": "era5",
+      "indicator": "temperature",
+      "country_iso3": "MNG",
+      "country": "Mongolia",
+      "year": 2020,
+      "value": 1.44,
+      "unit": "°C",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "hdi_rank",
+      "country_iso3": "NZL",
+      "country": "New Zealand",
+      "year": 2025,
+      "value": 17,
+      "unit": "rank",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "hdi_count",
+      "country_iso3": "NZL",
+      "country": "New Zealand",
+      "year": 2025,
+      "value": 193,
+      "unit": "ranked economies",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "gnipc",
+      "country_iso3": "NZL",
+      "country": "New Zealand",
+      "year": 2025,
+      "value": 45461.98264,
+      "unit": "2021 PPP dollars/person/year",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "ineq_inc",
+      "country_iso3": "NZL",
+      "country": "New Zealand",
+      "year": 2025,
+      "value": 16.43939972,
+      "unit": "Atkinson %",
+      "currency": null
+    },
+    {
+      "source": "unodc",
+      "indicator": "VC.IHR.PSRC.P5",
+      "country_iso3": "NZL",
+      "country": "New Zealand",
+      "year": 2022,
+      "value": 1.46,
+      "unit": "per 100000",
+      "currency": null
+    },
+    {
+      "source": "era5",
+      "indicator": "temperature",
+      "country_iso3": "NZL",
+      "country": "New Zealand",
+      "year": 2020,
+      "value": 10.36,
+      "unit": "°C",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "hdi_rank",
+      "country_iso3": "POL",
+      "country": "Poland",
+      "year": 2025,
+      "value": 32,
+      "unit": "rank",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "hdi_count",
+      "country_iso3": "POL",
+      "country": "Poland",
+      "year": 2025,
+      "value": 193,
+      "unit": "ranked economies",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "gnipc",
+      "country_iso3": "POL",
+      "country": "Poland",
+      "year": 2025,
+      "value": 44826.17173,
+      "unit": "2021 PPP dollars/person/year",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "ineq_inc",
+      "country_iso3": "POL",
+      "country": "Poland",
+      "year": 2025,
+      "value": 15.62257576,
+      "unit": "Atkinson %",
+      "currency": null
+    },
+    {
+      "source": "unodc",
+      "indicator": "VC.IHR.PSRC.P5",
+      "country_iso3": "POL",
+      "country": "Poland",
+      "year": 2023,
+      "value": 0.8,
+      "unit": "per 100000",
+      "currency": null
+    },
+    {
+      "source": "era5",
+      "indicator": "temperature",
+      "country_iso3": "POL",
+      "country": "Poland",
+      "year": 2020,
+      "value": 8.75,
+      "unit": "°C",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "hdi_rank",
+      "country_iso3": "RUS",
+      "country": "Russian Federation",
+      "year": 2025,
+      "value": 58,
+      "unit": "rank",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "hdi_count",
+      "country_iso3": "RUS",
+      "country": "Russian Federation",
+      "year": 2025,
+      "value": 193,
+      "unit": "ranked economies",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "gnipc",
+      "country_iso3": "RUS",
+      "country": "Russian Federation",
+      "year": 2025,
+      "value": 41405.93339,
+      "unit": "2021 PPP dollars/person/year",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "ineq_inc",
+      "country_iso3": "RUS",
+      "country": "Russian Federation",
+      "year": 2025,
+      "value": 15.72106647,
+      "unit": "Atkinson %",
+      "currency": null
+    },
+    {
+      "source": "unodc",
+      "indicator": "VC.IHR.PSRC.P5",
+      "country_iso3": "RUS",
+      "country": "Russian Federation",
+      "year": 2021,
+      "value": 6.77,
+      "unit": "per 100000",
+      "currency": null
+    },
+    {
+      "source": "era5",
+      "indicator": "temperature",
+      "country_iso3": "RUS",
+      "country": "Russian Federation",
+      "year": 2020,
+      "value": -3.52,
+      "unit": "°C",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "hdi_rank",
+      "country_iso3": "ZAF",
+      "country": "South Africa",
+      "year": 2025,
+      "value": 118,
+      "unit": "rank",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "hdi_count",
+      "country_iso3": "ZAF",
+      "country": "South Africa",
+      "year": 2025,
+      "value": 193,
+      "unit": "ranked economies",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "gnipc",
+      "country_iso3": "ZAF",
+      "country": "South Africa",
+      "year": 2025,
+      "value": 12901.99061,
+      "unit": "2021 PPP dollars/person/year",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "ineq_inc",
+      "country_iso3": "ZAF",
+      "country": "South Africa",
+      "year": 2025,
+      "value": 57.57187653,
+      "unit": "Atkinson %",
+      "currency": null
+    },
+    {
+      "source": "unodc",
+      "indicator": "VC.IHR.PSRC.P5",
+      "country_iso3": "ZAF",
+      "country": "South Africa",
+      "year": 2022,
+      "value": 43.72,
+      "unit": "per 100000",
+      "currency": null
+    },
+    {
+      "source": "era5",
+      "indicator": "temperature",
+      "country_iso3": "ZAF",
+      "country": "South Africa",
+      "year": 2020,
+      "value": 17.91,
+      "unit": "°C",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "hdi_rank",
+      "country_iso3": "GBR",
+      "country": "United Kingdom",
+      "year": 2025,
+      "value": 15,
+      "unit": "rank",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "hdi_count",
+      "country_iso3": "GBR",
+      "country": "United Kingdom",
+      "year": 2025,
+      "value": 193,
+      "unit": "ranked economies",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "gnipc",
+      "country_iso3": "GBR",
+      "country": "United Kingdom",
+      "year": 2025,
+      "value": 52859.92953,
+      "unit": "2021 PPP dollars/person/year",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "ineq_inc",
+      "country_iso3": "GBR",
+      "country": "United Kingdom",
+      "year": 2025,
+      "value": 16.4920063,
+      "unit": "Atkinson %",
+      "currency": null
+    },
+    {
+      "source": "unodc",
+      "indicator": "VC.IHR.PSRC.P5",
+      "country_iso3": "GBR",
+      "country": "United Kingdom",
+      "year": 2021,
+      "value": 1.12,
+      "unit": "per 100000",
+      "currency": null
+    },
+    {
+      "source": "era5",
+      "indicator": "temperature",
+      "country_iso3": "GBR",
+      "country": "United Kingdom",
+      "year": 2020,
+      "value": 9.42,
+      "unit": "°C",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "hdi_rank",
+      "country_iso3": "USA",
+      "country": "United States",
+      "year": 2025,
+      "value": 18,
+      "unit": "rank",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "hdi_count",
+      "country_iso3": "USA",
+      "country": "United States",
+      "year": 2025,
+      "value": 193,
+      "unit": "ranked economies",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "gnipc",
+      "country_iso3": "USA",
+      "country": "United States",
+      "year": 2025,
+      "value": 76814.71017,
+      "unit": "2021 PPP dollars/person/year",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "ineq_inc",
+      "country_iso3": "USA",
+      "country": "United States",
+      "year": 2025,
+      "value": 27.02196884,
+      "unit": "Atkinson %",
+      "currency": null
+    },
+    {
+      "source": "unodc",
+      "indicator": "VC.IHR.PSRC.P5",
+      "country_iso3": "USA",
+      "country": "United States",
+      "year": 2023,
+      "value": 5.76,
+      "unit": "per 100000",
+      "currency": null
+    },
+    {
+      "source": "era5",
+      "indicator": "temperature",
+      "country_iso3": "USA",
+      "country": "United States",
+      "year": 2020,
+      "value": 9.59,
+      "unit": "°C",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "hdi_rank",
+      "country_iso3": "URY",
+      "country": "Uruguay",
+      "year": 2025,
+      "value": 53,
+      "unit": "rank",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "hdi_count",
+      "country_iso3": "URY",
+      "country": "Uruguay",
+      "year": 2025,
+      "value": 193,
+      "unit": "ranked economies",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "gnipc",
+      "country_iso3": "URY",
+      "country": "Uruguay",
+      "year": 2025,
+      "value": 29504.84555,
+      "unit": "2021 PPP dollars/person/year",
+      "currency": null
+    },
+    {
+      "source": "undp",
+      "indicator": "ineq_inc",
+      "country_iso3": "URY",
+      "country": "Uruguay",
+      "year": 2025,
+      "value": 25.33386612,
+      "unit": "Atkinson %",
+      "currency": null
+    },
+    {
+      "source": "unodc",
+      "indicator": "VC.IHR.PSRC.P5",
+      "country_iso3": "URY",
+      "country": "Uruguay",
+      "year": 2023,
+      "value": 11.25,
+      "unit": "per 100000",
+      "currency": null
+    },
+    {
+      "source": "era5",
+      "indicator": "temperature",
+      "country_iso3": "URY",
+      "country": "Uruguay",
+      "year": 2020,
+      "value": 17.51,
+      "unit": "°C",
+      "currency": null
+    }
+  ]
+}

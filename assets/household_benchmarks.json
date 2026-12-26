@@ -1,0 +1,292 @@
+{
+  "observations": [
+    {
+      "source": "oecd",
+      "indicator": "median_equivalised_disposable_income",
+      "country_iso3": "AUS",
+      "country": "Australia",
+      "year": 2020,
+      "value": 55919,
+      "unit": "national currency per equivalised household per year",
+      "currency": "AUD",
+      "age": "all ages",
+      "methodology": "METH2012",
+      "definition": "D_CUR",
+      "price_base": "current",
+      "observation_status": "A"
+    },
+    {
+      "source": "oecd",
+      "indicator": "median_equivalised_disposable_income",
+      "country_iso3": "CAN",
+      "country": "Canada",
+      "year": 2024,
+      "value": 58700,
+      "unit": "national currency per equivalised household per year",
+      "currency": "CAD",
+      "age": "all ages",
+      "methodology": "METH2012",
+      "definition": "D_CUR",
+      "price_base": "current",
+      "observation_status": "A"
+    },
+    {
+      "source": "oecd",
+      "indicator": "median_equivalised_disposable_income",
+      "country_iso3": "NZL",
+      "country": "New Zealand",
+      "year": 2024,
+      "value": 62356,
+      "unit": "national currency per equivalised household per year",
+      "currency": "NZD",
+      "age": "all ages",
+      "methodology": "METH2012",
+      "definition": "D_CUR",
+      "price_base": "current",
+      "observation_status": "A"
+    },
+    {
+      "source": "oecd",
+      "indicator": "median_equivalised_disposable_income",
+      "country_iso3": "POL",
+      "country": "Poland",
+      "year": 2024,
+      "value": 71962.51563,
+      "unit": "national currency per equivalised household per year",
+      "currency": "PLN",
+      "age": "all ages",
+      "methodology": "METH2012",
+      "definition": "D_CUR",
+      "price_base": "current",
+      "observation_status": "A"
+    },
+    {
+      "source": "oecd",
+      "indicator": "median_equivalised_disposable_income",
+      "country_iso3": "GBR",
+      "country": "United Kingdom",
+      "year": 2024,
+      "value": 26495.70703,
+      "unit": "national currency per equivalised household per year",
+      "currency": "GBP",
+      "age": "all ages",
+      "methodology": "METH2012",
+      "definition": "D_CUR",
+      "price_base": "current",
+      "observation_status": "A"
+    },
+    {
+      "source": "oecd",
+      "indicator": "median_equivalised_disposable_income",
+      "country_iso3": "USA",
+      "country": "United States",
+      "year": 2024,
+      "value": 51760,
+      "unit": "national currency per equivalised household per year",
+      "currency": "USD",
+      "age": "all ages",
+      "methodology": "METH2012",
+      "definition": "D_CUR",
+      "price_base": "current",
+      "observation_status": "A"
+    },
+    {
+      "source": "oecd",
+      "indicator": "median_equivalised_disposable_income",
+      "country_iso3": "CHN",
+      "country": "China (People’s Republic of)",
+      "year": 2011,
+      "value": 16578.05,
+      "unit": "national currency per equivalised household per year",
+      "currency": "CNY",
+      "age": "all ages",
+      "methodology": "METH2012",
+      "definition": "D_CUR",
+      "price_base": "current",
+      "observation_status": "A"
+    },
+    {
+      "source": "oecd",
+      "indicator": "median_equivalised_disposable_income",
+      "country_iso3": "RUS",
+      "country": "Russia",
+      "year": 2017,
+      "value": 417829,
+      "unit": "national currency per equivalised household per year",
+      "currency": "RUB",
+      "age": "all ages",
+      "methodology": "METH2012",
+      "definition": "D_CUR",
+      "price_base": "current",
+      "observation_status": "A"
+    },
+    {
+      "source": "oecd",
+      "indicator": "median_equivalised_disposable_income",
+      "country_iso3": "ZAF",
+      "country": "South Africa",
+      "year": 2017,
+      "value": 35949.96094,
+      "unit": "national currency per equivalised household per year",
+      "currency": "ZAR",
+      "age": "all ages",
+      "methodology": "METH2012",
+      "definition": "D_CUR",
+      "price_base": "current",
+      "observation_status": "A"
+    },
+    {
+      "source": "oecd_housing",
+      "indicator": "rent_burden",
+      "country_iso3": "NZL",
+      "year": 2017,
+      "value": 25.900000000000002,
+      "unit": "percent of disposable household income",
+      "currency": null
+    },
+    {
+      "source": "oecd_housing",
+      "indicator": "rent_burden",
+      "country_iso3": "CAN",
+      "year": 2022,
+      "value": 24.5112344622612,
+      "unit": "percent of disposable household income",
+      "currency": null
+    },
+    {
+      "source": "oecd_housing",
+      "indicator": "rent_burden",
+      "country_iso3": "USA",
+      "year": 2023,
+      "value": 24.375000596046448,
+      "unit": "percent of disposable household income",
+      "currency": null
+    },
+    {
+      "source": "oecd_housing",
+      "indicator": "rent_burden",
+      "country_iso3": "AUS",
+      "year": 2021,
+      "value": 23.13426285982132,
+      "unit": "percent of disposable household income",
+      "currency": null
+    },
+    {
+      "source": "oecd_housing",
+      "indicator": "rent_burden",
+      "country_iso3": "GBR",
+      "year": 2022,
+      "value": 23.039793968200684,
+      "unit": "percent of disposable household income",
+      "currency": null
+    },
+    {
+      "source": "oecd_housing",
+      "indicator": "rent_burden",
+      "country_iso3": "POL",
+      "year": 2024,
+      "value": 17.981478571891785,
+      "unit": "percent of disposable household income",
+      "currency": null
+    },
+    {
+      "source": "wdi",
+      "indicator": "household_consumption_ppp",
+      "country_iso3": "AUS",
+      "year": 2025,
+      "value": 36130.1233097027,
+      "unit": "current international dollars per person per year",
+      "currency": null
+    },
+    {
+      "source": "wdi",
+      "indicator": "household_consumption_ppp",
+      "country_iso3": "CAN",
+      "year": 2025,
+      "value": 34470.3165220208,
+      "unit": "current international dollars per person per year",
+      "currency": null
+    },
+    {
+      "source": "wdi",
+      "indicator": "household_consumption_ppp",
+      "country_iso3": "CHN",
+      "year": 2025,
+      "value": 11533.414794665,
+      "unit": "current international dollars per person per year",
+      "currency": null
+    },
+    {
+      "source": "wdi",
+      "indicator": "household_consumption_ppp",
+      "country_iso3": "GBR",
+      "year": 2025,
+      "value": 37778.5290904311,
+      "unit": "current international dollars per person per year",
+      "currency": null
+    },
+    {
+      "source": "wdi",
+      "indicator": "household_consumption_ppp",
+      "country_iso3": "MNG",
+      "year": 2025,
+      "value": 10976.2374580828,
+      "unit": "current international dollars per person per year",
+      "currency": null
+    },
+    {
+      "source": "wdi",
+      "indicator": "household_consumption_ppp",
+      "country_iso3": "NZL",
+      "year": 2024,
+      "value": 31015.6487098253,
+      "unit": "current international dollars per person per year",
+      "currency": null
+    },
+    {
+      "source": "wdi",
+      "indicator": "household_consumption_ppp",
+      "country_iso3": "POL",
+      "year": 2025,
+      "value": 29951.2445722781,
+      "unit": "current international dollars per person per year",
+      "currency": null
+    },
+    {
+      "source": "wdi",
+      "indicator": "household_consumption_ppp",
+      "country_iso3": "RUS",
+      "year": 2025,
+      "value": 24468.337890625,
+      "unit": "current international dollars per person per year",
+      "currency": null
+    },
+    {
+      "source": "wdi",
+      "indicator": "household_consumption_ppp",
+      "country_iso3": "URY",
+      "year": 2015,
+      "value": 14038.3023677408,
+      "unit": "current international dollars per person per year",
+      "currency": null
+    },
+    {
+      "source": "wdi",
+      "indicator": "household_consumption_ppp",
+      "country_iso3": "USA",
+      "year": 2024,
+      "value": 58517.0200319851,
+      "unit": "current international dollars per person per year",
+      "currency": null
+    },
+    {
+      "source": "wdi",
+      "indicator": "household_consumption_ppp",
+      "country_iso3": "ZAF",
+      "year": 2025,
+      "value": 10793.2677332464,
+      "unit": "current international dollars per person per year",
+      "currency": null
+    }
+  ]
+}

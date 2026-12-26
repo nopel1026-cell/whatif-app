@@ -1,0 +1,12 @@
+country_iso3,country,indicator,value,unit,year,source,source_url,accessed_date,notes
+RUS,Россия,HDI,0.853,index,2025,UNDP HDR 2026,https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf,2026-12-25,Национальный показатель
+USA,США,HDI,0.940,index,2025,UNDP HDR 2026,https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf,2026-12-25,Национальный показатель
+GBR,Великобритания,HDI,0.948,index,2025,UNDP HDR 2026,https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf,2026-12-25,Вся Великобритания не отдельно Англия
+URY,Уругвай,HDI,0.859,index,2025,UNDP HDR 2026,https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf,2026-12-25,Национальный показатель
+ZAF,ЮАР,HDI,0.727,index,2025,UNDP HDR 2026,https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf,2026-12-25,Национальный показатель
+POL,Польша,HDI,0.918,index,2025,UNDP HDR 2026,https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf,2026-12-25,Национальный показатель
+NZL,Новая Зеландия,HDI,0.941,index,2025,UNDP HDR 2026,https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf,2026-12-25,Национальный показатель
+CAN,Канада,HDI,0.938,index,2025,UNDP HDR 2026,https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf,2026-12-25,Национальный показатель
+CHN,Китай,HDI,0.813,index,2025,UNDP HDR 2026,https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf,2026-12-25,Национальный показатель
+MNG,Монголия,HDI,0.771,index,2025,UNDP HDR 2026,https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf,2026-12-25,Национальный показатель
+AUS,Австралия,HDI,0.961,index,2025,UNDP HDR 2026,https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf,2026-12-25,Национальный показатель

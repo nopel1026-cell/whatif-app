@@ -1,0 +1,59 @@
+{
+  "from": 2020,
+  "to": 2026,
+  "sort": "gdp_per_capita_ppp",
+  "sources": {
+    "countries": {
+      "url": "https://api.worldbank.org/v2/country?format=json&per_page=500",
+      "fetched_at": "2026-12-25T09:50:31.001Z",
+      "from_cache": true,
+      "stale": false
+    },
+    "indicators": {
+      "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.CD;NY.GDP.PCAP.PP.CD;SP.POP.TOTL;SP.DYN.LE00.IN;VC.IHR.PSRC.P5;PA.NUS.GDP.PLI;NE.CON.PRVT.PC.KD;NY.GNP.PCAP.CD?source=2&date=2020:2026&format=json&per_page=2000",
+      "fetched_at": "2026-12-25T09:50:31.617Z",
+      "from_cache": true,
+      "stale": false
+    },
+    "temperature": {
+      "url": "https://ourworldindata.org/grapher/average-monthly-surface-temperature.csv?v=1&csvType=full&useColumnShortNames=true",
+      "fetched_at": "2026-12-25T09:50:32.041Z",
+      "from_cache": true,
+      "stale": false
+    }
+  },
+  "indicator_codes": {
+    "gdp": "NY.GDP.MKTP.CD",
+    "gdp_per_capita_ppp": "NY.GDP.PCAP.PP.CD",
+    "population": "SP.POP.TOTL",
+    "life_expectancy": "SP.DYN.LE00.IN",
+    "crime_homicide_rate": "VC.IHR.PSRC.P5",
+    "price_level_index": "PA.NUS.GDP.PLI",
+    "consumption_per_capita": "NE.CON.PRVT.PC.KD",
+    "gni_per_capita": "NY.GNP.PCAP.CD"
+  },
+  "normalization": {
+    "price_level_index": "PA.NUS.GDP.PLI / 100"
+  },
+  "units": {
+    "gdp": "current US$",
+    "gdp_per_capita_ppp": "current international $",
+    "population": "people",
+    "life_expectancy": "years at birth",
+    "crime_homicide_rate": "intentional homicides per 100,000 people",
+    "price_level_index": "GDP price level ratio, US = 1",
+    "consumption_per_capita": "constant 2015 US$ per person",
+    "gni_per_capita": "Atlas method, current US$ per person",
+    "avg_annual_temp_c": "degrees Celsius, equal-weight mean of 12 months",
+    "estimated_monthly_cost_usd": "illustrative USD/month, 2500 × GDP price level ratio"
+  },
+  "notes": [
+    "WDI PA.NUS.PPPC.RF was unavailable in source=2. PA.NUS.GDP.PLI is used and divided by 100 to normalize US=1.",
+    "Latest non-null year is selected independently for each metric within the requested range.",
+    "Temperature requires 12 distinct valid months in a single year; the latest complete year up to the upper bound is used.",
+    "The 2500 USD baseline is an assumption. The GDP price ratio is not a household rent or cost-of-living survey; this scenario is not a personal budget.",
+    "Rows missing the sorting metric are last; their sequential rank is a position only, not a measured rank.",
+    "World Bank economies may include territories. Temperature is a national spatial average.",
+    "Temperature: Contains modified Copernicus Climate Change Service information via Our World in Data."
+  ]
+}

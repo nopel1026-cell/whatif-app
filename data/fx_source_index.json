@@ -1,0 +1,28 @@
+{
+  "checked_at_utc": "2026-12-25T00:23:27Z",
+  "sources": [
+    {
+      "id": "exchangerate_api_open",
+      "endpoint": "https://open.er-api.com/v6/latest/USD",
+      "documentation": "https://www.exchangerate-api.com/docs/free",
+      "terms": "https://www.exchangerate-api.com/terms",
+      "base": "USD",
+      "verified_currencies": ["AUD", "RUB", "USD", "GBP", "UYU", "ZAR", "PLN", "NZD", "CAD", "CNY", "MNT"],
+      "verified_response_last_update_utc": "2026-12-24T00:02:31Z",
+      "verified_response_next_update_utc": "2026-12-25T00:35:41Z",
+      "availability": "Indexed web response observed; direct host network request failed ENOTFOUND.",
+      "reuse": "Personal/commercial end-use conversion and local caching with attribution; redistribution prohibited. Confirm exact app use with provider.",
+      "private_cache_only": true,
+      "rate_values_in_this_index": false
+    },
+    {
+      "id": "ecb_reference",
+      "endpoint": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref.csv",
+      "terms": "https://www.ecb.europa.eu/stats/ecb_statistics/governance_and_quality_framework/html/usage_policy.en.html",
+      "base": "EUR",
+      "verified_currencies": ["AUD", "USD", "GBP", "ZAR", "PLN", "NZD", "CAD", "CNY"],
+      "verified_response_date": "2026-12-24",
+      "reuse": "Attribution and unchanged original statistics and metadata; confirm redistribution of derived cross-rates."
+    }
+  ]
+}

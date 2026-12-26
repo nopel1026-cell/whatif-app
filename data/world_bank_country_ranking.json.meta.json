@@ -1,0 +1,20 @@
+{
+  "source": "World Bank World Development Indicators (source=2)",
+  "from": 2022,
+  "to": 2026,
+  "sort": "gdp_ppp",
+  "sources": {
+    "countries": {
+      "url": "https://api.worldbank.org/v2/country?format=json&per_page=500",
+      "fetched_at": "2026-12-25T09:41:08.224Z",
+      "from_cache": false,
+      "stale": false
+    },
+    "indicators": {
+      "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.CD;NY.GDP.PCAP.PP.CD;SP.POP.TOTL?source=2&date=2022:2026&format=json&per_page=2000",
+      "fetched_at": "2026-12-25T09:41:08.410Z",
+      "from_cache": false,
+      "stale": false
+    }
+  }
+}

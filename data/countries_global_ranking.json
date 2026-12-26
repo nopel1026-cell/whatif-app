@@ -1,0 +1,6512 @@
+[
+  {
+    "iso3": "SGP",
+    "name": "Singapore",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 603869516998.738,
+      "gdp_per_capita_ppp": 163353.990260152,
+      "population": 6111175,
+      "life_expectancy": 83.3463414634146,
+      "crime_homicide_rate": 0.0690954942050905,
+      "price_level_index": 0.604907040592763,
+      "consumption_per_capita": 25208.109757768,
+      "gni_per_capita": 81760,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 1512
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 1
+  },
+  {
+    "iso3": "LUX",
+    "name": "Luxembourg",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 101157829491.107,
+      "gdp_per_capita_ppp": 156657.008278318,
+      "population": 686466,
+      "life_expectancy": 83.1951219512195,
+      "crime_homicide_rate": 1.5306610542428,
+      "price_level_index": 0.940655592590979,
+      "consumption_per_capita": 38349.5110909466,
+      "gni_per_capita": 95170,
+      "avg_annual_temp_c": 10.392591658333332,
+      "estimated_monthly_cost_usd": 2352
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2022,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 2
+  },
+  {
+    "iso3": "IRL",
+    "name": "Ireland",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 680748080792.328,
+      "gdp_per_capita_ppp": 146527.779211543,
+      "population": 5475422,
+      "life_expectancy": 83.009756097561,
+      "crime_homicide_rate": 0.654270171245596,
+      "price_level_index": 0.848494167916469,
+      "consumption_per_capita": 23995.1277522065,
+      "gni_per_capita": 87070,
+      "avg_annual_temp_c": 10.749968433333335,
+      "estimated_monthly_cost_usd": 2121
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 3
+  },
+  {
+    "iso3": "MAC",
+    "name": "Macao SAR, China",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 51640823381.8733,
+      "gdp_per_capita_ppp": 135847.96973015,
+      "population": 685900,
+      "life_expectancy": 83.3317073170732,
+      "crime_homicide_rate": 0.560293537784445,
+      "price_level_index": 0.5542161832707511,
+      "consumption_per_capita": 21150.6989034914,
+      "gni_per_capita": 76950,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 1386
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 4
+  },
+  {
+    "iso3": "QAT",
+    "name": "Qatar",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "metrics": {
+      "gdp": 215559590919.661,
+      "gdp_per_capita_ppp": 133382.873063495,
+      "population": 2873401,
+      "life_expectancy": 82.522,
+      "crime_homicide_rate": 0.0691454145354033,
+      "price_level_index": 0.562433323619983,
+      "consumption_per_capita": 13282.1817925617,
+      "gni_per_capita": 77260,
+      "avg_annual_temp_c": 27.87714058333333,
+      "estimated_monthly_cost_usd": 1406
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2022,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2020,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 5
+  },
+  {
+    "iso3": "BMU",
+    "name": "Bermuda",
+    "region": "North America",
+    "metrics": {
+      "gdp": 9420000000,
+      "gdp_per_capita_ppp": 122932.366236923,
+      "population": 64555,
+      "life_expectancy": 82.49,
+      "crime_homicide_rate": 6.18257133141674,
+      "price_level_index": 1.18701108920654,
+      "consumption_per_capita": 50301.96058452,
+      "gni_per_capita": 149760,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 2968
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 6
+  },
+  {
+    "iso3": "NOR",
+    "name": "Norway",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 530755719438.879,
+      "gdp_per_capita_ppp": 104043.666429243,
+      "population": 5610870,
+      "life_expectancy": 83.1609756097561,
+      "crime_homicide_rate": 0.724747049690651,
+      "price_level_index": 0.909177811623249,
+      "consumption_per_capita": 39798.5582514215,
+      "gni_per_capita": 97230,
+      "avg_annual_temp_c": 2.4955630249999996,
+      "estimated_monthly_cost_usd": 2273
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 7
+  },
+  {
+    "iso3": "CHE",
+    "name": "Switzerland",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 1043529899250.92,
+      "gdp_per_capita_ppp": 102567.234175588,
+      "population": 9087659,
+      "life_expectancy": 84.4073170731707,
+      "crime_homicide_rate": 0.597481940544685,
+      "price_level_index": 1.11955189665075,
+      "consumption_per_capita": 46037.1898229704,
+      "gni_per_capita": 107200,
+      "avg_annual_temp_c": 6.782035623333333,
+      "estimated_monthly_cost_usd": 2799
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 8
+  },
+  {
+    "iso3": "GUY",
+    "name": "Guyana",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 26764944844.1247,
+      "gdp_per_capita_ppp": 97877.2979434808,
+      "population": 835986,
+      "life_expectancy": 70.319,
+      "crime_homicide_rate": 19.1201580922439,
+      "price_level_index": 0.327103639857801,
+      "consumption_per_capita": null,
+      "gni_per_capita": 28260,
+      "avg_annual_temp_c": 25.632337583333335,
+      "estimated_monthly_cost_usd": 818
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 9
+  },
+  {
+    "iso3": "CYM",
+    "name": "Cayman Islands",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 8116592466.36987,
+      "gdp_per_capita_ppp": 96049.8113585463,
+      "population": 75844,
+      "life_expectancy": 80.54,
+      "crime_homicide_rate": 4.3677976836113,
+      "price_level_index": 1.11418163265749,
+      "consumption_per_capita": null,
+      "gni_per_capita": 81920,
+      "avg_annual_temp_c": 27.549985250000002,
+      "estimated_monthly_cost_usd": 2785
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2020,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2024,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 10
+  },
+  {
+    "iso3": "BRN",
+    "name": "Brunei Darussalam",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 14997074782.3294,
+      "gdp_per_capita_ppp": 92718.621584198,
+      "population": 466330,
+      "life_expectancy": 75.501,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.34685362294016997,
+      "consumption_per_capita": 9800.45567160091,
+      "gni_per_capita": 34830,
+      "avg_annual_temp_c": 26.8462335,
+      "estimated_monthly_cost_usd": 867
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 11
+  },
+  {
+    "iso3": "USA",
+    "name": "United States",
+    "region": "North America",
+    "metrics": {
+      "gdp": 30769700000000,
+      "gdp_per_capita_ppp": 90026.5163005744,
+      "population": 341784857,
+      "life_expectancy": 78.890243902439,
+      "crime_homicide_rate": 5.76340794073065,
+      "price_level_index": 1,
+      "consumption_per_capita": 46040.5990673111,
+      "gni_per_capita": 89200,
+      "avg_annual_temp_c": 10.425441976666667,
+      "estimated_monthly_cost_usd": 2500
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2024,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 12
+  },
+  {
+    "iso3": "NLD",
+    "name": "Netherlands",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 1322734530824.7,
+      "gdp_per_capita_ppp": 86665.2662550985,
+      "population": 18087118,
+      "life_expectancy": 81.9658536585366,
+      "crime_homicide_rate": 0.690893081283378,
+      "price_level_index": 0.843836377424705,
+      "consumption_per_capita": 22448.6664169789,
+      "gni_per_capita": 68490,
+      "avg_annual_temp_c": 11.274621266666665,
+      "estimated_monthly_cost_usd": 2110
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 13
+  },
+  {
+    "iso3": "FRO",
+    "name": "Faroe Islands",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 4452035447.8026,
+      "gdp_per_capita_ppp": 85738.4729954522,
+      "population": 54862,
+      "life_expectancy": 83.0832463414634,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.946479546673753,
+      "consumption_per_capita": null,
+      "gni_per_capita": 80460,
+      "avg_annual_temp_c": 8.352155683333333,
+      "estimated_monthly_cost_usd": 2366
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 14
+  },
+  {
+    "iso3": "DNK",
+    "name": "Denmark",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 470948359667.358,
+      "gdp_per_capita_ppp": 84733.308648608,
+      "population": 6009169,
+      "life_expectancy": 82.2536585365854,
+      "crime_homicide_rate": 0.840599404536194,
+      "price_level_index": 0.924921139251376,
+      "consumption_per_capita": 27479.6775595758,
+      "gni_per_capita": 78340,
+      "avg_annual_temp_c": 9.8245588,
+      "estimated_monthly_cost_usd": 2312
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 15
+  },
+  {
+    "iso3": "ARE",
+    "name": "United Arab Emirates",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "metrics": {
+      "gdp": 614398363861.427,
+      "gdp_per_capita_ppp": 84729.8921548128,
+      "population": 11513149,
+      "life_expectancy": 83.069,
+      "crime_homicide_rate": 0.693218125037315,
+      "price_level_index": 0.629824095513073,
+      "consumption_per_capita": 24234.3138924258,
+      "gni_per_capita": 56770,
+      "avg_annual_temp_c": 28.852618999999994,
+      "estimated_monthly_cost_usd": 1575
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2022,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 16
+  },
+  {
+    "iso3": "ISL",
+    "name": "Iceland",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 38470520937.5694,
+      "gdp_per_capita_ppp": 83299.3917696148,
+      "population": 391884,
+      "life_expectancy": 82.809756097561,
+      "crime_homicide_rate": 1.29013114183057,
+      "price_level_index": 1.17849760595844,
+      "consumption_per_capita": 31257.3659676801,
+      "gni_per_capita": 89070,
+      "avg_annual_temp_c": 2.868093365833333,
+      "estimated_monthly_cost_usd": 2946
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 17
+  },
+  {
+    "iso3": "HKG",
+    "name": "Hong Kong SAR, China",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 427062659202.166,
+      "gdp_per_capita_ppp": 80523.4997051911,
+      "population": 7498900,
+      "life_expectancy": 85.3926829268293,
+      "crime_homicide_rate": 0.376205815214825,
+      "price_level_index": 0.707247459123626,
+      "consumption_per_capita": 30831.4513346086,
+      "gni_per_capita": 62540,
+      "avg_annual_temp_c": 23.4055915,
+      "estimated_monthly_cost_usd": 1768
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 18
+  },
+  {
+    "iso3": "AND",
+    "name": "Andorra",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 4571685776.70588,
+      "gdp_per_capita_ppp": 79566.7925868466,
+      "population": 82904,
+      "life_expectancy": 84.188,
+      "crime_homicide_rate": 2.58464719565779,
+      "price_level_index": 0.693057130127543,
+      "consumption_per_capita": null,
+      "gni_per_capita": 52180,
+      "avg_annual_temp_c": 6.47934720875,
+      "estimated_monthly_cost_usd": 1733
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2020,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 19
+  },
+  {
+    "iso3": "GRL",
+    "name": "Greenland",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 3326543974.39193,
+      "gdp_per_capita_ppp": 78905.5801137274,
+      "population": 56831,
+      "life_expectancy": 70.2734146341463,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.7413793893035929,
+      "consumption_per_capita": 18870.9686245811,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": -16.618039991666667,
+      "estimated_monthly_cost_usd": 1853
+    },
+    "data_years": {
+      "gdp": 2023,
+      "gdp_per_capita_ppp": 2023,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2023,
+      "consumption_per_capita": 2023,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2023
+    },
+    "rank": 20
+  },
+  {
+    "iso3": "SMR",
+    "name": "San Marino",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 2027243193.5116,
+      "gdp_per_capita_ppp": 78810.3378046111,
+      "population": 34109,
+      "life_expectancy": 85.817,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.759688772792505,
+      "consumption_per_capita": 20791.462995169,
+      "gni_per_capita": 53910,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 1899
+    },
+    "data_years": {
+      "gdp": 2023,
+      "gdp_per_capita_ppp": 2023,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2023,
+      "consumption_per_capita": 2023,
+      "gni_per_capita": 2023,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 2023
+    },
+    "rank": 21
+  },
+  {
+    "iso3": "AUT",
+    "name": "Austria",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 585552838971.49,
+      "gdp_per_capita_ppp": 77596.7897918317,
+      "population": 9206585,
+      "life_expectancy": 81.9951219512195,
+      "crime_homicide_rate": 0.876191031111463,
+      "price_level_index": 0.8196411784898029,
+      "consumption_per_capita": 23710.650262097,
+      "gni_per_capita": 60640,
+      "avg_annual_temp_c": 7.80557061,
+      "estimated_monthly_cost_usd": 2049
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 22
+  },
+  {
+    "iso3": "DEU",
+    "name": "Germany",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 5118495916654.89,
+      "gdp_per_capita_ppp": 76387.2530191675,
+      "population": 83522129,
+      "life_expectancy": 80.7926829268293,
+      "crime_homicide_rate": 0.910722780231795,
+      "price_level_index": 0.802268817737646,
+      "consumption_per_capita": 24816.5052593978,
+      "gni_per_capita": 60170,
+      "avg_annual_temp_c": 10.076726441666667,
+      "estimated_monthly_cost_usd": 2006
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 23
+  },
+  {
+    "iso3": "BEL",
+    "name": "Belgium",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 725466462859.646,
+      "gdp_per_capita_ppp": 74815.8131480909,
+      "population": 11919402,
+      "life_expectancy": 82.3,
+      "crime_homicide_rate": 1.08030153549307,
+      "price_level_index": 0.813522319801567,
+      "consumption_per_capita": 23015.5522488101,
+      "gni_per_capita": 59680,
+      "avg_annual_temp_c": 11.2861008,
+      "estimated_monthly_cost_usd": 2034
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2021,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 24
+  },
+  {
+    "iso3": "SAU",
+    "name": "Saudi Arabia",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "metrics": {
+      "gdp": 1273554666666.67,
+      "gdp_per_capita_ppp": 73848.6157471889,
+      "population": 36973555,
+      "life_expectancy": 78.982,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.466427365284285,
+      "consumption_per_capita": 11852.2305853128,
+      "gni_per_capita": 36060,
+      "avg_annual_temp_c": 26.55871175,
+      "estimated_monthly_cost_usd": 1166
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 25
+  },
+  {
+    "iso3": "SWE",
+    "name": "Sweden",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 676540484618.291,
+      "gdp_per_capita_ppp": 73346.5289623872,
+      "population": 10596620,
+      "life_expectancy": 84.0634146341463,
+      "crime_homicide_rate": 1.14675703743944,
+      "price_level_index": 0.870456080536968,
+      "consumption_per_capita": 25663.0102134136,
+      "gni_per_capita": 63620,
+      "avg_annual_temp_c": 5.2096922,
+      "estimated_monthly_cost_usd": 2176
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 26
+  },
+  {
+    "iso3": "MLT",
+    "name": "Malta",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "metrics": {
+      "gdp": 27898853474.2431,
+      "gdp_per_capita_ppp": 72347.4472421233,
+      "population": 581252,
+      "life_expectancy": 82.9560975609756,
+      "crime_homicide_rate": 0.562898250512237,
+      "price_level_index": 0.663435465359278,
+      "consumption_per_capita": 16364.9970231226,
+      "gni_per_capita": 40640,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 1659
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 27
+  },
+  {
+    "iso3": "AUS",
+    "name": "Australia",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 1804898443663.63,
+      "gdp_per_capita_ppp": 72198.4114019884,
+      "population": 27611026,
+      "life_expectancy": 83.0512195121951,
+      "crime_homicide_rate": 0.854406035826682,
+      "price_level_index": 0.905404364628119,
+      "consumption_per_capita": 34020.3743411149,
+      "gni_per_capita": 64360,
+      "avg_annual_temp_c": 22.638891708333333,
+      "estimated_monthly_cost_usd": 2264
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 28
+  },
+  {
+    "iso3": "BHR",
+    "name": "Bahrain",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "metrics": {
+      "gdp": 48965725531.9149,
+      "gdp_per_capita_ppp": 70868.6278102284,
+      "population": 1603260,
+      "life_expectancy": 81.423,
+      "crime_homicide_rate": 0.195636140255462,
+      "price_level_index": 0.43095727121564104,
+      "consumption_per_capita": 11566.2727329295,
+      "gni_per_capita": 28740,
+      "avg_annual_temp_c": 26.471371833333336,
+      "estimated_monthly_cost_usd": 1077
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2022,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2024,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 29
+  },
+  {
+    "iso3": "CYP",
+    "name": "Cyprus",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 43294241719.7725,
+      "gdp_per_capita_ppp": 67814.578125,
+      "population": 1370754,
+      "life_expectancy": 81.821,
+      "crime_homicide_rate": 0.81785876397005,
+      "price_level_index": 0.647051252975048,
+      "consumption_per_capita": 20999.546875,
+      "gni_per_capita": 36710,
+      "avg_annual_temp_c": 20.1180815,
+      "estimated_monthly_cost_usd": 1618
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 30
+  },
+  {
+    "iso3": "CAN",
+    "name": "Canada",
+    "region": "North America",
+    "metrics": {
+      "gdp": 2321181506741.59,
+      "gdp_per_capita_ppp": 66782.7016278094,
+      "population": 41651653,
+      "life_expectancy": 82.1080487804878,
+      "crime_homicide_rate": 1.97968887560784,
+      "price_level_index": 0.8344741275744271,
+      "consumption_per_capita": 26974.0144778309,
+      "gni_per_capita": 55690,
+      "avg_annual_temp_c": -2.5488094333333335,
+      "estimated_monthly_cost_usd": 2086
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 31
+  },
+  {
+    "iso3": "FIN",
+    "name": "Finland",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 318410038365.098,
+      "gdp_per_capita_ppp": 66192.8919860947,
+      "population": 5644426,
+      "life_expectancy": 82.3365853658537,
+      "crime_homicide_rate": 0.98193498501344,
+      "price_level_index": 0.85222763220196,
+      "consumption_per_capita": 23122.0839898716,
+      "gni_per_capita": 55670,
+      "avg_annual_temp_c": 4.476207341666667,
+      "estimated_monthly_cost_usd": 2131
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 32
+  },
+  {
+    "iso3": "GBR",
+    "name": "United Kingdom",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 4008819486936.78,
+      "gdp_per_capita_ppp": 64693.1213125728,
+      "population": 69502000,
+      "life_expectancy": 81.3868536585366,
+      "crime_homicide_rate": 1.11868407522333,
+      "price_level_index": 0.891581592044116,
+      "consumption_per_capita": 29566.5966383432,
+      "gni_per_capita": 54420,
+      "avg_annual_temp_c": 10.365969725,
+      "estimated_monthly_cost_usd": 2229
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2021,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 33
+  },
+  {
+    "iso3": "FRA",
+    "name": "France",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 3379842729586.78,
+      "gdp_per_capita_ppp": 63974.4445461468,
+      "population": 68997455,
+      "life_expectancy": 82.9804878048781,
+      "crime_homicide_rate": 1.33506280409367,
+      "price_level_index": 0.7656969135003909,
+      "consumption_per_capita": 21174.6047802925,
+      "gni_per_capita": 48640,
+      "avg_annual_temp_c": 14.224018291666667,
+      "estimated_monthly_cost_usd": 1914
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 34
+  },
+  {
+    "iso3": "KOR",
+    "name": "Korea, Rep.",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 1881747723984.24,
+      "gdp_per_capita_ppp": 63440.9068578435,
+      "population": 51684564,
+      "life_expectancy": 83.6292682926829,
+      "crime_homicide_rate": 0.477306316584835,
+      "price_level_index": 0.573893307237476,
+      "consumption_per_capita": 17948.7924696757,
+      "gni_per_capita": 37960,
+      "avg_annual_temp_c": 13.402030359166664,
+      "estimated_monthly_cost_usd": 1435
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 35
+  },
+  {
+    "iso3": "ITA",
+    "name": "Italy",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 2559414630840.19,
+      "gdp_per_capita_ppp": 62966.5349003183,
+      "population": 58943146,
+      "life_expectancy": 83.9512195121951,
+      "crime_homicide_rate": 0.568072449338316,
+      "price_level_index": 0.6896004590882341,
+      "consumption_per_capita": 20050.6813189442,
+      "gni_per_capita": 42080,
+      "avg_annual_temp_c": 14.05223811666667,
+      "estimated_monthly_cost_usd": 1724
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 36
+  },
+  {
+    "iso3": "CZE",
+    "name": "Czechia",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 391026962800.475,
+      "gdp_per_capita_ppp": 60344.3265745347,
+      "population": 10912670,
+      "life_expectancy": 79.9780487804878,
+      "crime_homicide_rate": 0.767827757917044,
+      "price_level_index": 0.593798692989672,
+      "consumption_per_capita": 9694.9962824693,
+      "gni_per_capita": 33560,
+      "avg_annual_temp_c": 9.078813004166667,
+      "estimated_monthly_cost_usd": 1484
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 37
+  },
+  {
+    "iso3": "ISR",
+    "name": "Israel",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "metrics": {
+      "gdp": 616594871568.678,
+      "gdp_per_capita_ppp": 60285.7160900635,
+      "population": 10122800,
+      "life_expectancy": 83.1975609756098,
+      "crime_homicide_rate": 1.62581066709758,
+      "price_level_index": 1.01038020215969,
+      "consumption_per_capita": 21922.7877218133,
+      "gni_per_capita": 56630,
+      "avg_annual_temp_c": 21.31904791666667,
+      "estimated_monthly_cost_usd": 2526
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2022,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 38
+  },
+  {
+    "iso3": "ESP",
+    "name": "Spain",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 1909685061758.43,
+      "gdp_per_capita_ppp": 59964.2534152477,
+      "population": 49359198,
+      "life_expectancy": 83.8878048780488,
+      "crime_homicide_rate": 0.690855954769765,
+      "price_level_index": 0.6452102015243131,
+      "consumption_per_capita": 16610.0303411284,
+      "gni_per_capita": 37230,
+      "avg_annual_temp_c": 15.08710274166667,
+      "estimated_monthly_cost_usd": 1613
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 39
+  },
+  {
+    "iso3": "SVN",
+    "name": "Slovenia",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 80421666006.9983,
+      "gdp_per_capita_ppp": 59764.1397382697,
+      "population": 2132979,
+      "life_expectancy": 82.2853658536585,
+      "crime_homicide_rate": 0.566466326409227,
+      "price_level_index": 0.630878625394509,
+      "consumption_per_capita": 14301.2201114119,
+      "gni_per_capita": 35520,
+      "avg_annual_temp_c": 10.916859033333331,
+      "estimated_monthly_cost_usd": 1577
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 40
+  },
+  {
+    "iso3": "LTU",
+    "name": "Lithuania",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 96175331564.9532,
+      "gdp_per_capita_ppp": 57406.9578681351,
+      "population": 2889128,
+      "life_expectancy": 77.1951219512195,
+      "crime_homicide_rate": 2.62779952622526,
+      "price_level_index": 0.57987231656196,
+      "consumption_per_capita": 11367.5454711305,
+      "gni_per_capita": 30870,
+      "avg_annual_temp_c": 8.336902058333335,
+      "estimated_monthly_cost_usd": 1450
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 41
+  },
+  {
+    "iso3": "NZL",
+    "name": "New Zealand",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 264057413739.965,
+      "gdp_per_capita_ppp": 57350.3627657523,
+      "population": 5324700,
+      "life_expectancy": 82.009756097561,
+      "crime_homicide_rate": 1.46149415952832,
+      "price_level_index": 0.8647031715514331,
+      "consumption_per_capita": 25485.7586615326,
+      "gni_per_capita": 48520,
+      "avg_annual_temp_c": 11.187580200000001,
+      "estimated_monthly_cost_usd": 2162
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2022,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2024,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 42
+  },
+  {
+    "iso3": "SXM",
+    "name": "Sint Maarten (Dutch part)",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 1894919827.03911,
+      "gdp_per_capita_ppp": 56545.1345007779,
+      "population": 43923,
+      "life_expectancy": 76.528,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.762963221110832,
+      "consumption_per_capita": null,
+      "gni_per_capita": 41430,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 1907
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 43
+  },
+  {
+    "iso3": "KWT",
+    "name": "Kuwait",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "metrics": {
+      "gdp": 157209026926.418,
+      "gdp_per_capita_ppp": 56467.7272075433,
+      "population": 4865298,
+      "life_expectancy": 84.580487804878,
+      "crime_homicide_rate": 0.249991818449578,
+      "price_level_index": 0.5722261828708229,
+      "consumption_per_capita": 11076.7552795453,
+      "gni_per_capita": 41110,
+      "avg_annual_temp_c": 26.74481108333333,
+      "estimated_monthly_cost_usd": 1431
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2020,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2024,
+      "gni_per_capita": 2024,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 44
+  },
+  {
+    "iso3": "JPN",
+    "name": "Japan",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 4435162999976.94,
+      "gdp_per_capita_ppp": 55421.8797530313,
+      "population": 123366734,
+      "life_expectancy": 84.0363414634146,
+      "crime_homicide_rate": 0.229153196964695,
+      "price_level_index": 0.648679639072763,
+      "consumption_per_capita": 19750.8446067881,
+      "gni_per_capita": 38430,
+      "avg_annual_temp_c": 12.864714791666666,
+      "estimated_monthly_cost_usd": 1622
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2024,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 45
+  },
+  {
+    "iso3": "POL",
+    "name": "Poland",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 1041178199053.41,
+      "gdp_per_capita_ppp": 54591.4476747123,
+      "population": 36415130,
+      "life_expectancy": 78.409756097561,
+      "crime_homicide_rate": 0.802314721828908,
+      "price_level_index": 0.523743432346637,
+      "consumption_per_capita": 10727.7247737506,
+      "gni_per_capita": 25670,
+      "avg_annual_temp_c": 9.496694860833333,
+      "estimated_monthly_cost_usd": 1309
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 46
+  },
+  {
+    "iso3": "ABW",
+    "name": "Aruba",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 4358268324.94338,
+      "gdp_per_capita_ppp": 54296.1297635779,
+      "population": 109545,
+      "life_expectancy": 76.5,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.7327444388840619,
+      "consumption_per_capita": null,
+      "gni_per_capita": 38210,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 1832
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 47
+  },
+  {
+    "iso3": "EST",
+    "name": "Estonia",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 47317799796.1913,
+      "gdp_per_capita_ppp": 52465.8657905291,
+      "population": 1365370,
+      "life_expectancy": 79.2951219512195,
+      "crime_homicide_rate": 1.53599045052794,
+      "price_level_index": 0.6605372927980381,
+      "consumption_per_capita": 11393.3867203811,
+      "gni_per_capita": 32680,
+      "avg_annual_temp_c": 7.714671866666666,
+      "estimated_monthly_cost_usd": 1651
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 48
+  },
+  {
+    "iso3": "PRI",
+    "name": "Puerto Rico (US)",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 129368484000,
+      "gdp_per_capita_ppp": 52195.5534213472,
+      "population": 3184835,
+      "life_expectancy": 81.902,
+      "crime_homicide_rate": 14.5896581532053,
+      "price_level_index": 0.778230137047568,
+      "consumption_per_capita": 27820.1644784175,
+      "gni_per_capita": 27320,
+      "avg_annual_temp_c": 25.754269499999996,
+      "estimated_monthly_cost_usd": 1946
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 49
+  },
+  {
+    "iso3": "HRV",
+    "name": "Croatia",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 106247911303.786,
+      "gdp_per_capita_ppp": 51538.1733931056,
+      "population": 3874993,
+      "life_expectancy": 78.9292682926829,
+      "crime_homicide_rate": 0.667347104040825,
+      "price_level_index": 0.532010809580869,
+      "consumption_per_capita": 11056.1958943909,
+      "gni_per_capita": 25020,
+      "avg_annual_temp_c": 13.142881725000002,
+      "estimated_monthly_cost_usd": 1330
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 50
+  },
+  {
+    "iso3": "ROU",
+    "name": "Romania",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 431700170005.307,
+      "gdp_per_capita_ppp": 51195.151674094,
+      "population": 19042237,
+      "life_expectancy": 76.4585365853659,
+      "crime_homicide_rate": 1.10887485110282,
+      "price_level_index": 0.44282835288657096,
+      "consumption_per_capita": 9459.60089172614,
+      "gni_per_capita": 20250,
+      "avg_annual_temp_c": 11.053524683333334,
+      "estimated_monthly_cost_usd": 1107
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 51
+  },
+  {
+    "iso3": "PRT",
+    "name": "Portugal",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 348643001618.407,
+      "gdp_per_capita_ppp": 50637.3893988683,
+      "population": 11405627,
+      "life_expectancy": 82.3829268292683,
+      "crime_homicide_rate": 0.719971949892832,
+      "price_level_index": 0.603657331618038,
+      "consumption_per_capita": 14264.0846764758,
+      "gni_per_capita": 28330,
+      "avg_annual_temp_c": 16.171766791666666,
+      "estimated_monthly_cost_usd": 1509
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2022,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 52
+  },
+  {
+    "iso3": "HUN",
+    "name": "Hungary",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 246490213513.054,
+      "gdp_per_capita_ppp": 49839.0990128828,
+      "population": 9513965,
+      "life_expectancy": 76.7243902439025,
+      "crime_homicide_rate": 0.722657964901225,
+      "price_level_index": 0.519837911309962,
+      "consumption_per_capita": 9566.68005481914,
+      "gni_per_capita": 24040,
+      "avg_annual_temp_c": 11.955068508333333,
+      "estimated_monthly_cost_usd": 1300
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 53
+  },
+  {
+    "iso3": "VIR",
+    "name": "Virgin Islands (U.S.)",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 4672000000,
+      "gdp_per_capita_ppp": 49785.1412220189,
+      "population": 103792,
+      "life_expectancy": 80.7707317073171,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.890243717259396,
+      "consumption_per_capita": 24186.0109068988,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": 26.866228666666668,
+      "estimated_monthly_cost_usd": 2226
+    },
+    "data_years": {
+      "gdp": 2022,
+      "gdp_per_capita_ppp": 2022,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2022,
+      "consumption_per_capita": 2022,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2022
+    },
+    "rank": 54
+  },
+  {
+    "iso3": "RUS",
+    "name": "Russian Federation",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 2561310169359.34,
+      "gdp_per_capita_ppp": 49568.140625,
+      "population": 143513328,
+      "life_expectancy": 73.4404878048781,
+      "crime_homicide_rate": 6.76512531955806,
+      "price_level_index": 0.35398968098739303,
+      "consumption_per_capita": 6540.74462890625,
+      "gni_per_capita": 15960,
+      "avg_annual_temp_c": -2.346625141666667,
+      "estimated_monthly_cost_usd": 885
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2021,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 55
+  },
+  {
+    "iso3": "SVK",
+    "name": "Slovak Republic",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 154530066506.895,
+      "gdp_per_capita_ppp": 49303.0949920362,
+      "population": 5414429,
+      "life_expectancy": 78.3707317073171,
+      "crime_homicide_rate": 1.12358440823663,
+      "price_level_index": 0.578876801418038,
+      "consumption_per_capita": 11277.1593810902,
+      "gni_per_capita": 26670,
+      "avg_annual_temp_c": 9.464051516666666,
+      "estimated_monthly_cost_usd": 1447
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 56
+  },
+  {
+    "iso3": "LVA",
+    "name": "Latvia",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 49328176525.3274,
+      "gdp_per_capita_ppp": 46682.3021134505,
+      "population": 1852831,
+      "life_expectancy": 76.4292682926829,
+      "crime_homicide_rate": 2.49681788529087,
+      "price_level_index": 0.570304749338823,
+      "consumption_per_capita": 10291.0402176933,
+      "gni_per_capita": 25170,
+      "avg_annual_temp_c": 7.954492091666666,
+      "estimated_monthly_cost_usd": 1426
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 57
+  },
+  {
+    "iso3": "BHS",
+    "name": "Bahamas, The",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 17218700000,
+      "gdp_per_capita_ppp": 46120.285338254,
+      "population": 403033,
+      "life_expectancy": 74.71,
+      "crime_homicide_rate": 32.1981392997156,
+      "price_level_index": 0.92633434556584,
+      "consumption_per_capita": 20951.010364394,
+      "gni_per_capita": 41190,
+      "avg_annual_temp_c": 25.969958500000004,
+      "estimated_monthly_cost_usd": 2316
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2022,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 58
+  },
+  {
+    "iso3": "GRC",
+    "name": "Greece",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 280635521324.441,
+      "gdp_per_capita_ppp": 45457.9008042242,
+      "population": 10369461,
+      "life_expectancy": 81.8390243902439,
+      "crime_homicide_rate": 0.839605274224601,
+      "price_level_index": 0.5953564754917641,
+      "consumption_per_capita": 15873.4709711014,
+      "gni_per_capita": 25610,
+      "avg_annual_temp_c": 16.017202391666668,
+      "estimated_monthly_cost_usd": 1488
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 59
+  },
+  {
+    "iso3": "TUR",
+    "name": "Turkiye",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 1602859554620.12,
+      "gdp_per_capita_ppp": 45446.2984020255,
+      "population": 85878556,
+      "life_expectancy": 77.421,
+      "crime_homicide_rate": 3.22789482308636,
+      "price_level_index": 0.41068819664663003,
+      "consumption_per_capita": 10960.9754198519,
+      "gni_per_capita": 16350,
+      "avg_annual_temp_c": 12.884451541666666,
+      "estimated_monthly_cost_usd": 1027
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 60
+  },
+  {
+    "iso3": "BGR",
+    "name": "Bulgaria",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 131374927524.045,
+      "gdp_per_capita_ppp": 44675.2133920732,
+      "population": 6430284,
+      "life_expectancy": 75.7609756097561,
+      "crime_homicide_rate": 1.08890737415431,
+      "price_level_index": 0.45731526631374897,
+      "consumption_per_capita": 6904.43779541871,
+      "gni_per_capita": 17640,
+      "avg_annual_temp_c": 12.505100517500003,
+      "estimated_monthly_cost_usd": 1143
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 61
+  },
+  {
+    "iso3": "KAZ",
+    "name": "Kazakhstan",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 306329810665.31,
+      "gdp_per_capita_ppp": 44293.4839631638,
+      "population": 20843754,
+      "life_expectancy": 74.531,
+      "crime_homicide_rate": 2.55058633787163,
+      "price_level_index": 0.331797784579506,
+      "consumption_per_capita": 7249.85947955506,
+      "gni_per_capita": 13750,
+      "avg_annual_temp_c": 8.946504430000001,
+      "estimated_monthly_cost_usd": 829
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2022,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 62
+  },
+  {
+    "iso3": "PAN",
+    "name": "Panama",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 90698788152.6334,
+      "gdp_per_capita_ppp": 43912.8528496143,
+      "population": 4571189,
+      "life_expectancy": 79.775,
+      "crime_homicide_rate": 11.7072934419645,
+      "price_level_index": 0.451835816490729,
+      "consumption_per_capita": 8374.69545110855,
+      "gni_per_capita": 19100,
+      "avg_annual_temp_c": 25.136333249999996,
+      "estimated_monthly_cost_usd": 1130
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 63
+  },
+  {
+    "iso3": "OMN",
+    "name": "Oman",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "metrics": {
+      "gdp": 109726984321.35,
+      "gdp_per_capita_ppp": 42248.0953927661,
+      "population": 5494691,
+      "life_expectancy": 80.246,
+      "crime_homicide_rate": 0.138633928990513,
+      "price_level_index": 0.47267543651264504,
+      "consumption_per_capita": 7816.56771950043,
+      "gni_per_capita": 19510,
+      "avg_annual_temp_c": 28.283175416666662,
+      "estimated_monthly_cost_usd": 1182
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 64
+  },
+  {
+    "iso3": "MYS",
+    "name": "Malaysia",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 472730756806.516,
+      "gdp_per_capita_ppp": 41528.9022906693,
+      "population": 35977838,
+      "life_expectancy": 76.821,
+      "crime_homicide_rate": 0.734492430713877,
+      "price_level_index": 0.316394077568926,
+      "consumption_per_capita": 7478.23274121812,
+      "gni_per_capita": 12400,
+      "avg_annual_temp_c": 25.872250583333336,
+      "estimated_monthly_cost_usd": 791
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 65
+  },
+  {
+    "iso3": "TCA",
+    "name": "Turks and Caicos Islands",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 1839400000,
+      "gdp_per_capita_ppp": 40514.9080588822,
+      "population": 46855,
+      "life_expectancy": 78.181,
+      "crime_homicide_rate": 76.3400403511642,
+      "price_level_index": 0.968958958277894,
+      "consumption_per_capita": null,
+      "gni_per_capita": 39020,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 2422
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2022,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 66
+  },
+  {
+    "iso3": "URY",
+    "name": "Uruguay",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 85346772165.8182,
+      "gdp_per_capita_ppp": 38314.8861221656,
+      "population": 3384688,
+      "life_expectancy": 78.287,
+      "crime_homicide_rate": 11.2453054170348,
+      "price_level_index": 0.6581136821778619,
+      "consumption_per_capita": null,
+      "gni_per_capita": 23860,
+      "avg_annual_temp_c": 17.4838215,
+      "estimated_monthly_cost_usd": 1645
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 67
+  },
+  {
+    "iso3": "CHL",
+    "name": "Chile",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 357371159574.862,
+      "gdp_per_capita_ppp": 37774.0879069904,
+      "population": 19859921,
+      "life_expectancy": 81.359,
+      "crime_homicide_rate": 6.34829073035101,
+      "price_level_index": 0.476373942901173,
+      "consumption_per_capita": 9482.38474552455,
+      "gni_per_capita": 16960,
+      "avg_annual_temp_c": 9.484994208333333,
+      "estimated_monthly_cost_usd": 1191
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 68
+  },
+  {
+    "iso3": "TTO",
+    "name": "Trinidad and Tobago",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 25925646607.4884,
+      "gdp_per_capita_ppp": 37334.7389167415,
+      "population": 1367764,
+      "life_expectancy": 73.617,
+      "crime_homicide_rate": 40.4432986623964,
+      "price_level_index": 0.50769783269766,
+      "consumption_per_capita": null,
+      "gni_per_capita": 18680,
+      "avg_annual_temp_c": 26.526962833333332,
+      "estimated_monthly_cost_usd": 1269
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2022,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 69
+  },
+  {
+    "iso3": "KNA",
+    "name": "St. Kitts and Nevis",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 1173518518.51852,
+      "gdp_per_capita_ppp": 36574.3427346407,
+      "population": 46922,
+      "life_expectancy": 72.281,
+      "crime_homicide_rate": 64.1601437187219,
+      "price_level_index": 0.683812289711056,
+      "consumption_per_capita": null,
+      "gni_per_capita": 24370,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 1710
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 70
+  },
+  {
+    "iso3": "MUS",
+    "name": "Mauritius",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 17616574588.4941,
+      "gdp_per_capita_ppp": 36238.8656960697,
+      "population": 1243741,
+      "life_expectancy": 73.7890243902439,
+      "crime_homicide_rate": 2.27249663925174,
+      "price_level_index": 0.390856123492701,
+      "consumption_per_capita": 8292.73193093453,
+      "gni_per_capita": 15080,
+      "avg_annual_temp_c": 24.05837191666667,
+      "estimated_monthly_cost_usd": 977
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2022,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 71
+  },
+  {
+    "iso3": "SYC",
+    "name": "Seychelles",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 2387022853.48583,
+      "gdp_per_capita_ppp": 35854.0281615067,
+      "population": 122730,
+      "life_expectancy": 76.2951219512195,
+      "crime_homicide_rate": 7.96669919735506,
+      "price_level_index": 0.542460209689179,
+      "consumption_per_capita": 12262.1624974058,
+      "gni_per_capita": 19200,
+      "avg_annual_temp_c": 26.64390583333333,
+      "estimated_monthly_cost_usd": 1356
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2022,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 72
+  },
+  {
+    "iso3": "MNE",
+    "name": "Montenegro",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 9343898473.94732,
+      "gdp_per_capita_ppp": 35849.686161148,
+      "population": 623115,
+      "life_expectancy": 77.890243902439,
+      "crime_homicide_rate": 0.789201202111271,
+      "price_level_index": 0.41828717300239904,
+      "consumption_per_capita": 8877.42770054988,
+      "gni_per_capita": 14270,
+      "avg_annual_temp_c": 10.863889925,
+      "estimated_monthly_cost_usd": 1046
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 73
+  },
+  {
+    "iso3": "CUW",
+    "name": "Curacao",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 3820443872.59528,
+      "gdp_per_capita_ppp": 35202.2979718797,
+      "population": 157060,
+      "life_expectancy": 76.989,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.6909986769900389,
+      "consumption_per_capita": null,
+      "gni_per_capita": 22560,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 1727
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2024,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 74
+  },
+  {
+    "iso3": "ATG",
+    "name": "Antigua and Barbuda",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 2249425925.92593,
+      "gdp_per_capita_ppp": 34835.1052182032,
+      "population": 94209,
+      "life_expectancy": 77.766,
+      "crime_homicide_rate": 10.7163332993983,
+      "price_level_index": 0.685428527477181,
+      "consumption_per_capita": null,
+      "gni_per_capita": 23050,
+      "avg_annual_temp_c": 26.648129666666666,
+      "estimated_monthly_cost_usd": 1714
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 75
+  },
+  {
+    "iso3": "BLR",
+    "name": "Belarus",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 93397215864.198,
+      "gdp_per_capita_ppp": 34728.5949947887,
+      "population": 9082690,
+      "life_expectancy": 74.3653414634147,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.29609578499802397,
+      "consumption_per_capita": 5004.99340688921,
+      "gni_per_capita": 9200,
+      "avg_annual_temp_c": 8.516146099999998,
+      "estimated_monthly_cost_usd": 740
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 76
+  },
+  {
+    "iso3": "SRB",
+    "name": "Serbia",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 101547466035.235,
+      "gdp_per_capita_ppp": 34446.5957325621,
+      "population": 6549901,
+      "life_expectancy": 75.9682926829268,
+      "crime_homicide_rate": 1.31400205013848,
+      "price_level_index": 0.450078271292878,
+      "consumption_per_capita": 5831.16010398612,
+      "gni_per_capita": 13600,
+      "avg_annual_temp_c": 12.222847233333333,
+      "estimated_monthly_cost_usd": 1125
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 77
+  },
+  {
+    "iso3": "CRI",
+    "name": "Costa Rica",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 102904921157.478,
+      "gdp_per_capita_ppp": 33814.7696296148,
+      "population": 5152950,
+      "life_expectancy": 80.996,
+      "crime_homicide_rate": 17.7454798727379,
+      "price_level_index": 0.590573265017088,
+      "consumption_per_capita": 9720.85530242026,
+      "gni_per_capita": 17930,
+      "avg_annual_temp_c": 23.341130500000002,
+      "estimated_monthly_cost_usd": 1476
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 78
+  },
+  {
+    "iso3": "ARG",
+    "name": "Argentina",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 685206867644.208,
+      "gdp_per_capita_ppp": 32616.2596221245,
+      "population": 45851378,
+      "life_expectancy": 77.543,
+      "crime_homicide_rate": 4.49291137824536,
+      "price_level_index": 0.458178978252592,
+      "consumption_per_capita": 9086.64295123437,
+      "gni_per_capita": 14700,
+      "avg_annual_temp_c": 15.387735166666667,
+      "estimated_monthly_cost_usd": 1145
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 79
+  },
+  {
+    "iso3": "MKD",
+    "name": "North Macedonia",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 20222114609.8816,
+      "gdp_per_capita_ppp": 29682.5825880748,
+      "population": 1820509,
+      "life_expectancy": 76.6165853658537,
+      "crime_homicide_rate": 1.52854990019388,
+      "price_level_index": 0.37422435826579203,
+      "consumption_per_capita": 5149.76759070869,
+      "gni_per_capita": 10220,
+      "avg_annual_temp_c": 12.086166308333334,
+      "estimated_monthly_cost_usd": 936
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 80
+  },
+  {
+    "iso3": "GEO",
+    "name": "Georgia",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 39536648803.585,
+      "gdp_per_capita_ppp": 29682.0108324498,
+      "population": 3935766,
+      "life_expectancy": 74.657,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.33843655532830397,
+      "consumption_per_capita": 5125.19538129433,
+      "gni_per_capita": 9130,
+      "avg_annual_temp_c": 9.004493245833332,
+      "estimated_monthly_cost_usd": 846
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 81
+  },
+  {
+    "iso3": "CHN",
+    "name": "China",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 19498039388042.6,
+      "gdp_per_capita_ppp": 29333.3311051253,
+      "population": 1406585000,
+      "life_expectancy": 78.017,
+      "crime_homicide_rate": 0.5018560705357,
+      "price_level_index": 0.47256720263679597,
+      "consumption_per_capita": 5597.02554433551,
+      "gni_per_capita": 14230,
+      "avg_annual_temp_c": 8.214766245833333,
+      "estimated_monthly_cost_usd": 1181
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2020,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 82
+  },
+  {
+    "iso3": "DOM",
+    "name": "Dominican Republic",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 127407463759.043,
+      "gdp_per_capita_ppp": 28721.0964580218,
+      "population": 11520487,
+      "life_expectancy": 73.868,
+      "crime_homicide_rate": 10.9166976980638,
+      "price_level_index": 0.385055221319538,
+      "consumption_per_capita": 6427.39043065877,
+      "gni_per_capita": 10620,
+      "avg_annual_temp_c": 25.023844166666667,
+      "estimated_monthly_cost_usd": 963
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 83
+  },
+  {
+    "iso3": "LCA",
+    "name": "St. Lucia",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 2656448148.14815,
+      "gdp_per_capita_ppp": 28673.8517920193,
+      "population": 180149,
+      "life_expectancy": 72.846,
+      "crime_homicide_rate": 39.0440891432332,
+      "price_level_index": 0.51426083585197,
+      "consumption_per_capita": null,
+      "gni_per_capita": 13410,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 1286
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 84
+  },
+  {
+    "iso3": "MDV",
+    "name": "Maldives",
+    "region": "South Asia",
+    "metrics": {
+      "gdp": 7742275184.53776,
+      "gdp_per_capita_ppp": 28636.928988335,
+      "population": 529676,
+      "life_expectancy": 81.285,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.5104249156258021,
+      "consumption_per_capita": 6007.93615449849,
+      "gni_per_capita": 12990,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 1276
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 85
+  },
+  {
+    "iso3": "ALB",
+    "name": "Albania",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 30511562038.7526,
+      "gdp_per_capita_ppp": 28193.8388858457,
+      "population": 2349622,
+      "life_expectancy": 79.776,
+      "crime_homicide_rate": 1.38708340817063,
+      "price_level_index": 0.460587585896377,
+      "consumption_per_capita": 4895.86246780561,
+      "gni_per_capita": 12040,
+      "avg_annual_temp_c": 13.998311191666666,
+      "estimated_monthly_cost_usd": 1151
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 86
+  },
+  {
+    "iso3": "BIH",
+    "name": "Bosnia and Herzegovina",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 33509972470.0722,
+      "gdp_per_capita_ppp": 26553.8521645583,
+      "population": 3140095,
+      "life_expectancy": 78.044,
+      "crime_homicide_rate": 1.22446173133237,
+      "price_level_index": 0.40188680800396703,
+      "consumption_per_capita": 5418.2866943663,
+      "gni_per_capita": 9960,
+      "avg_annual_temp_c": 11.699573375000002,
+      "estimated_monthly_cost_usd": 1005
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 87
+  },
+  {
+    "iso3": "THA",
+    "name": "Thailand",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 576949980155.284,
+      "gdp_per_capita_ppp": 26249.767176627,
+      "population": 71619863,
+      "life_expectancy": 76.564,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.306887515368532,
+      "consumption_per_capita": 4025.88161061264,
+      "gni_per_capita": 7680,
+      "avg_annual_temp_c": 26.307376666666666,
+      "estimated_monthly_cost_usd": 767
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 88
+  },
+  {
+    "iso3": "AZE",
+    "name": "Azerbaijan",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 75937647058.8235,
+      "gdp_per_capita_ppp": 26121.1366154482,
+      "population": 10243620,
+      "life_expectancy": 74.576,
+      "crime_homicide_rate": 2.16122820563689,
+      "price_level_index": 0.283799487174064,
+      "consumption_per_capita": null,
+      "gni_per_capita": 7380,
+      "avg_annual_temp_c": 13.180046932249999,
+      "estimated_monthly_cost_usd": 709
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 89
+  },
+  {
+    "iso3": "BRB",
+    "name": "Barbados",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 8016550000,
+      "gdp_per_capita_ppp": 25905.5332012695,
+      "population": 282623,
+      "life_expectancy": 76.332,
+      "crime_homicide_rate": 7.43794627677661,
+      "price_level_index": 1.0949328056518701,
+      "consumption_per_capita": null,
+      "gni_per_capita": 27190,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 2737
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 90
+  },
+  {
+    "iso3": "MEX",
+    "name": "Mexico",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 1835039399229.88,
+      "gdp_per_capita_ppp": 25902.3279843904,
+      "population": 131946900,
+      "life_expectancy": 75.264,
+      "crime_homicide_rate": 24.8589948436701,
+      "price_level_index": 0.536917307584745,
+      "consumption_per_capita": 7488.33610858351,
+      "gni_per_capita": 13720,
+      "avg_annual_temp_c": 21.6791855,
+      "estimated_monthly_cost_usd": 1342
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 91
+  },
+  {
+    "iso3": "ARM",
+    "name": "Armenia",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 29308526136.2756,
+      "gdp_per_capita_ppp": 24731.9214580329,
+      "population": 3086600,
+      "life_expectancy": 78.319512195122,
+      "crime_homicide_rate": 2.20833575400906,
+      "price_level_index": 0.38393328850095104,
+      "consumption_per_capita": 4176.02500651242,
+      "gni_per_capita": 9000,
+      "avg_annual_temp_c": 7.908768500000001,
+      "estimated_monthly_cost_usd": 960
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 92
+  },
+  {
+    "iso3": "BRA",
+    "name": "Brazil",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 2279920092492.13,
+      "gdp_per_capita_ppp": 23433.2897595431,
+      "population": 212812405,
+      "life_expectancy": 76.023,
+      "crime_homicide_rate": 19.2752957673079,
+      "price_level_index": 0.45718231613587695,
+      "consumption_per_capita": 6275.90136098575,
+      "gni_per_capita": 10570,
+      "avg_annual_temp_c": 25.160256083333334,
+      "estimated_monthly_cost_usd": 1143
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 93
+  },
+  {
+    "iso3": "SUR",
+    "name": "Suriname",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 4745177947.21276,
+      "gdp_per_capita_ppp": 22992.1817594631,
+      "population": 639850,
+      "life_expectancy": 73.757,
+      "crime_homicide_rate": 6.51946457704576,
+      "price_level_index": 0.322547845330496,
+      "consumption_per_capita": null,
+      "gni_per_capita": 6260,
+      "avg_annual_temp_c": 26.244260833333332,
+      "estimated_monthly_cost_usd": 806
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 94
+  },
+  {
+    "iso3": "PLW",
+    "name": "Palau",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 351677062.5,
+      "gdp_per_capita_ppp": 22977.9922315186,
+      "population": 17663,
+      "life_expectancy": 69.383,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.866497862972745,
+      "consumption_per_capita": 10513.2224659396,
+      "gni_per_capita": 20010,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 2166
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 95
+  },
+  {
+    "iso3": "DMA",
+    "name": "Dominica",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 738200000,
+      "gdp_per_capita_ppp": 22861.3474949931,
+      "population": 65871,
+      "life_expectancy": 71.294,
+      "crime_homicide_rate": 27.063396005142,
+      "price_level_index": 0.49020525122774106,
+      "consumption_per_capita": null,
+      "gni_per_capita": 10810,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 1226
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 96
+  },
+  {
+    "iso3": "VCT",
+    "name": "St. Vincent and the Grenadines",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 1195514814.81481,
+      "gdp_per_capita_ppp": 22634.3407110611,
+      "population": 99924,
+      "life_expectancy": 71.382,
+      "crime_homicide_rate": 51.3212761232698,
+      "price_level_index": 0.5285880036894369,
+      "consumption_per_capita": null,
+      "gni_per_capita": 11450,
+      "avg_annual_temp_c": 26.891293916666665,
+      "estimated_monthly_cost_usd": 1321
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 97
+  },
+  {
+    "iso3": "COL",
+    "name": "Colombia",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 457095462916.268,
+      "gdp_per_capita_ppp": 22624.8521289331,
+      "population": 53425635,
+      "life_expectancy": 77.913,
+      "crime_homicide_rate": 24.9134420347488,
+      "price_level_index": 0.378156411733058,
+      "consumption_per_capita": 5349.66117092894,
+      "gni_per_capita": 7900,
+      "avg_annual_temp_c": 24.34514608333333,
+      "estimated_monthly_cost_usd": 945
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 98
+  },
+  {
+    "iso3": "TKM",
+    "name": "Turkmenistan",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 49828621355.6516,
+      "gdp_per_capita_ppp": 22601.5518373127,
+      "population": 7618847,
+      "life_expectancy": 70.201,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.289368571286076,
+      "consumption_per_capita": null,
+      "gni_per_capita": 6340,
+      "avg_annual_temp_c": 18.216686308333333,
+      "estimated_monthly_cost_usd": 723
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 99
+  },
+  {
+    "iso3": "GAB",
+    "name": "Gabon",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 23752244220.0247,
+      "gdp_per_capita_ppp": 22383.0092710944,
+      "population": 2593130,
+      "life_expectancy": 68.511,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.409224744154399,
+      "consumption_per_capita": 2296.87790409542,
+      "gni_per_capita": 8970,
+      "avg_annual_temp_c": 24.941017250000005,
+      "estimated_monthly_cost_usd": 1023
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 100
+  },
+  {
+    "iso3": "GRD",
+    "name": "Grenada",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 1460345625.92593,
+      "gdp_per_capita_ppp": 21791.1615058197,
+      "population": 117303,
+      "life_expectancy": 75.367,
+      "crime_homicide_rate": 13.6657527694502,
+      "price_level_index": 0.571302540675737,
+      "consumption_per_capita": null,
+      "gni_per_capita": 12070,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 1428
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 101
+  },
+  {
+    "iso3": "MNG",
+    "name": "Mongolia",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 25369107325.4549,
+      "gdp_per_capita_ppp": 20775.3133562074,
+      "population": 3572835,
+      "life_expectancy": 72.3980487804878,
+      "crime_homicide_rate": 5.91503475082916,
+      "price_level_index": 0.34177842380887696,
+      "consumption_per_capita": 3557.13208740592,
+      "gni_per_capita": 6300,
+      "avg_annual_temp_c": 2.2433667083333333,
+      "estimated_monthly_cost_usd": 854
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 102
+  },
+  {
+    "iso3": "BWA",
+    "name": "Botswana",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 19926211678.7119,
+      "gdp_per_capita_ppp": 20697.9104683946,
+      "population": 2562122,
+      "life_expectancy": 69.293,
+      "crime_homicide_rate": 11.3681767255945,
+      "price_level_index": 0.375749516089963,
+      "consumption_per_capita": 3121.76676596559,
+      "gni_per_capita": 7510,
+      "avg_annual_temp_c": 21.739782166666668,
+      "estimated_monthly_cost_usd": 939
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2021,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 103
+  },
+  {
+    "iso3": "EGY",
+    "name": "Egypt, Arab Rep.",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "metrics": {
+      "gdp": 365254631390.544,
+      "gdp_per_capita_ppp": 20204.0130500465,
+      "population": 118365995,
+      "life_expectancy": 71.806,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.152732386528739,
+      "consumption_per_capita": 3670.9932318804,
+      "gni_per_capita": 3260,
+      "avg_annual_temp_c": 23.56557125,
+      "estimated_monthly_cost_usd": 382
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 104
+  },
+  {
+    "iso3": "PRY",
+    "name": "Paraguay",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 49278227554.3339,
+      "gdp_per_capita_ppp": 20181.4242826807,
+      "population": 7013078,
+      "life_expectancy": 73.982,
+      "crime_homicide_rate": 6.7795163925492,
+      "price_level_index": 0.34817260481927903,
+      "consumption_per_capita": 4563.33690802816,
+      "gni_per_capita": 6750,
+      "avg_annual_temp_c": 24.02525783333333,
+      "estimated_monthly_cost_usd": 870
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 105
+  },
+  {
+    "iso3": "IRN",
+    "name": "Iran, Islamic Rep.",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "metrics": {
+      "gdp": 443227989277.014,
+      "gdp_per_capita_ppp": 20085.5163926635,
+      "population": 92417681,
+      "life_expectancy": 77.854,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.238775140447607,
+      "consumption_per_capita": 2567.68598555274,
+      "gni_per_capita": 5070,
+      "avg_annual_temp_c": 19.705107333333334,
+      "estimated_monthly_cost_usd": 597
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 106
+  },
+  {
+    "iso3": "MDA",
+    "name": "Moldova",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 20351796275.2943,
+      "gdp_per_capita_ppp": 19856.2830225234,
+      "population": 2377108,
+      "life_expectancy": 71.332,
+      "crime_homicide_rate": 2.54314378217647,
+      "price_level_index": 0.43117728996420096,
+      "consumption_per_capita": 3596.03772830036,
+      "gni_per_capita": 8000,
+      "avg_annual_temp_c": 11.604102233333336,
+      "estimated_monthly_cost_usd": 1078
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 107
+  },
+  {
+    "iso3": "BTN",
+    "name": "Bhutan",
+    "region": "South Asia",
+    "metrics": {
+      "gdp": 3654054510.01147,
+      "gdp_per_capita_ppp": 19750.8730649572,
+      "population": 796682,
+      "life_expectancy": 73.262,
+      "crime_homicide_rate": 2.46751324015657,
+      "price_level_index": 0.232222191327997,
+      "consumption_per_capita": 1730.3966815562,
+      "gni_per_capita": 4390,
+      "avg_annual_temp_c": 9.761367041666668,
+      "estimated_monthly_cost_usd": 581
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2020,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 108
+  },
+  {
+    "iso3": "XKX",
+    "name": "Kosovo",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 12481308383.7605,
+      "gdp_per_capita_ppp": 19212.0998638982,
+      "population": 1583956,
+      "life_expectancy": 78.222,
+      "crime_homicide_rate": 1.89497747704421,
+      "price_level_index": 0.410149479687395,
+      "consumption_per_capita": 5089.30056416973,
+      "gni_per_capita": 7760,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 1025
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2021,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 109
+  },
+  {
+    "iso3": "UKR",
+    "name": "Ukraine",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 214233312784.397,
+      "gdp_per_capita_ppp": 18904.98046875,
+      "population": 38980376,
+      "life_expectancy": 74.692,
+      "crime_homicide_rate": 3.77663964401616,
+      "price_level_index": 0.310282504567995,
+      "consumption_per_capita": 2198.6328125,
+      "gni_per_capita": 5530,
+      "avg_annual_temp_c": 10.489419575000001,
+      "estimated_monthly_cost_usd": 776
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2021,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 110
+  },
+  {
+    "iso3": "PER",
+    "name": "Peru",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 334854659181.893,
+      "gdp_per_capita_ppp": 18816.1045522938,
+      "population": 34576665,
+      "life_expectancy": 77.941,
+      "crime_homicide_rate": 8.60480803979216,
+      "price_level_index": 0.514687387935952,
+      "consumption_per_capita": 4566.37540860932,
+      "gni_per_capita": 8420,
+      "avg_annual_temp_c": 19.16006066666667,
+      "estimated_monthly_cost_usd": 1287
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2021,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 111
+  },
+  {
+    "iso3": "DZA",
+    "name": "Algeria",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "metrics": {
+      "gdp": 287031225987.736,
+      "gdp_per_capita_ppp": 18586.2607479946,
+      "population": 47435312,
+      "life_expectancy": 76.475,
+      "crime_homicide_rate": 1.16107238811947,
+      "price_level_index": 0.325563237763933,
+      "consumption_per_capita": 1968.93618349711,
+      "gni_per_capita": 5850,
+      "avg_annual_temp_c": 24.749112416666666,
+      "estimated_monthly_cost_usd": 814
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 112
+  },
+  {
+    "iso3": "VNM",
+    "name": "Viet Nam",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 514697215171.937,
+      "gdp_per_capita_ppp": 18088.491587163,
+      "population": 101598527,
+      "life_expectancy": 74.736,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.2800670743964,
+      "consumption_per_capita": 2381.8882523638,
+      "gni_per_capita": 4970,
+      "avg_annual_temp_c": 23.974926166666666,
+      "estimated_monthly_cost_usd": 700
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 113
+  },
+  {
+    "iso3": "IDN",
+    "name": "Indonesia",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 1445642584144.51,
+      "gdp_per_capita_ppp": 17659.7921291587,
+      "population": 285721236,
+      "life_expectancy": 71.288,
+      "crime_homicide_rate": 0.303768746039586,
+      "price_level_index": 0.286505408842862,
+      "consumption_per_capita": 2546.74550843783,
+      "gni_per_capita": 5120,
+      "avg_annual_temp_c": 25.49698608333333,
+      "estimated_monthly_cost_usd": 716
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2022,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 114
+  },
+  {
+    "iso3": "LBY",
+    "name": "Libya",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "metrics": {
+      "gdp": 44553798501.5151,
+      "gdp_per_capita_ppp": 17246.5927602233,
+      "population": 7458555,
+      "life_expectancy": 71.121,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.34635920265409503,
+      "consumption_per_capita": 2780.78464681188,
+      "gni_per_capita": 7260,
+      "avg_annual_temp_c": 23.190568499999998,
+      "estimated_monthly_cost_usd": 866
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 115
+  },
+  {
+    "iso3": "LKA",
+    "name": "Sri Lanka",
+    "region": "South Asia",
+    "metrics": {
+      "gdp": 108825231840.617,
+      "gdp_per_capita_ppp": 17065.029863532,
+      "population": 21756000,
+      "life_expectancy": 77.672,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.293118681380922,
+      "consumption_per_capita": 3001.19359275164,
+      "gni_per_capita": 4670,
+      "avg_annual_temp_c": 26.932542833333333,
+      "estimated_monthly_cost_usd": 733
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 116
+  },
+  {
+    "iso3": "ECU",
+    "name": "Ecuador",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 130320560400,
+      "gdp_per_capita_ppp": 16756.6539631307,
+      "population": 18289896,
+      "life_expectancy": 77.579,
+      "crime_homicide_rate": 45.7228145164847,
+      "price_level_index": 0.425220703426529,
+      "consumption_per_capita": 3949.6250631639,
+      "gni_per_capita": 6890,
+      "avg_annual_temp_c": 21.200655499999996,
+      "estimated_monthly_cost_usd": 1063
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 117
+  },
+  {
+    "iso3": "ZAF",
+    "name": "South Africa",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 449658292723.544,
+      "gdp_per_capita_ppp": 16539.5630557608,
+      "population": 64747319,
+      "life_expectancy": 66.312,
+      "crime_homicide_rate": 43.7202551331462,
+      "price_level_index": 0.419891211570038,
+      "consumption_per_capita": 3943.47175212845,
+      "gni_per_capita": 6580,
+      "avg_annual_temp_c": 18.34736008333333,
+      "estimated_monthly_cost_usd": 1050
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2022,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 118
+  },
+  {
+    "iso3": "FJI",
+    "name": "Fiji",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 6175050852.85705,
+      "gdp_per_capita_ppp": 16287.0201368712,
+      "population": 933154,
+      "life_expectancy": 67.463,
+      "crime_homicide_rate": 2.0559533103824,
+      "price_level_index": 0.406298840660107,
+      "consumption_per_capita": null,
+      "gni_per_capita": 6200,
+      "avg_annual_temp_c": 24.82253641666667,
+      "estimated_monthly_cost_usd": 1016
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 119
+  },
+  {
+    "iso3": "GNQ",
+    "name": "Equatorial Guinea",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 12823210425.9217,
+      "gdp_per_capita_ppp": 16133.1056143137,
+      "population": 1938431,
+      "life_expectancy": 63.906,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.410042096681154,
+      "consumption_per_capita": 3317.26580081825,
+      "gni_per_capita": 5890,
+      "avg_annual_temp_c": 24.348988499999994,
+      "estimated_monthly_cost_usd": 1025
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 120
+  },
+  {
+    "iso3": "UZB",
+    "name": "Uzbekistan",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 169071621507.608,
+      "gdp_per_capita_ppp": 15609.4402643146,
+      "population": 37053428,
+      "life_expectancy": 72.528,
+      "crime_homicide_rate": 1.39879762685076,
+      "price_level_index": 0.29231762050917104,
+      "consumption_per_capita": 4012.93527029815,
+      "gni_per_capita": 4200,
+      "avg_annual_temp_c": 15.442768184666663,
+      "estimated_monthly_cost_usd": 731
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2021,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 121
+  },
+  {
+    "iso3": "TUN",
+    "name": "Tunisia",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "metrics": {
+      "gdp": 57278949476.0729,
+      "gdp_per_capita_ppp": 15233.4885842317,
+      "population": 12348573,
+      "life_expectancy": 76.711,
+      "crime_homicide_rate": 4.69348024650292,
+      "price_level_index": 0.304494112129092,
+      "consumption_per_capita": 3031.98093857257,
+      "gni_per_capita": 4280,
+      "avg_annual_temp_c": 21.124233583333332,
+      "estimated_monthly_cost_usd": 761
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2020,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 122
+  },
+  {
+    "iso3": "GTM",
+    "name": "Guatemala",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 123306008821.471,
+      "gdp_per_capita_ppp": 15197.0831415083,
+      "population": 18687881,
+      "life_expectancy": 72.746,
+      "crime_homicide_rate": 23.3657267272051,
+      "price_level_index": 0.434174128577694,
+      "consumption_per_capita": 4205.33993363979,
+      "gni_per_capita": 6350,
+      "avg_annual_temp_c": 23.691672333333333,
+      "estimated_monthly_cost_usd": 1085
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 123
+  },
+  {
+    "iso3": "BLZ",
+    "name": "Belize",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 3334451637.9765,
+      "gdp_per_capita_ppp": 14849.3611654276,
+      "population": 422924,
+      "life_expectancy": 73.739,
+      "crime_homicide_rate": 28.0582917218107,
+      "price_level_index": 0.530950851397745,
+      "consumption_per_capita": 4112.392492099,
+      "gni_per_capita": 7540,
+      "avg_annual_temp_c": 26.097306250000003,
+      "estimated_monthly_cost_usd": 1327
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2022,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 124
+  },
+  {
+    "iso3": "NRU",
+    "name": "Naoero",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 176040043.932346,
+      "gdp_per_capita_ppp": 14200.486778198,
+      "population": 12025,
+      "life_expectancy": 62.279,
+      "crime_homicide_rate": null,
+      "price_level_index": 1.03091569476299,
+      "consumption_per_capita": null,
+      "gni_per_capita": 20690,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 2577
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 125
+  },
+  {
+    "iso3": "SLV",
+    "name": "El Salvador",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 36708110000,
+      "gdp_per_capita_ppp": 14101.177467668,
+      "population": 6365503,
+      "life_expectancy": 72.302,
+      "crime_homicide_rate": 7.89768799960639,
+      "price_level_index": 0.408953490126151,
+      "consumption_per_capita": 3692.57753596802,
+      "gni_per_capita": 5410,
+      "avg_annual_temp_c": 27.06066733333334,
+      "estimated_monthly_cost_usd": 1022
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2022,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 126
+  },
+  {
+    "iso3": "JAM",
+    "name": "Jamaica",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 22704903217.5631,
+      "gdp_per_capita_ppp": 13306.9787974116,
+      "population": 2837077,
+      "life_expectancy": 71.606,
+      "crime_homicide_rate": 49.4403451527686,
+      "price_level_index": 0.601407814846683,
+      "consumption_per_capita": null,
+      "gni_per_capita": 7840,
+      "avg_annual_temp_c": 26.666368583333327,
+      "estimated_monthly_cost_usd": 1504
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 127
+  },
+  {
+    "iso3": "BOL",
+    "name": "Bolivia",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 64768947525.3256,
+      "gdp_per_capita_ppp": 12873.0394876629,
+      "population": 12581843,
+      "life_expectancy": 68.739,
+      "crime_homicide_rate": 4.41843313132273,
+      "price_level_index": 0.399890859069232,
+      "consumption_per_capita": 2185.2028970975,
+      "gni_per_capita": 4420,
+      "avg_annual_temp_c": 20.528860583333334,
+      "estimated_monthly_cost_usd": 1000
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2024,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 128
+  },
+  {
+    "iso3": "IRQ",
+    "name": "Iraq",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "metrics": {
+      "gdp": 229225210891.748,
+      "gdp_per_capita_ppp": 12856.6428441559,
+      "population": 47020774,
+      "life_expectancy": 72.424,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.379179655662222,
+      "consumption_per_capita": 2539.00581200094,
+      "gni_per_capita": 5170,
+      "avg_annual_temp_c": 23.90205308333333,
+      "estimated_monthly_cost_usd": 948
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 129
+  },
+  {
+    "iso3": "JOR",
+    "name": "Jordan",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "metrics": {
+      "gdp": 61610052535.2113,
+      "gdp_per_capita_ppp": 12631.6299394746,
+      "population": 11520684,
+      "life_expectancy": 77.981,
+      "crime_homicide_rate": 0.987830151085125,
+      "price_level_index": 0.423363994945406,
+      "consumption_per_capita": null,
+      "gni_per_capita": 5260,
+      "avg_annual_temp_c": 20.47964441666667,
+      "estimated_monthly_cost_usd": 1058
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 130
+  },
+  {
+    "iso3": "SWZ",
+    "name": "Eswatini",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 5400996516.22365,
+      "gdp_per_capita_ppp": 12602.2686024241,
+      "population": 1256174,
+      "life_expectancy": 64.264,
+      "crime_homicide_rate": 12.5145709802017,
+      "price_level_index": 0.341173558333699,
+      "consumption_per_capita": 2377.38494888312,
+      "gni_per_capita": 3890,
+      "avg_annual_temp_c": 20.042320416666666,
+      "estimated_monthly_cost_usd": 853
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2021,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 131
+  },
+  {
+    "iso3": "PHL",
+    "name": "Philippines",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 487086127339.286,
+      "gdp_per_capita_ppp": 12576.9866831146,
+      "population": 116786962,
+      "life_expectancy": 69.946,
+      "crime_homicide_rate": 4.34759149828352,
+      "price_level_index": 0.331615482212514,
+      "consumption_per_capita": 2904.87032298916,
+      "gni_per_capita": 4850,
+      "avg_annual_temp_c": 26.324523333333335,
+      "estimated_monthly_cost_usd": 829
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 132
+  },
+  {
+    "iso3": "CPV",
+    "name": "Cabo Verde",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 3056630435.32463,
+      "gdp_per_capita_ppp": 12165.2989335356,
+      "population": 527326,
+      "life_expectancy": 76.224,
+      "crime_homicide_rate": 6.99464423976475,
+      "price_level_index": 0.476475926344085,
+      "consumption_per_capita": 3332.25220068018,
+      "gni_per_capita": 5590,
+      "avg_annual_temp_c": 22.85966725,
+      "estimated_monthly_cost_usd": 1191
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2020,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 133
+  },
+  {
+    "iso3": "NAM",
+    "name": "Namibia",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 15080340653.5276,
+      "gdp_per_capita_ppp": 11985.7200299964,
+      "population": 3092816,
+      "life_expectancy": 67.516,
+      "crime_homicide_rate": 11.2077806904171,
+      "price_level_index": 0.40681123615265496,
+      "consumption_per_capita": 3655.51612899955,
+      "gni_per_capita": 4340,
+      "avg_annual_temp_c": 21.612097833333337,
+      "estimated_monthly_cost_usd": 1017
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2021,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 134
+  },
+  {
+    "iso3": "LBN",
+    "name": "Lebanon",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "metrics": {
+      "gdp": 36878382491.6201,
+      "gdp_per_capita_ppp": 11984.7063269112,
+      "population": 5849421,
+      "life_expectancy": 77.945,
+      "crime_homicide_rate": 2.24466989542556,
+      "price_level_index": 0.526055527016134,
+      "consumption_per_capita": 5233.74841416275,
+      "gni_per_capita": 5320,
+      "avg_annual_temp_c": 16.992566633333333,
+      "estimated_monthly_cost_usd": 1315
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2020,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 135
+  },
+  {
+    "iso3": "IND",
+    "name": "India",
+    "region": "South Asia",
+    "metrics": {
+      "gdp": 3908963178796.46,
+      "gdp_per_capita_ppp": 11825.2492582842,
+      "population": 1463865525,
+      "life_expectancy": 72.235,
+      "crime_homicide_rate": 2.81530423021647,
+      "price_level_index": 0.225813599111479,
+      "consumption_per_capita": 1513.28477036111,
+      "gni_per_capita": 2750,
+      "avg_annual_temp_c": 24.234175833333335,
+      "estimated_monthly_cost_usd": 565
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2022,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 136
+  },
+  {
+    "iso3": "MAR",
+    "name": "Morocco",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "metrics": {
+      "gdp": 183972813706.512,
+      "gdp_per_capita_ppp": 11215.3251953125,
+      "population": 38430770,
+      "life_expectancy": 75.493,
+      "crime_homicide_rate": 1.70500474577332,
+      "price_level_index": 0.420266327092937,
+      "consumption_per_capita": 2037.71325683594,
+      "gni_per_capita": 4400,
+      "avg_annual_temp_c": 19.298048708333333,
+      "estimated_monthly_cost_usd": 1051
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 137
+  },
+  {
+    "iso3": "LAO",
+    "name": "Lao PDR",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 18302970218.2848,
+      "gdp_per_capita_ppp": 10411.9335712454,
+      "population": 7873046,
+      "life_expectancy": 69.225,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.223278751736315,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2150,
+      "avg_annual_temp_c": 23.204652166666662,
+      "estimated_monthly_cost_usd": 558
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 138
+  },
+  {
+    "iso3": "AGO",
+    "name": "Angola",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 121273965486.524,
+      "gdp_per_capita_ppp": 10251.345706396,
+      "population": 39040039,
+      "life_expectancy": 64.805,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.30302360199552597,
+      "consumption_per_capita": 2830.93941683192,
+      "gni_per_capita": 2850,
+      "avg_annual_temp_c": 22.347097583333333,
+      "estimated_monthly_cost_usd": 758
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2024,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 139
+  },
+  {
+    "iso3": "BGD",
+    "name": "Bangladesh",
+    "region": "South Asia",
+    "metrics": {
+      "gdp": 456319229255.578,
+      "gdp_per_capita_ppp": 10153.7083791829,
+      "population": 175686899,
+      "life_expectancy": 74.93,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.255802454271565,
+      "consumption_per_capita": 1391.77514788893,
+      "gni_per_capita": 2840,
+      "avg_annual_temp_c": 25.868548,
+      "estimated_monthly_cost_usd": 640
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 140
+  },
+  {
+    "iso3": "NGA",
+    "name": "Nigeria",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 290794361542.112,
+      "gdp_per_capita_ppp": 9531.61073275047,
+      "population": 237527782,
+      "life_expectancy": 54.635,
+      "crime_homicide_rate": 15.7466808233499,
+      "price_level_index": 0.12844147088077298,
+      "consumption_per_capita": null,
+      "gni_per_capita": 1360,
+      "avg_annual_temp_c": 27.78295808333333,
+      "estimated_monthly_cost_usd": 321
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 141
+  },
+  {
+    "iso3": "WSM",
+    "name": "Samoa",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 1287936621.64619,
+      "gdp_per_capita_ppp": 9318.95775945515,
+      "population": 219306,
+      "life_expectancy": 71.826,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.630197441031359,
+      "consumption_per_capita": 3479.57989158556,
+      "gni_per_capita": 5640,
+      "avg_annual_temp_c": 25.417748083333336,
+      "estimated_monthly_cost_usd": 1575
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 142
+  },
+  {
+    "iso3": "NIC",
+    "name": "Nicaragua",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 22237175864.1121,
+      "gdp_per_capita_ppp": 9283.90653133428,
+      "population": 7007502,
+      "life_expectancy": 75.1,
+      "crime_homicide_rate": 11.3473196321723,
+      "price_level_index": 0.34181068995555697,
+      "consumption_per_capita": 1878.46942960364,
+      "gni_per_capita": 2850,
+      "avg_annual_temp_c": 25.948652499999998,
+      "estimated_monthly_cost_usd": 855
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2021,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 143
+  },
+  {
+    "iso3": "KGZ",
+    "name": "Kyrgyz Republic",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 22623752095.4613,
+      "gdp_per_capita_ppp": 9219.5144364616,
+      "population": 7343064,
+      "life_expectancy": 72.4,
+      "crime_homicide_rate": 1.74734308054439,
+      "price_level_index": 0.334179089307446,
+      "consumption_per_capita": 1995.09764172074,
+      "gni_per_capita": 2820,
+      "avg_annual_temp_c": 2.49672695,
+      "estimated_monthly_cost_usd": 835
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2020,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 144
+  },
+  {
+    "iso3": "MHL",
+    "name": "Marshall Islands",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 303160600,
+      "gdp_per_capita_ppp": 8866.62302329371,
+      "population": 36282,
+      "life_expectancy": 67.075,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.94237399835337,
+      "consumption_per_capita": 4139.26740532495,
+      "gni_per_capita": 10010,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 2356
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 145
+  },
+  {
+    "iso3": "TON",
+    "name": "Tonga",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 683971011.823578,
+      "gdp_per_capita_ppp": 8831.90285087459,
+      "population": 103742,
+      "life_expectancy": 73.07,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.746498253825597,
+      "consumption_per_capita": 5025.61477734805,
+      "gni_per_capita": 7130,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 1866
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 146
+  },
+  {
+    "iso3": "GHA",
+    "name": "Ghana",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 114209908310.227,
+      "gdp_per_capita_ppp": 8610.27969128852,
+      "population": 35064272,
+      "life_expectancy": 65.695,
+      "crime_homicide_rate": 1.83111773115644,
+      "price_level_index": 0.37828724427022303,
+      "consumption_per_capita": 1897.41533854674,
+      "gni_per_capita": 2630,
+      "avg_annual_temp_c": 27.916672166666668,
+      "estimated_monthly_cost_usd": 946
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2022,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 147
+  },
+  {
+    "iso3": "KHM",
+    "name": "Cambodia",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 51267065842.9641,
+      "gdp_per_capita_ppp": 8542.69653785943,
+      "population": 17847982,
+      "life_expectancy": 70.817,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.336243860901425,
+      "consumption_per_capita": 1379.86095946525,
+      "gni_per_capita": 2750,
+      "avg_annual_temp_c": 27.26322933333333,
+      "estimated_monthly_cost_usd": 841
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 148
+  },
+  {
+    "iso3": "DJI",
+    "name": "Djibouti",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "metrics": {
+      "gdp": 4489378395.35001,
+      "gdp_per_capita_ppp": 8321.50188702513,
+      "population": 1184076,
+      "life_expectancy": 66.202,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.45562224300925797,
+      "consumption_per_capita": 1908.97343545372,
+      "gni_per_capita": 3880,
+      "avg_annual_temp_c": 29.103507333333337,
+      "estimated_monthly_cost_usd": 1139
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 149
+  },
+  {
+    "iso3": "CIV",
+    "name": "Cote d'Ivoire",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 99773555666.1988,
+      "gdp_per_capita_ppp": 8208.90898574974,
+      "population": 32711547,
+      "life_expectancy": 62.11,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.371559975615278,
+      "consumption_per_capita": 1531.61254718647,
+      "gni_per_capita": 2780,
+      "avg_annual_temp_c": 26.782161833333333,
+      "estimated_monthly_cost_usd": 929
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 150
+  },
+  {
+    "iso3": "HND",
+    "name": "Honduras",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 39601409103.3005,
+      "gdp_per_capita_ppp": 7871.09129065536,
+      "population": 11005850,
+      "life_expectancy": 73.044,
+      "crime_homicide_rate": 31.4424316507577,
+      "price_level_index": 0.45714302776241,
+      "consumption_per_capita": 2299.89013788438,
+      "gni_per_capita": 3270,
+      "avg_annual_temp_c": 24.3319005,
+      "estimated_monthly_cost_usd": 1143
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 151
+  },
+  {
+    "iso3": "GIN",
+    "name": "Guinea",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 42451085899.5138,
+      "gdp_per_capita_ppp": 7786.53795414904,
+      "population": 15099727,
+      "life_expectancy": 60.904,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.36105661294595204,
+      "consumption_per_capita": 1192.26299688239,
+      "gni_per_capita": 2730,
+      "avg_annual_temp_c": 26.415847,
+      "estimated_monthly_cost_usd": 903
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 152
+  },
+  {
+    "iso3": "MRT",
+    "name": "Mauritania",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 12358009683.1811,
+      "gdp_per_capita_ppp": 7613.69699055863,
+      "population": 5315065,
+      "life_expectancy": 68.713,
+      "crime_homicide_rate": 0.999971522550119,
+      "price_level_index": 0.305382652037895,
+      "consumption_per_capita": 1024.93055181155,
+      "gni_per_capita": 2230,
+      "avg_annual_temp_c": 28.21509725,
+      "estimated_monthly_cost_usd": 763
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2020,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 153
+  },
+  {
+    "iso3": "TUV",
+    "name": "Tuvalu",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 70232049.2681047,
+      "gdp_per_capita_ppp": 7262.64950196168,
+      "population": 9492,
+      "life_expectancy": 67.259,
+      "crime_homicide_rate": null,
+      "price_level_index": 1.01878496160201,
+      "consumption_per_capita": null,
+      "gni_per_capita": 9700,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 2547
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 154
+  },
+  {
+    "iso3": "COG",
+    "name": "Congo, Rep.",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 16306633778.765,
+      "gdp_per_capita_ppp": 7248.44439070757,
+      "population": 6484437,
+      "life_expectancy": 66.001,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.34693429380121005,
+      "consumption_per_capita": 860.319664751929,
+      "gni_per_capita": 2280,
+      "avg_annual_temp_c": 25.290763416666667,
+      "estimated_monthly_cost_usd": 867
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 155
+  },
+  {
+    "iso3": "KEN",
+    "name": "Kenya",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 135941278878.815,
+      "gdp_per_capita_ppp": 7015.93578839722,
+      "population": 57532493,
+      "life_expectancy": 63.834,
+      "crime_homicide_rate": 4.87166844718499,
+      "price_level_index": 0.33678485425903604,
+      "consumption_per_capita": 1412.62727827763,
+      "gni_per_capita": 2200,
+      "avg_annual_temp_c": 25.79638791666667,
+      "estimated_monthly_cost_usd": 842
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2022,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 156
+  },
+  {
+    "iso3": "PAK",
+    "name": "Pakistan",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "metrics": {
+      "gdp": 408629049469.252,
+      "gdp_per_capita_ppp": 6577.42788125692,
+      "population": 255219554,
+      "life_expectancy": 67.799,
+      "crime_homicide_rate": 4.33487075793336,
+      "price_level_index": 0.24342164730577198,
+      "consumption_per_capita": 1524.71868721069,
+      "gni_per_capita": 1500,
+      "avg_annual_temp_c": 21.464668125,
+      "estimated_monthly_cost_usd": 609
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 157
+  },
+  {
+    "iso3": "ZWE",
+    "name": "Zimbabwe",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 48763723498.0328,
+      "gdp_per_capita_ppp": 6485.38813885702,
+      "population": 16950795,
+      "life_expectancy": 63.064,
+      "crime_homicide_rate": 6.75833125350771,
+      "price_level_index": 0.443578834502365,
+      "consumption_per_capita": 907.027500923092,
+      "gni_per_capita": 2630,
+      "avg_annual_temp_c": 21.797970666666668,
+      "estimated_monthly_cost_usd": 1109
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2022,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 158
+  },
+  {
+    "iso3": "STP",
+    "name": "Sao Tome and Principe",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 971563700.555236,
+      "gdp_per_capita_ppp": 6388.47738664299,
+      "population": 240254,
+      "life_expectancy": 69.905,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.632999390044417,
+      "consumption_per_capita": 1787.09681653715,
+      "gni_per_capita": 3790,
+      "avg_annual_temp_c": 25.869809583333335,
+      "estimated_monthly_cost_usd": 1582
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 159
+  },
+  {
+    "iso3": "SEN",
+    "name": "Senegal",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 42486288397.5256,
+      "gdp_per_capita_ppp": 6184.34709319745,
+      "population": 18931966,
+      "life_expectancy": 68.924,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.362876814779299,
+      "consumption_per_capita": 1247.39819428977,
+      "gni_per_capita": 2040,
+      "avg_annual_temp_c": 28.522663833333336,
+      "estimated_monthly_cost_usd": 907
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 160
+  },
+  {
+    "iso3": "NPL",
+    "name": "Nepal",
+    "region": "South Asia",
+    "metrics": {
+      "gdp": 45489810283.1132,
+      "gdp_per_capita_ppp": 6175.15897150243,
+      "population": 29618118,
+      "life_expectancy": 70.636,
+      "crime_homicide_rate": 2.13004129984372,
+      "price_level_index": 0.24871874870767802,
+      "consumption_per_capita": 1031.65997364247,
+      "gni_per_capita": 1570,
+      "avg_annual_temp_c": 14.133073033333332,
+      "estimated_monthly_cost_usd": 622
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2020,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 161
+  },
+  {
+    "iso3": "MMR",
+    "name": "Myanmar",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 84501873571.4286,
+      "gdp_per_capita_ppp": 6011.53492175478,
+      "population": 54850648,
+      "life_expectancy": 67.095,
+      "crime_homicide_rate": 2.57510107248619,
+      "price_level_index": 0.256270845203176,
+      "consumption_per_capita": null,
+      "gni_per_capita": 1350,
+      "avg_annual_temp_c": 24.027545500000002,
+      "estimated_monthly_cost_usd": 641
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 162
+  },
+  {
+    "iso3": "TJK",
+    "name": "Tajikistan",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 17660626562.4832,
+      "gdp_per_capita_ppp": 5923.47183321348,
+      "population": 10786734,
+      "life_expectancy": 71.927,
+      "crime_homicide_rate": 0.892370798940089,
+      "price_level_index": 0.27640112764180896,
+      "consumption_per_capita": 1129.67946121382,
+      "gni_per_capita": 2080,
+      "avg_annual_temp_c": 2.625510024999999,
+      "estimated_monthly_cost_usd": 691
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2020,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2024,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 163
+  },
+  {
+    "iso3": "CMR",
+    "name": "Cameroon",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 59240956793.7954,
+      "gdp_per_capita_ppp": 5802.70737777097,
+      "population": 29879337,
+      "life_expectancy": 63.968,
+      "crime_homicide_rate": 6.76008919336955,
+      "price_level_index": 0.341680691454443,
+      "consumption_per_capita": 1121.24756622019,
+      "gni_per_capita": 1850,
+      "avg_annual_temp_c": 25.2316845,
+      "estimated_monthly_cost_usd": 854
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2022,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 164
+  },
+  {
+    "iso3": "BEN",
+    "name": "Benin",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 29088701135.9867,
+      "gdp_per_capita_ppp": 5685.97489419269,
+      "population": 14814460,
+      "life_expectancy": 60.961,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.345329409620204,
+      "consumption_per_capita": 1095.85526464533,
+      "gni_per_capita": 1900,
+      "avg_annual_temp_c": 28.2608085,
+      "estimated_monthly_cost_usd": 863
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 165
+  },
+  {
+    "iso3": "PNG",
+    "name": "Papua New Guinea",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 33105616141.1727,
+      "gdp_per_capita_ppp": 5243.23138805905,
+      "population": 10762817,
+      "life_expectancy": 66.256,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.586646785297136,
+      "consumption_per_capita": null,
+      "gni_per_capita": 3020,
+      "avg_annual_temp_c": 24.077823416666664,
+      "estimated_monthly_cost_usd": 1467
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 166
+  },
+  {
+    "iso3": "PSE",
+    "name": "West Bank and Gaza",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "metrics": {
+      "gdp": 17167100000,
+      "gdp_per_capita_ppp": 4999.71301859773,
+      "population": 5413596,
+      "life_expectancy": 69.213,
+      "crime_homicide_rate": 0.622023007311598,
+      "price_level_index": 0.63425809329856,
+      "consumption_per_capita": 2001.90409480131,
+      "gni_per_capita": 3250,
+      "avg_annual_temp_c": 21.24151308333333,
+      "estimated_monthly_cost_usd": 1586
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2022,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 167
+  },
+  {
+    "iso3": "TLS",
+    "name": "Timor-Leste",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 2000599600,
+      "gdp_per_capita_ppp": 4923.31529840894,
+      "population": 1418517,
+      "life_expectancy": 67.904,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.286462635403579,
+      "consumption_per_capita": 908.384108191865,
+      "gni_per_capita": 1620,
+      "avg_annual_temp_c": 24.90608608333333,
+      "estimated_monthly_cost_usd": 716
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 168
+  },
+  {
+    "iso3": "SYR",
+    "name": "Syrian Arab Republic",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "metrics": {
+      "gdp": 23737634644.3994,
+      "gdp_per_capita_ppp": 4905.15250942316,
+      "population": 25731836,
+      "life_expectancy": 72.56,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.21544338227034,
+      "consumption_per_capita": 218.976779834111,
+      "gni_per_capita": 750,
+      "avg_annual_temp_c": 20.25742891666666,
+      "estimated_monthly_cost_usd": 539
+    },
+    "data_years": {
+      "gdp": 2022,
+      "gdp_per_capita_ppp": 2022,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2022,
+      "consumption_per_capita": 2022,
+      "gni_per_capita": 2022,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2022
+    },
+    "rank": 169
+  },
+  {
+    "iso3": "FSM",
+    "name": "Micronesia, Fed. Sts.",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 514520300,
+      "gdp_per_capita_ppp": 4677.53767648971,
+      "population": 113683,
+      "life_expectancy": 67.357,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.967586263321182,
+      "consumption_per_capita": null,
+      "gni_per_capita": 4810,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 2419
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 170
+  },
+  {
+    "iso3": "VUT",
+    "name": "Vanuatu",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 1343602742.5722,
+      "gdp_per_capita_ppp": 4551.92329589393,
+      "population": 335169,
+      "life_expectancy": 71.654,
+      "crime_homicide_rate": 0.3346065111081,
+      "price_level_index": 0.880667770355155,
+      "consumption_per_capita": 5689.45200595315,
+      "gni_per_capita": 4400,
+      "avg_annual_temp_c": 25.585241333333332,
+      "estimated_monthly_cost_usd": 2202
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2020,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2024,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 171
+  },
+  {
+    "iso3": "TZA",
+    "name": "Tanzania",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 95897488049.9796,
+      "gdp_per_capita_ppp": 4470.9541015625,
+      "population": 70545865,
+      "life_expectancy": 67.212,
+      "crime_homicide_rate": 3.74921291744897,
+      "price_level_index": 0.301217040996582,
+      "consumption_per_capita": 601.371887207031,
+      "gni_per_capita": 1270,
+      "avg_annual_temp_c": 23.246168833333332,
+      "estimated_monthly_cost_usd": 753
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2020,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 172
+  },
+  {
+    "iso3": "ZMB",
+    "name": "Zambia",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 31278084482.3512,
+      "gdp_per_capita_ppp": 4447.99658309567,
+      "population": 21913874,
+      "life_expectancy": 66.528,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.320890265939798,
+      "consumption_per_capita": null,
+      "gni_per_capita": 1230,
+      "avg_annual_temp_c": 22.020988250000002,
+      "estimated_monthly_cost_usd": 802
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 173
+  },
+  {
+    "iso3": "COM",
+    "name": "Comoros",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 1795766564.23615,
+      "gdp_per_capita_ppp": 4236.54968769503,
+      "population": 882847,
+      "life_expectancy": 67.023,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.48012258000260205,
+      "consumption_per_capita": 1393.05099918487,
+      "gni_per_capita": 1910,
+      "avg_annual_temp_c": 25.61863216666666,
+      "estimated_monthly_cost_usd": 1200
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 174
+  },
+  {
+    "iso3": "RWA",
+    "name": "Rwanda",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 16372132985.4512,
+      "gdp_per_capita_ppp": 4164.436605809,
+      "population": 14569341,
+      "life_expectancy": 68.017,
+      "crime_homicide_rate": 3.61247427164444,
+      "price_level_index": 0.269841722272092,
+      "consumption_per_capita": 611.937165371288,
+      "gni_per_capita": 1150,
+      "avg_annual_temp_c": 20.11891541666667,
+      "estimated_monthly_cost_usd": 675
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2020,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 175
+  },
+  {
+    "iso3": "TGO",
+    "name": "Togo",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 11889949067.4697,
+      "gdp_per_capita_ppp": 4079.36376686718,
+      "population": 8591626,
+      "life_expectancy": 62.935,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.33924401656429504,
+      "consumption_per_capita": 829.363487872447,
+      "gni_per_capita": 1350,
+      "avg_annual_temp_c": 27.487399583333328,
+      "estimated_monthly_cost_usd": 848
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 176
+  },
+  {
+    "iso3": "KIR",
+    "name": "Kiribati",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 382771502.639539,
+      "gdp_per_capita_ppp": 3904.24598117882,
+      "population": 136488,
+      "life_expectancy": 66.6,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.718303454658576,
+      "consumption_per_capita": 2963.71324060995,
+      "gni_per_capita": 3970,
+      "avg_annual_temp_c": 26.248878333333337,
+      "estimated_monthly_cost_usd": 1796
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 177
+  },
+  {
+    "iso3": "SLE",
+    "name": "Sierra Leone",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 7464157904.43509,
+      "gdp_per_capita_ppp": 3716.89410482498,
+      "population": 8819794,
+      "life_expectancy": 61.964,
+      "crime_homicide_rate": 2.22431228940123,
+      "price_level_index": 0.22768907282050901,
+      "consumption_per_capita": 1023.40439788176,
+      "gni_per_capita": 830,
+      "avg_annual_temp_c": 26.305436500000003,
+      "estimated_monthly_cost_usd": 569
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2020,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 178
+  },
+  {
+    "iso3": "GMB",
+    "name": "Gambia, The",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 2801736134.52412,
+      "gdp_per_capita_ppp": 3714.58917974252,
+      "population": 2822093,
+      "life_expectancy": 66.057,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.267266865623107,
+      "consumption_per_capita": 714.18326353936,
+      "gni_per_capita": 970,
+      "avg_annual_temp_c": 27.87696458333333,
+      "estimated_monthly_cost_usd": 668
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 179
+  },
+  {
+    "iso3": "ETH",
+    "name": "Ethiopia",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 126358758691.674,
+      "gdp_per_capita_ppp": 3621.67487608257,
+      "population": 135472051,
+      "life_expectancy": 67.603,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.257540885497749,
+      "consumption_per_capita": 671.950009655838,
+      "gni_per_capita": 1110,
+      "avg_annual_temp_c": 24.077113,
+      "estimated_monthly_cost_usd": 644
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 180
+  },
+  {
+    "iso3": "MLI",
+    "name": "Mali",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 30134169939.2029,
+      "gdp_per_capita_ppp": 3502.70227207391,
+      "population": 25198821,
+      "life_expectancy": 60.675,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.341409646186676,
+      "consumption_per_capita": 696.061752686106,
+      "gni_per_capita": 1120,
+      "avg_annual_temp_c": 29.55910608333333,
+      "estimated_monthly_cost_usd": 854
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 181
+  },
+  {
+    "iso3": "UGA",
+    "name": "Uganda",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 61985829290.0566,
+      "gdp_per_capita_ppp": 3487.69797525182,
+      "population": 51384894,
+      "life_expectancy": 68.487,
+      "crime_homicide_rate": 8.97308867739149,
+      "price_level_index": 0.345874131546622,
+      "consumption_per_capita": 724.959535458174,
+      "gni_per_capita": 1120,
+      "avg_annual_temp_c": 23.87396433333333,
+      "estimated_monthly_cost_usd": 865
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 182
+  },
+  {
+    "iso3": "GNB",
+    "name": "Guinea-Bissau",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 2525431818.31308,
+      "gdp_per_capita_ppp": 3282.16482013424,
+      "population": 2249515,
+      "life_expectancy": 64.254,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.34204745884568605,
+      "consumption_per_capita": 592.620485454667,
+      "gni_per_capita": 1090,
+      "avg_annual_temp_c": 27.55739575,
+      "estimated_monthly_cost_usd": 855
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 183
+  },
+  {
+    "iso3": "LSO",
+    "name": "Lesotho",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 2518975653.19022,
+      "gdp_per_capita_ppp": 3242.96989954573,
+      "population": 2363325,
+      "life_expectancy": 57.798,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.32866813703072195,
+      "consumption_per_capita": 840.082637696892,
+      "gni_per_capita": 1290,
+      "avg_annual_temp_c": 11.7530126,
+      "estimated_monthly_cost_usd": 822
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 184
+  },
+  {
+    "iso3": "HTI",
+    "name": "Haiti",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 32077278491.0407,
+      "gdp_per_capita_ppp": 3133.72347930529,
+      "population": 11906095,
+      "life_expectancy": 65.119,
+      "crime_homicide_rate": 41.1518089717388,
+      "price_level_index": 0.859740725586395,
+      "consumption_per_capita": 1223.21852444703,
+      "gni_per_capita": 2010,
+      "avg_annual_temp_c": 25.807743916666666,
+      "estimated_monthly_cost_usd": 2149
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2023,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 185
+  },
+  {
+    "iso3": "BFA",
+    "name": "Burkina Faso",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 27627297461.3181,
+      "gdp_per_capita_ppp": 3071.62546744864,
+      "population": 24074580,
+      "life_expectancy": 61.292,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.37360392030777395,
+      "consumption_per_capita": 511.339660232327,
+      "gni_per_capita": 980,
+      "avg_annual_temp_c": 29.211836333333334,
+      "estimated_monthly_cost_usd": 934
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 186
+  },
+  {
+    "iso3": "TCD",
+    "name": "Chad",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 21465515792.7129,
+      "gdp_per_capita_ppp": 2889.75519352941,
+      "population": 21003705,
+      "life_expectancy": 55.238,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.35365871588811,
+      "consumption_per_capita": 463.346456009973,
+      "gni_per_capita": 980,
+      "avg_annual_temp_c": 28.020411666666664,
+      "estimated_monthly_cost_usd": 884
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 187
+  },
+  {
+    "iso3": "SLB",
+    "name": "Solomon Islands",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 1749572442.95016,
+      "gdp_per_capita_ppp": 2787.61656406214,
+      "population": 838645,
+      "life_expectancy": 70.694,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.7483775158263759,
+      "consumption_per_capita": 1443.00988113667,
+      "gni_per_capita": 2020,
+      "avg_annual_temp_c": 26.671797249999997,
+      "estimated_monthly_cost_usd": 1871
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2024,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 188
+  },
+  {
+    "iso3": "AFG",
+    "name": "Afghanistan",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "metrics": {
+      "gdp": 17778508875.7396,
+      "gdp_per_capita_ppp": 2236.19907311431,
+      "population": 43844111,
+      "life_expectancy": 66.289,
+      "crime_homicide_rate": 4.0324584656778,
+      "price_level_index": 0.18641951483020702,
+      "consumption_per_capita": null,
+      "gni_per_capita": 390,
+      "avg_annual_temp_c": 13.804282108333332,
+      "estimated_monthly_cost_usd": 466
+    },
+    "data_years": {
+      "gdp": 2024,
+      "gdp_per_capita_ppp": 2024,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2021,
+      "price_level_index": 2024,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2024,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2024
+    },
+    "rank": 189
+  },
+  {
+    "iso3": "SDN",
+    "name": "Sudan",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 60162634574.4599,
+      "gdp_per_capita_ppp": 2192.27221679688,
+      "population": 51662147,
+      "life_expectancy": 66.521,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.5312022374901609,
+      "consumption_per_capita": 530.945007324219,
+      "gni_per_capita": 900,
+      "avg_annual_temp_c": 27.763261333333332,
+      "estimated_monthly_cost_usd": 1328
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 190
+  },
+  {
+    "iso3": "NER",
+    "name": "Niger",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 21229612234.7722,
+      "gdp_per_capita_ppp": 2174.90879247807,
+      "population": 27917831,
+      "life_expectancy": 61.433,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.3496385727912,
+      "consumption_per_capita": 397.648379945706,
+      "gni_per_capita": 740,
+      "avg_annual_temp_c": 28.37594625,
+      "estimated_monthly_cost_usd": 874
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 191
+  },
+  {
+    "iso3": "CAF",
+    "name": "Central African Republic",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 4816325530.55948,
+      "gdp_per_capita_ppp": 2044.28056458082,
+      "population": 5513282,
+      "life_expectancy": 57.671,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.42733171540424403,
+      "consumption_per_capita": 521.027365337874,
+      "gni_per_capita": 860,
+      "avg_annual_temp_c": 26.6490635,
+      "estimated_monthly_cost_usd": 1068
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 192
+  },
+  {
+    "iso3": "LBR",
+    "name": "Liberia",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 5216000000,
+      "gdp_per_capita_ppp": 1981.69463262928,
+      "population": 5731206,
+      "life_expectancy": 62.324,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.459255991417729,
+      "consumption_per_capita": null,
+      "gni_per_capita": 830,
+      "avg_annual_temp_c": 25.675445916666664,
+      "estimated_monthly_cost_usd": 1148
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 193
+  },
+  {
+    "iso3": "MDG",
+    "name": "Madagascar",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 19478810485.9273,
+      "gdp_per_capita_ppp": 1952.4843382245,
+      "population": 32740678,
+      "life_expectancy": 63.835,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.304710349111413,
+      "consumption_per_capita": 336.512092564268,
+      "gni_per_capita": 550,
+      "avg_annual_temp_c": 23.121038,
+      "estimated_monthly_cost_usd": 762
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 194
+  },
+  {
+    "iso3": "COD",
+    "name": "Congo, Dem. Rep.",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 92833570213.0598,
+      "gdp_per_capita_ppp": 1918.94162487595,
+      "population": 112832473,
+      "life_expectancy": 62.074,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.42875498511207605,
+      "consumption_per_capita": 300.852236773538,
+      "gni_per_capita": 730,
+      "avg_annual_temp_c": 24.87488725,
+      "estimated_monthly_cost_usd": 1072
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 195
+  },
+  {
+    "iso3": "MWI",
+    "name": "Malawi",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 14139877624.6877,
+      "gdp_per_capita_ppp": 1910.00795068409,
+      "population": 22216120,
+      "life_expectancy": 67.561,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.33322859590394105,
+      "consumption_per_capita": null,
+      "gni_per_capita": 590,
+      "avg_annual_temp_c": 22.285143416666667,
+      "estimated_monthly_cost_usd": 833
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 196
+  },
+  {
+    "iso3": "MOZ",
+    "name": "Mozambique",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 23538139595.9205,
+      "gdp_per_capita_ppp": 1703.90953932911,
+      "population": 35631653,
+      "life_expectancy": 63.797,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.387694490676782,
+      "consumption_per_capita": 427.777811223381,
+      "gni_per_capita": 590,
+      "avg_annual_temp_c": 24.34798116666667,
+      "estimated_monthly_cost_usd": 969
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 197
+  },
+  {
+    "iso3": "SOM",
+    "name": "Somalia, Fed. Rep.",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 13234000000,
+      "gdp_per_capita_ppp": 1659.45337483299,
+      "population": 19654739,
+      "life_expectancy": 58.967,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.405750248556413,
+      "consumption_per_capita": 573.169220253706,
+      "gni_per_capita": 670,
+      "avg_annual_temp_c": 27.11207183333333,
+      "estimated_monthly_cost_usd": 1014
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 198
+  },
+  {
+    "iso3": "BDI",
+    "name": "Burundi",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": 3652227649.41631,
+      "gdp_per_capita_ppp": 1248.3048181681,
+      "population": 14390003,
+      "life_expectancy": 63.818,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.20331822459950502,
+      "consumption_per_capita": 195.177765838881,
+      "gni_per_capita": 250,
+      "avg_annual_temp_c": 21.238846416666668,
+      "estimated_monthly_cost_usd": 508
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": 2025,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2025,
+      "consumption_per_capita": 2025,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2025
+    },
+    "rank": 199
+  },
+  {
+    "iso3": "ASM",
+    "name": "American Samoa",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 871000000,
+      "gdp_per_capita_ppp": null,
+      "population": 46029,
+      "life_expectancy": 72.992,
+      "crime_homicide_rate": null,
+      "price_level_index": null,
+      "consumption_per_capita": 10346.5862498259,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": 26.937843333333337,
+      "estimated_monthly_cost_usd": null
+    },
+    "data_years": {
+      "gdp": 2022,
+      "gdp_per_capita_ppp": null,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": null,
+      "consumption_per_capita": 2022,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": null
+    },
+    "rank": 200
+  },
+  {
+    "iso3": "CHI",
+    "name": "Channel Islands",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 12507320838.3932,
+      "gdp_per_capita_ppp": null,
+      "population": 168466,
+      "life_expectancy": 81.2,
+      "crime_homicide_rate": null,
+      "price_level_index": null,
+      "consumption_per_capita": null,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": null
+    },
+    "data_years": {
+      "gdp": 2023,
+      "gdp_per_capita_ppp": null,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": null,
+      "consumption_per_capita": null,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": null
+    },
+    "rank": 201
+  },
+  {
+    "iso3": "CUB",
+    "name": "Cuba",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 107352000000,
+      "gdp_per_capita_ppp": null,
+      "population": 10937203,
+      "life_expectancy": 78.264,
+      "crime_homicide_rate": null,
+      "price_level_index": null,
+      "consumption_per_capita": 4442.85883899827,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": 26.0928515,
+      "estimated_monthly_cost_usd": null
+    },
+    "data_years": {
+      "gdp": 2020,
+      "gdp_per_capita_ppp": null,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": null,
+      "consumption_per_capita": 2024,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": null
+    },
+    "rank": 202
+  },
+  {
+    "iso3": "ERI",
+    "name": "Eritrea",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": null,
+      "gdp_per_capita_ppp": null,
+      "population": 3607003,
+      "life_expectancy": 68.893,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.327593959979157,
+      "consumption_per_capita": null,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": 27.436118250000003,
+      "estimated_monthly_cost_usd": 819
+    },
+    "data_years": {
+      "gdp": null,
+      "gdp_per_capita_ppp": null,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2021,
+      "consumption_per_capita": null,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2021
+    },
+    "rank": 203
+  },
+  {
+    "iso3": "GIB",
+    "name": "Gibraltar",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": null,
+      "gdp_per_capita_ppp": null,
+      "population": 40126,
+      "life_expectancy": 83.63,
+      "crime_homicide_rate": null,
+      "price_level_index": null,
+      "consumption_per_capita": null,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": null
+    },
+    "data_years": {
+      "gdp": null,
+      "gdp_per_capita_ppp": null,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": null,
+      "consumption_per_capita": null,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": null
+    },
+    "rank": 204
+  },
+  {
+    "iso3": "GUM",
+    "name": "Guam",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 6910000000,
+      "gdp_per_capita_ppp": null,
+      "population": 168999,
+      "life_expectancy": 77.422,
+      "crime_homicide_rate": null,
+      "price_level_index": null,
+      "consumption_per_capita": 20797.7241208484,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": null
+    },
+    "data_years": {
+      "gdp": 2022,
+      "gdp_per_capita_ppp": null,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": null,
+      "consumption_per_capita": 2022,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": null
+    },
+    "rank": 205
+  },
+  {
+    "iso3": "IMN",
+    "name": "Isle of Man",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 7576129932.79381,
+      "gdp_per_capita_ppp": null,
+      "population": 84118,
+      "life_expectancy": 81.091,
+      "crime_homicide_rate": null,
+      "price_level_index": null,
+      "consumption_per_capita": null,
+      "gni_per_capita": 87030,
+      "avg_annual_temp_c": 11.219581641666666,
+      "estimated_monthly_cost_usd": null
+    },
+    "data_years": {
+      "gdp": 2023,
+      "gdp_per_capita_ppp": null,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": null,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2023,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": null
+    },
+    "rank": 206
+  },
+  {
+    "iso3": "LIE",
+    "name": "Liechtenstein",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 8905764270.4054,
+      "gdp_per_capita_ppp": null,
+      "population": 41057,
+      "life_expectancy": 84.2,
+      "crime_homicide_rate": 5.12242598094458,
+      "price_level_index": null,
+      "consumption_per_capita": null,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": null
+    },
+    "data_years": {
+      "gdp": 2024,
+      "gdp_per_capita_ppp": null,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2021,
+      "price_level_index": null,
+      "consumption_per_capita": null,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": null
+    },
+    "rank": 207
+  },
+  {
+    "iso3": "MAF",
+    "name": "St. Martin (French part)",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 649206262.847519,
+      "gdp_per_capita_ppp": null,
+      "population": 24941,
+      "life_expectancy": 80.438,
+      "crime_homicide_rate": null,
+      "price_level_index": null,
+      "consumption_per_capita": null,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": null
+    },
+    "data_years": {
+      "gdp": 2021,
+      "gdp_per_capita_ppp": null,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": null,
+      "consumption_per_capita": null,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": null
+    },
+    "rank": 208
+  },
+  {
+    "iso3": "MCO",
+    "name": "Monaco",
+    "region": "Europe & Central Asia",
+    "metrics": {
+      "gdp": 11974544303.8039,
+      "gdp_per_capita_ppp": null,
+      "population": 38341,
+      "life_expectancy": 86.497,
+      "crime_homicide_rate": null,
+      "price_level_index": null,
+      "consumption_per_capita": null,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": null
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": null,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": null,
+      "consumption_per_capita": null,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": null
+    },
+    "rank": 209
+  },
+  {
+    "iso3": "MNP",
+    "name": "Northern Mariana Islands",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 1096000000,
+      "gdp_per_capita_ppp": null,
+      "population": 43541,
+      "life_expectancy": 78.947,
+      "crime_homicide_rate": null,
+      "price_level_index": null,
+      "consumption_per_capita": 13900.7534814644,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": null
+    },
+    "data_years": {
+      "gdp": 2022,
+      "gdp_per_capita_ppp": null,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": null,
+      "consumption_per_capita": 2022,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": null
+    },
+    "rank": 210
+  },
+  {
+    "iso3": "NCL",
+    "name": "New Caledonia",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 8643129545.15262,
+      "gdp_per_capita_ppp": null,
+      "population": 295333,
+      "life_expectancy": 78.921,
+      "crime_homicide_rate": null,
+      "price_level_index": null,
+      "consumption_per_capita": null,
+      "gni_per_capita": 30540,
+      "avg_annual_temp_c": 23.274770250000003,
+      "estimated_monthly_cost_usd": null
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": null,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": null,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": null
+    },
+    "rank": 211
+  },
+  {
+    "iso3": "PRK",
+    "name": "Korea, Dem. People's Rep.",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": null,
+      "gdp_per_capita_ppp": null,
+      "population": 26571036,
+      "life_expectancy": 73.743,
+      "crime_homicide_rate": null,
+      "price_level_index": null,
+      "consumption_per_capita": null,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": 8.334184724999998,
+      "estimated_monthly_cost_usd": null
+    },
+    "data_years": {
+      "gdp": null,
+      "gdp_per_capita_ppp": null,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": null,
+      "consumption_per_capita": null,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": null
+    },
+    "rank": 212
+  },
+  {
+    "iso3": "PYF",
+    "name": "French Polynesia",
+    "region": "East Asia & Pacific",
+    "metrics": {
+      "gdp": 6888999319.43148,
+      "gdp_per_capita_ppp": null,
+      "population": 282465,
+      "life_expectancy": 84.192,
+      "crime_homicide_rate": null,
+      "price_level_index": null,
+      "consumption_per_capita": null,
+      "gni_per_capita": 25940,
+      "avg_annual_temp_c": 25.618108833333327,
+      "estimated_monthly_cost_usd": null
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": null,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": null,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": null
+    },
+    "rank": 213
+  },
+  {
+    "iso3": "SSD",
+    "name": "South Sudan",
+    "region": "Sub-Saharan Africa",
+    "metrics": {
+      "gdp": null,
+      "gdp_per_capita_ppp": null,
+      "population": 12188788,
+      "life_expectancy": 57.738,
+      "crime_homicide_rate": null,
+      "price_level_index": 0.666367243015678,
+      "consumption_per_capita": null,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": 28.188132166666662,
+      "estimated_monthly_cost_usd": 1666
+    },
+    "data_years": {
+      "gdp": null,
+      "gdp_per_capita_ppp": null,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": 2021,
+      "consumption_per_capita": null,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": 2021
+    },
+    "rank": 214
+  },
+  {
+    "iso3": "VEN",
+    "name": "Venezuela, RB",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": 99661244155.6306,
+      "gdp_per_capita_ppp": null,
+      "population": 28516896,
+      "life_expectancy": 72.673,
+      "crime_homicide_rate": 12.6466448562847,
+      "price_level_index": null,
+      "consumption_per_capita": null,
+      "gni_per_capita": 3860,
+      "avg_annual_temp_c": 25.98851325,
+      "estimated_monthly_cost_usd": null
+    },
+    "data_years": {
+      "gdp": 2025,
+      "gdp_per_capita_ppp": null,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": 2022,
+      "price_level_index": null,
+      "consumption_per_capita": null,
+      "gni_per_capita": 2025,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": null
+    },
+    "rank": 215
+  },
+  {
+    "iso3": "VGB",
+    "name": "British Virgin Islands",
+    "region": "Latin America & Caribbean",
+    "metrics": {
+      "gdp": null,
+      "gdp_per_capita_ppp": null,
+      "population": 39732,
+      "life_expectancy": 77.431,
+      "crime_homicide_rate": null,
+      "price_level_index": null,
+      "consumption_per_capita": null,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": null
+    },
+    "data_years": {
+      "gdp": null,
+      "gdp_per_capita_ppp": null,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": null,
+      "consumption_per_capita": null,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": null,
+      "estimated_monthly_cost_usd": null
+    },
+    "rank": 216
+  },
+  {
+    "iso3": "YEM",
+    "name": "Yemen, Rep.",
+    "region": "Middle East, North Africa, Afghanistan & Pakistan",
+    "metrics": {
+      "gdp": null,
+      "gdp_per_capita_ppp": null,
+      "population": 41773878,
+      "life_expectancy": 69.439,
+      "crime_homicide_rate": null,
+      "price_level_index": null,
+      "consumption_per_capita": null,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": 26.294677916666668,
+      "estimated_monthly_cost_usd": null
+    },
+    "data_years": {
+      "gdp": null,
+      "gdp_per_capita_ppp": null,
+      "population": 2025,
+      "life_expectancy": 2024,
+      "crime_homicide_rate": null,
+      "price_level_index": null,
+      "consumption_per_capita": null,
+      "gni_per_capita": null,
+      "avg_annual_temp_c": 2025,
+      "estimated_monthly_cost_usd": null
+    },
+    "rank": 217
+  }
+]

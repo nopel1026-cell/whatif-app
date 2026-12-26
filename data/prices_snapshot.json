@@ -1,0 +1,221 @@
+{
+  "countries": {
+    "AUT": {
+      "currency": "EUR",
+      "date": "2026-11-09",
+      "petrol_l": 1.67,
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+    },
+    "BEL": {
+      "currency": "EUR",
+      "date": "2026-11-09",
+      "petrol_l": 1.8435,
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+    },
+    "BGR": {
+      "currency": "EUR",
+      "date": "2026-11-09",
+      "petrol_l": 1.5821,
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+    },
+    "CAN": {
+      "currency": "CAD",
+      "date": "2026-09-30",
+      "petrol_l": 1.843,
+      "source": "Statistics Canada, table 18-10-0001-01, Statistics Canada Open Licence. No endorsement by Statistics Canada · PetrolCast https://petrolcast.com"
+    },
+    "CYP": {
+      "currency": "EUR",
+      "date": "2026-11-09",
+      "petrol_l": 1.6993,
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+    },
+    "CZE": {
+      "currency": "CZK",
+      "date": "2026-11-09",
+      "petrol_l": 40.278,
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+    },
+    "DEU": {
+      "currency": "EUR",
+      "date": "2026-11-09",
+      "petrol_l": 2.067,
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+    },
+    "DNK": {
+      "currency": "DKK",
+      "date": "2026-11-09",
+      "petrol_l": 17.87,
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+    },
+    "ESP": {
+      "currency": "EUR",
+      "date": "2026-11-09",
+      "petrol_l": 1.7299,
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+    },
+    "EST": {
+      "currency": "EUR",
+      "date": "2026-11-09",
+      "petrol_l": 1.805,
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+    },
+    "FIN": {
+      "currency": "EUR",
+      "date": "2026-11-09",
+      "petrol_l": 2.1436,
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+    },
+    "FRA": {
+      "currency": "EUR",
+      "date": "2026-11-09",
+      "petrol_l": 2.0881,
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+    },
+    "GBR": {
+      "currency": "GBP",
+      "date": "2026-11-09",
+      "petrol_l": 1.7071,
+      "source": "DESNZ, weekly road fuel prices. Contains public sector information licensed under the Open Government Licence v3.0 · PetrolCast https://petrolcast.com"
+    },
+    "GRC": {
+      "currency": "EUR",
+      "date": "2026-11-09",
+      "petrol_l": 2.042,
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+    },
+    "HKG": {
+      "currency": "HKD",
+      "date": "2026-11-18",
+      "petrol_l": 34.72,
+      "source": "Consumer Council, DATA.GOV.HK. Owned by Hong Kong SAR Government and Consumer Council · PetrolCast https://petrolcast.com"
+    },
+    "HRV": {
+      "currency": "EUR",
+      "date": "2026-11-09",
+      "petrol_l": 1.7488,
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+    },
+    "HUN": {
+      "currency": "HUF",
+      "date": "2026-11-09",
+      "petrol_l": 635.2347,
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+    },
+    "IRL": {
+      "currency": "EUR",
+      "date": "2026-11-09",
+      "petrol_l": 1.9584,
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+    },
+    "ITA": {
+      "currency": "EUR",
+      "date": "2026-11-09",
+      "petrol_l": 1.9954,
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+    },
+    "LTU": {
+      "currency": "EUR",
+      "date": "2026-11-09",
+      "petrol_l": 1.843,
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+    },
+    "LVA": {
+      "currency": "EUR",
+      "date": "2026-11-09",
+      "petrol_l": 1.8456,
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+    },
+    "MLT": {
+      "currency": "EUR",
+      "date": "2026-11-09",
+      "petrol_l": 1.34,
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+    },
+    "MYS": {
+      "currency": "MYR",
+      "date": "2026-11-12",
+      "petrol_l": 3.87,
+      "source": "Ministry of Finance Malaysia, data.gov.my, CC BY 4.0 · PetrolCast https://petrolcast.com"
+    },
+    "NLD": {
+      "currency": "EUR",
+      "date": "2026-11-09",
+      "petrol_l": 2.1955,
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+    },
+    "NOR": {
+      "currency": "NOK",
+      "date": "2026-09-01",
+      "petrol_l": 26.18,
+      "source": "Statistics Norway table 09654, www.ssb.no, CC BY 4.0 · PetrolCast https://petrolcast.com"
+    },
+    "NZL": {
+      "currency": "NZD",
+      "date": "2026-11-06",
+      "petrol_l": 3.4812,
+      "source": "MBIE New Zealand, Crown copyright, CC BY · PetrolCast https://petrolcast.com"
+    },
+    "PAK": {
+      "currency": "PKR",
+      "date": "2026-11-18",
+      "petrol_l": 325.0,
+      "source": "Oil and Gas Regulatory Authority Pakistan · PetrolCast https://petrolcast.com"
+    },
+    "POL": {
+      "currency": "PLN",
+      "date": "2026-11-09",
+      "petrol_l": 6.0678,
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+    },
+    "PRT": {
+      "currency": "EUR",
+      "date": "2026-11-09",
+      "petrol_l": 1.922,
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+    },
+    "ROU": {
+      "currency": "RON",
+      "date": "2026-11-09",
+      "petrol_l": 9.8507,
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+    },
+    "SGP": {
+      "currency": "SGD",
+      "date": "2026-09-01",
+      "petrol_l": 2.92,
+      "source": "Contains information from SingStat M213761 under Singapore Open Data Licence 1.0 https://data.gov.sg/open-data-licence · PetrolCast https://petrolcast.com"
+    },
+    "SVK": {
+      "currency": "EUR",
+      "date": "2026-11-09",
+      "petrol_l": 1.691,
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+    },
+    "SVN": {
+      "currency": "EUR",
+      "date": "2026-11-09",
+      "petrol_l": 1.6344,
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+    },
+    "SWE": {
+      "currency": "SEK",
+      "date": "2026-11-09",
+      "petrol_l": 15.799,
+      "source": "European Commission, Weekly Oil Bulletin · PetrolCast https://petrolcast.com"
+    },
+    "TWN": {
+      "currency": "TWD",
+      "date": "2026-11-16",
+      "petrol_l": 32.7,
+      "source": "CPC Corporation Taiwan, www.cpc.com.tw, Government Website Open Information Announcement · PetrolCast https://petrolcast.com"
+    },
+    "USA": {
+      "currency": "USD",
+      "date": "2026-11-09",
+      "petrol_l": 1.055368,
+      "source": "U.S. Energy Information Administration · PetrolCast https://petrolcast.com"
+    }
+  },
+  "version": 1
+}

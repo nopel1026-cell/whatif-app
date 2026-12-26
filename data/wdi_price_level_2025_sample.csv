@@ -1,0 +1,12 @@
+country_iso3,country,indicator,value,unit,year,source,source_url,accessed_date,method
+RUS,Russian Federation,PA.NUS.PRVT.PLI,36.76,US=100,2025,World Bank WDI,https://data.worldbank.org/indicator/PA.NUS.PRVT.PLI?locations=R6,2026-12-25,extracted from indexed official page
+USA,United States,PA.NUS.PRVT.PLI,100.00,US=100,2025,World Bank WDI,https://data.worldbank.org/indicator/PA.NUS.PRVT.PLI?locations=SEN,2026-12-25,extracted from indexed official page
+GBR,United Kingdom,PA.NUS.PRVT.PLI,92.37,US=100,2025,World Bank WDI,https://data.worldbank.org/indicator/PA.NUS.PRVT.PLI?locations=SEN,2026-12-25,extracted from indexed official page
+URY,Uruguay,PA.NUS.PRVT.PLI,72.48,US=100,2025,World Bank WDI,https://data.worldbank.org/indicator/PA.NUS.PRVT.PLI?locations=SEN,2026-12-25,extracted from indexed official page
+ZAF,South Africa,PA.NUS.PRVT.PLI,43.27,US=100,2025,World Bank WDI,https://data.worldbank.org/indicator/PA.NUS.PRVT.PLI?locations=SEN,2026-12-25,extracted from indexed official page
+POL,Poland,PA.NUS.PRVT.PLI,54.86,US=100,2025,World Bank WDI,https://data.worldbank.org/indicator/PA.NUS.PRVT.PLI?locations=R6,2026-12-25,extracted from indexed official page
+NZL,New Zealand,PA.NUS.PRVT.PLI,89.77,US=100,2025,World Bank WDI,https://data.worldbank.org/indicator/PA.NUS.PRVT.PLI?locations=R6,2026-12-25,extracted from indexed official page
+CAN,Canada,PA.NUS.PRVT.PLI,90.16,US=100,2025,World Bank WDI,https://data.worldbank.org/indicator/PA.NUS.PRVT.PLI?locations=R6,2026-12-25,extracted from indexed official page
+CHN,China,PA.NUS.PRVT.PLI,48.12,US=100,2025,World Bank WDI,https://data.worldbank.org/indicator/PA.NUS.PRVT.PLI?locations=R6,2026-12-25,extracted from indexed official page
+MNG,Mongolia,PA.NUS.PRVT.PLI,33.31,US=100,2025,World Bank WDI,https://data.worldbank.org/indicator/PA.NUS.PRVT.PLI?locations=R6,2026-12-25,extracted from indexed official page
+AUS,Australia,PA.NUS.PRVT.PLI,94.79,US=100,2025,World Bank WDI,https://data.worldbank.org/indicator/PA.NUS.PRVT.PLI?locations=R6,2026-12-25,extracted from indexed official page
